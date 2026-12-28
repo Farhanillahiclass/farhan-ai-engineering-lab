@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Python learning and practice repository containing notebooks for foundational and intermediate programming exercises.</p>
+<p><strong>Type:</strong> Learning repository  <br><strong>Technology:</strong> Python · Jupyter Notebook  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/python_programming.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/python_programming">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Python learning and practice repository containing notebooks for foundational and intermediate programming exercises.

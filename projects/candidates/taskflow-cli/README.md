@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Modular, menu-driven Python task manager with separate domain, business-logic, persistence and command-line layers.</p>
+<p><strong>Type:</strong> Command-line application  <br><strong>Technology:</strong> Python · Standard Library · JSON · pytest  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/taskflow-cli">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Modular, menu-driven Python task manager with separate domain, business-logic, persistence and command-line layers.

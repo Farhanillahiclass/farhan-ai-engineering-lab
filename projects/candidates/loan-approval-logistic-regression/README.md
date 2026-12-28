@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Binary-classification case study applying Logistic Regression to a loan-approval dataset, with a separate synthetic-data augmentation experiment.</p>
+<p><strong>Type:</strong> Applied machine learning  <br><strong>Technology:</strong> Python · pandas · scikit-learn · Logistic Regression · Jupyter  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/loan-approval-logistic-regression.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/loan-approval-logistic-regression">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Binary-classification case study applying Logistic Regression to a loan-approval dataset, with a separate synthetic-data augmentation experiment.

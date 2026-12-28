@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Supervised-learning notebook demonstrating an Iris classification workflow with preprocessing and a K-nearest-neighbors pipeline.</p>
+<p><strong>Type:</strong> Machine learning notebook  <br><strong>Technology:</strong> Python · pandas · scikit-learn · KNN · Jupyter  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Iris-Classification-using-KNN-Pipeline.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Supervised-learning notebook demonstrating an Iris classification workflow with preprocessing and a K-nearest-neighbors pipeline.

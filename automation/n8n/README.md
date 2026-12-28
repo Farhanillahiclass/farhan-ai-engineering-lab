@@ -4,12 +4,32 @@ A curated collection of n8n workflows with individual JSON downloads, setup note
 
 ## Start here
 
-- [All workflow cards, individual JSON downloads and n8n Cloud links](./projects/README.md)
-- [Curated workflow selection and duplicate decisions](./portfolio/selected-workflows.md)
-- [Workflow release bundle notes](./JSON-RELEASE-BUNDLE.md)
-- [Consolidated backup and release-readiness audit](./audits/consolidated-backup-release-readiness.md)
-- [Workflow-specific static reviews](./reviews/)
-- [RSS Lead Monitor V6 hardening guide](./security/rss-lead-monitor-v6-hardening.md)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Workflow library</h3>
+<p>Browse 17 selected n8n workflows, each with its own JSON export, ZIP package and setup guide.</p>
+<p><a href="./projects/README.md">Open workflow cards</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Curated selection</h3>
+<p>See selected versions, duplicate decisions and workflow scope.</p>
+<p><a href="./portfolio/selected-workflows.md">Read selection notes</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Release bundle</h3>
+<p>Review sanitization and static validation notes for the workflow exports.</p>
+<p><a href="./JSON-RELEASE-BUNDLE.md">Read release notes</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Security &amp; reviews</h3>
+<p>Inspect consolidated readiness notes, workflow-specific reviews and RSS hardening guidance.</p>
+<p><a href="./audits/consolidated-backup-release-readiness.md">Audit</a> · <a href="./security/rss-lead-monitor-v6-hardening.md">RSS hardening</a></p>
+</td>
+</tr>
+</table>
 
 ## Download and import
 

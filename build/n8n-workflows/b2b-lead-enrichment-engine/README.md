@@ -7,6 +7,19 @@
 
 # B2B Lead Enrichment Engine
 
+<!-- N8N-CARD-START -->
+<table>
+<tr><td>
+<h3>Workflow snapshot</h3>
+<p>Company and decision-maker enrichment with supporting scraping/research services.</p>
+<p><strong>Platform:</strong> n8n</p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/b2b-lead-enrichment-engine/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/downloads/n8n-workflows/b2b-lead-enrichment-engine.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
+<p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
+</td></tr>
+</table>
+<!-- N8N-CARD-END -->
+
+
 Company and decision-maker enrichment with supporting scraping/research services.
 
 - **Source:** reviewed n8n backup archive

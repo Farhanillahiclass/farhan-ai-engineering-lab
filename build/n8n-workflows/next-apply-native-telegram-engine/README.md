@@ -7,6 +7,19 @@
 
 # Next Apply — Native Telegram Opportunity Engine
 
+<!-- N8N-CARD-START -->
+<table>
+<tr><td>
+<h3>Workflow snapshot</h3>
+<p>RSS opportunity collection, keyword relevance scoring, deduplication and Telegram digest.</p>
+<p><strong>Platform:</strong> n8n</p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/next-apply-native-telegram-engine/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/downloads/n8n-workflows/next-apply-native-telegram-engine.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
+<p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
+</td></tr>
+</table>
+<!-- N8N-CARD-END -->
+
+
 RSS opportunity collection, keyword relevance scoring, deduplication and Telegram digest.
 
 - **Source:** reviewed n8n backup archive

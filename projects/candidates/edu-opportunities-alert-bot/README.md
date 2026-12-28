@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Opportunity-monitoring bot aggregating education-related listings and preparing alerts for scholarships, courses and related opportunities.</p>
+<p><strong>Type:</strong> Automation bot  <br><strong>Technology:</strong> Python · RSS / Google News sources · messaging automation  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/edu-opportunities-alert-bot.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/edu-opportunities-alert-bot">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Opportunity-monitoring bot aggregating education-related listings and preparing alerts for scholarships, courses and related opportunities.

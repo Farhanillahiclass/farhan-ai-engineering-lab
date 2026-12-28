@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Notebook-based computer-vision project combining OCR and object-detection approaches to explore visual information extraction.</p>
+<p><strong>Type:</strong> Computer vision notebook  <br><strong>Technology:</strong> Python · OpenCV · Tesseract OCR · MobileNet-SSD · Jupyter  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/smart-vision-assistant-pro.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/smart-vision-assistant-pro">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Notebook-based computer-vision project combining OCR and object-detection approaches to explore visual information extraction.

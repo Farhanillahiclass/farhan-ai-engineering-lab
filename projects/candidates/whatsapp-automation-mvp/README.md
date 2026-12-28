@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Python webhook application for WhatsApp Cloud API automation, with login, keyword-based reply rules and a web dashboard. The source tree also contains a separate Streamlit chatbot entry point.</p>
+<p><strong>Type:</strong> Webhook & dashboard application  <br><strong>Technology:</strong> Python · Flask · WhatsApp Cloud API · Streamlit  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/chatbot.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/chatbot">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Python webhook application for WhatsApp Cloud API automation, with login, keyword-based reply rules and a web dashboard. The source tree also contains a separate Streamlit chatbot entry point.

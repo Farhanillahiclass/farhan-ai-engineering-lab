@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Python scientific-computing project modelling logistic bacterial growth and Gaussian diffusion, with numerical outputs and plots.</p>
+<p><strong>Type:</strong> Scientific computing  <br><strong>Technology:</strong> Python · NumPy · SciPy · Matplotlib · pytest  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/bacterial-growth-diffusion-simulator.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Python scientific-computing project modelling logistic bacterial growth and Gaussian diffusion, with numerical outputs and plots.
