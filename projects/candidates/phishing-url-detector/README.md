@@ -1,34 +1,90 @@
 # Phishing URL Detector
 
-A Streamlit application and ML pipeline that classifies URL strings using engineered lexical/structural features and a KNN classifier.
+<p align="center"><strong>Streamlit application and machine-learning pipeline classifying URL strings using engineered lexical/structural features and a KNN classifier.</strong></p>
 
-**Original source:** [Farhanillahiclass/phishing-url-detector](https://github.com/Farhanillahiclass/phishing-url-detector)
+<p align="center">
+<a href="https://github.com/Farhanillahiclass/phishing-url-detector/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://github.com/Farhanillahiclass/phishing-url-detector"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
+</p>
 
-## Project summary
+<p align="center">
+<img src="https://img.shields.io/badge/Category-Security-focused%20ML%20application-0F766E?style=flat-square" alt="Security-focused ML application">
+<img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
+</p>
 
-A Streamlit application and ML pipeline that classifies URL strings using engineered lexical/structural features and a KNN classifier.
+## Overview
 
-## Review findings and cautions
+Streamlit application and machine-learning pipeline classifying URL strings using engineered lexical/structural features and a KNN classifier.
 
-Source README reports 28 tests and held-out metrics. Re-run locally, inspect dataset licenses and splits, check calibration and false positives/negatives, and explain that URL-text classification cannot guarantee a site is safe. Do not use real suspicious links as interactive tests.
+**Project type:** Security-focused ML application  
+**Technology:** Python · Streamlit · scikit-learn · pytest  
+**Canonical source:** [phishing-url-detector](https://github.com/Farhanillahiclass/phishing-url-detector)
 
-## Setup
+## Key features
 
-Clone the original repository into `source-repos/phishing-url-detector` using the workspace clone script. Follow the source repository's current setup instructions. Review dependency versions, datasets, model files and licenses before execution.
+- URL feature extraction module.
+- Model training and evaluation scripts.
+- Streamlit interface for model predictions.
+- Unit and integration test files.
 
-## Portfolio status
+## Screenshots and demo
 
-- Source repository remains authoritative.
-- No project source code has been copied into this portfolio.
-- No runtime verification is claimed in this page.
-- Reported metrics and scientific claims remain unverified until independently reproduced.
+Project-specific screenshots will be embedded here after the existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
 
-## Completion checklist
+## Individual project download
 
-- [ ] Inspect source tree and key implementation files.
-- [ ] Verify license, data provenance and attribution.
-- [ ] Review security, privacy and responsible-use limitations.
-- [ ] Run tests or reproduce notebook results locally.
-- [ ] Capture clean screenshots and add verified demo references.
-- [ ] Replace this checklist with confirmed evidence and limitations.
+Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
 
+- [Download this project only — ZIP](https://github.com/Farhanillahiclass/phishing-url-detector/archive/refs/heads/main.zip)
+- [Browse source repository](https://github.com/Farhanillahiclass/phishing-url-detector)
+- [Read the original project documentation](https://github.com/Farhanillahiclass/phishing-url-detector#readme)
+
+## Windows setup and run guide
+
+1. Download and extract this project's ZIP.
+2. Install a compatible Python version if required.
+3. Open the extracted project folder.
+4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
+5. If the bundle includes **run.bat**, double-click it to launch the project.
+6. If you downloaded the original-source ZIP above and it does not contain the portfolio launcher files, follow the original repository README and project-specific instructions.
+
+> A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
+
+### Manual Python environment (when needed)
+
+Open PowerShell in the extracted project folder:
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+~~~
+
+Some projects use notebooks, model files, external applications or additional system dependencies. Follow the project-specific notes above and the original README. Do not install all projects into one shared environment.
+
+## Run and test notes
+
+Use setup.bat to create the project environment, then run.bat to start Streamlit. Use test.bat for configured tests. Review model/data paths in the README.
+
+Test status is reported only when a test suite is actually configured and executed. A missing test suite is **Not configured**, not a passing result. No new runtime test is claimed by this portfolio page.
+
+## Limitations and responsible use
+
+A model prediction cannot guarantee a website is safe or malicious. Avoid testing live suspicious links in the UI. The source README reports 28 tests and metrics; reproduce them independently before presenting them as verified.
+
+## License and attribution
+
+Check the **LICENSE** file in the downloaded source repository before reuse or redistribution. A missing license does not automatically grant permission. Dataset, model-weight and third-party asset terms may differ from the source-code license.
+
+## Project status
+
+- [x] Individual source repository and ZIP download link identified.
+- [x] Project-specific overview and usage guidance documented.
+- [ ] Verified screenshots published in this portfolio.
+- [ ] Clean-environment runtime verification recorded.
+- [ ] Reported metrics independently reproduced, where applicable.
+
+---
+
+[Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
