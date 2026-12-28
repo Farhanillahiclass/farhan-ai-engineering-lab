@@ -1,0 +1,1812 @@
+{
+  "name": "Building Material store Management",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "60911b9f-3b19-4bd6-94d1-c932d08f6a74",
+      "name": "On Workflow Error",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        -1344,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Format the incoming n8n error payload with safe fallbacks.\nconst item = $input.first() ? $input.first().json : {};\nconst wf = (item && item.workflow) || {};\nconst exec = (item && item.execution) || {};\nconst err = (exec && exec.error) || {};\n\nconst workflow_name = (wf.name != null && wf.name !== '') ? String(wf.name) : 'unknown';\nconst node_name = (exec.lastNodeExecuted != null && exec.lastNodeExecuted !== '')\n  ? String(exec.lastNodeExecuted)\n  : 'unknown';\nconst error_message = (err.message != null && err.message !== '')\n  ? String(err.message)\n  : 'unknown';\nconst execution_url = (exec.url != null && exec.url !== '')\n  ? String(exec.url)\n  : 'unknown';\nconst timestamp = new Date().toISOString();\n\nreturn [{\n  json: {\n    workflow_name,\n    node_name,\n    error_message,\n    execution_url,\n    timestamp,\n  },\n}];"
+      },
+      "id": "b0600fcf-5e1a-42b4-aa66-c00f65366944",
+      "name": "Format Error Payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1072,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "admin@example.com",
+        "subject": "={{ \"n8n FAILURE: \" + $json.workflow_name + \" / \" + $json.node_name }}",
+        "message": "=<h2 style=\"color:#c0392b;\">n8n Workflow Failure</h2>\n<table style=\"border-collapse:collapse;font-family:Arial,sans-serif;\">\n  <tr><td style=\"padding:6px;font-weight:bold;\">Workflow</td><td style=\"padding:6px;\">{{ $json.workflow_name }}</td></tr>\n  <tr><td style=\"padding:6px;font-weight:bold;\">Failed Node</td><td style=\"padding:6px;\">{{ $json.node_name }}</td></tr>\n  <tr><td style=\"padding:6px;font-weight:bold;\">Error</td><td style=\"padding:6px;\">{{ $json.error_message }}</td></tr>\n  <tr><td style=\"padding:6px;font-weight:bold;\">Execution</td><td style=\"padding:6px;\"><a href=\"{{ $json.execution_url }}\">{{ $json.execution_url }}</a></td></tr>\n  <tr><td style=\"padding:6px;font-weight:bold;\">Timestamp</td><td style=\"padding:6px;\">{{ $json.timestamp }}</td></tr>\n</table>",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "52960be6-856a-4a06-976c-5767fb1e9e7d",
+      "name": "Send Admin Alert Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        -656,
+        272
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Error_Logs"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Workflow_Name": "={{ $json.workflow_name }}",
+            "Node_Name": "={{ $json.node_name }}",
+            "Error_Message": "={{ $json.error_message }}",
+            "Execution_URL": "={{ $json.execution_url }}",
+            "Timestamp": "={{ $json.timestamp }}"
+          },
+          "schema": [
+            {
+              "id": "Workflow_Name",
+              "displayName": "Workflow_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Node_Name",
+              "displayName": "Node_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Error_Message",
+              "displayName": "Error_Message",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Execution_URL",
+              "displayName": "Execution_URL",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "5437a8f8-c973-4cae-b67a-99e96e9f1feb",
+      "name": "Log to Error_Logs",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -656,
+        448
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "order",
+        "options": {}
+      },
+      "id": "fe7ce66e-a85d-4bc2-b29e-5a27d47000dd",
+      "name": "Order Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -896,
+        96
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Parse a Jotform webhook submission (and stay tolerant of generic JSON forms).\n// Jotform puts all answers inside body.rawRequest as a JSON string, with\n// auto-generated field keys like q2_q2_fullname0, q3_q3_phone1,\n// q4_q4_textarea2, q5_q5_email3 and a products widget\n// q6_q6_widget_ConfigurableList4 = '[{\"Product\":\"Cement (Cement)\",\"Unit\":\"Bag\",\"Quantity\":\"13\"}]'.\nconst b = ($json && $json.body) ? $json.body : ($json || {});\n\n// Jotform sends everything inside rawRequest (a JSON string).\nlet src = b;\nif (b.rawRequest) {\n  try { src = JSON.parse(b.rawRequest); } catch (e) { src = b; }\n}\n\n// Find a value by matching a substring in the (variable) field key.\nfunction getVal(obj, substr) {\n  const keys = Object.keys(obj || {});\n  const low = substr.toLowerCase();\n  for (let i = 0; i < keys.length; i++) {\n    if (keys[i].toLowerCase().indexOf(low) !== -1) return obj[keys[i]];\n  }\n  return undefined;\n}\nfunction firstDefined() {\n  for (let i = 0; i < arguments.length; i++) {\n    if (arguments[i] !== undefined && arguments[i] !== null && arguments[i] !== '') return arguments[i];\n  }\n  return undefined;\n}\n// Strip a trailing \" (label)\" that Jotform adds, e.g. \"Cement (Cement)\" -> \"Cement\".\nfunction cleanName(n) {\n  n = String(n).trim();\n  const idx = n.indexOf(' (');\n  if (idx !== -1) n = n.substring(0, idx).trim();\n  return n;\n}\n\n// --- Customer name ---\nlet customer_name = '';\nconst nameV = firstDefined(getVal(src, 'fullname'), getVal(src, 'name'), src.customer_name, src['Customer Name']);\nif (nameV && typeof nameV === 'object') {\n  customer_name = ((nameV.first || '') + ' ' + (nameV.last || '')).trim();\n} else if (nameV != null) {\n  customer_name = String(nameV).trim();\n}\n\n// --- Phone ---\nlet phoneRaw = '';\nconst phoneV = firstDefined(getVal(src, 'phone'), src['Phone Number']);\nif (phoneV && typeof phoneV === 'object') {\n  phoneRaw = String((phoneV.area || '') + (phoneV.phone || phoneV.number || ''));\n} else if (phoneV != null) {\n  phoneRaw = String(phoneV);\n}\nconst phone = phoneRaw.replace(/[^0-9]/g, '');\n\n// --- Address ---\nconst addrV = firstDefined(getVal(src, 'textarea'), getVal(src, 'address'), src['Delivery Address']);\nconst address = addrV != null ? String(addrV).trim() : '';\n\n// --- Email ---\nconst emailV = firstDefined(getVal(src, 'email'), src['Email']);\nconst email = emailV != null ? String(emailV).trim() : '';\n\nconst cust = { customer_name, address, email, phone, chatId: phone ? (phone + '@c.us') : '' };\n\n// --- Products ---\nconst map = {};\n\n// Jotform Configurable List / product widget (value is a JSON string or array)\nlet listV = firstDefined(getVal(src, 'configurablelist'), getVal(src, 'widget'), getVal(src, 'product'), src.products, src.items);\nlet rows = [];\nif (typeof listV === 'string') {\n  try { rows = JSON.parse(listV); } catch (e) { rows = []; }\n} else if (Array.isArray(listV)) {\n  rows = listV;\n}\nif (Array.isArray(rows)) {\n  for (let i = 0; i < rows.length; i++) {\n    const row = rows[i] || {};\n    let name = firstDefined(row.Product, row.product, row.item_name, row.Item);\n    if (name == null) continue;\n    name = cleanName(name);\n    if (!name || name === '-- None --') continue;\n    let qty = Number(firstDefined(row.Quantity, row.quantity, row.qty));\n    if (!Number.isFinite(qty) || qty <= 0) continue;\n    map[name] = (map[name] || 0) + qty;\n  }\n}\n\n// Fallback: flat Product N / Quantity N fields (generic forms)\nfor (let i = 1; i <= 20; i++) {\n  let name = firstDefined(src['Product ' + i], src['product_' + i]);\n  if (name == null) continue;\n  name = cleanName(name);\n  if (!name || name === '-- None --') continue;\n  let qty = Number(firstDefined(src['Quantity ' + i], src['quantity_' + i]));\n  if (!Number.isFinite(qty) || qty <= 0) continue;\n  map[name] = (map[name] || 0) + qty;\n}\n\nconst names = Object.keys(map);\nif (names.length === 0) {\n  return [{ json: Object.assign({}, cust, { item_name: '', quantity: 0 }) }];\n}\nreturn names.map(function (name) {\n  return { json: Object.assign({}, cust, { item_name: name, quantity: map[name] }) };\n});"
+      },
+      "id": "5b6f6a42-d2cd-40fe-883a-6936448dd7ff",
+      "name": "Parse Cart",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -736,
+        -80
+      ]
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "value": "s8ulhWOokWUWRkmF",
+          "mode": "list",
+          "cachedResultUrl": "/workflow/s8ulhWOokWUWRkmF",
+          "cachedResultName": "My Sub-Workflow 1 (material store)"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "item_name": "={{ $json.item_name }}",
+            "quantity": "={{ $json.quantity }}"
+          },
+          "schema": [
+            {
+              "id": "item_name",
+              "displayName": "item_name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "quantity",
+              "displayName": "quantity",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": false
+            }
+          ]
+        },
+        "mode": "each",
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      },
+      "id": "d6d4c846-049c-4966-8dac-d69e73b5c5b3",
+      "name": "Check Stock",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.3,
+      "position": [
+        -576,
+        -80
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Aggregate all per-line stock-check results into one order summary.\nconst results = $('Check Stock').all().map(function (r) { return r.json; });\nconst cust = $('Parse Cart').first().json || {};\nconst order_id = 'ORD-' + Date.now();\nconst ts = new Date().toISOString();\n\nconst items_ok = [];\nconst items_failed = [];\nlet grand = 0;\n\nfor (let k = 0; k < results.length; k++) {\n  const r = results[k];\n  if (r && r.success) {\n    items_ok.push({\n      Item_Name: r.item_name,\n      SKU: r.sku || '',\n      Quantity: r.quantity,\n      Unit_Price: Number(r.unit_price) || 0,\n      Total_Price: Number(r.total_price) || 0,\n      remaining_after: Number(r.remaining_after) || 0,\n    });\n    grand += Number(r.total_price) || 0;\n  } else if (r) {\n    items_failed.push({\n      Item_Name: r.item_name || '',\n      Quantity: r.quantity || 0,\n      reason: r.reason || 'UNAVAILABLE',\n    });\n  }\n}\ngrand = Number(grand.toFixed(2));\n\nconst okLines = items_ok.map(function (i) {\n  return '- ' + i.Quantity + 'x ' + i.Item_Name + ' = ' + i.Total_Price;\n}).join('\\n');\n\nlet confirm_message = 'Hello ' + (cust.customer_name || '') + ', your order ' + order_id + ' is confirmed!\\n' + okLines + '\\nTotal Amount: ' + grand + '.';\nif (items_failed.length > 0) {\n  confirm_message += '\\n\\nNote - these items could not be fulfilled: ' + items_failed.map(function (i) { return i.Item_Name + ' (' + i.reason + ')'; }).join(', ') + '.';\n}\n\nconst failure_message = 'Sorry ' + (cust.customer_name || '') + ', we could not place your order. Unavailable items: ' + items_failed.map(function (i) { return i.Item_Name + ' (' + i.reason + ')'; }).join(', ') + '.';\n\nreturn [{\n  json: {\n    Order_ID: order_id,\n    Customer_Name: cust.customer_name || '',\n    Phone: cust.phone || '',\n    chatId: cust.chatId || '',\n    Delivery_Address: cust.address || '',\n    email: cust.email || '',\n    items_ok: items_ok,\n    items_failed: items_failed,\n    grand_total: grand,\n    ok_count: items_ok.length,\n    failed_count: items_failed.length,\n    has_success: items_ok.length > 0,\n    has_failure: items_failed.length > 0,\n    Timestamp: ts,\n    Status: 'CONFIRMED',\n    confirm_message: confirm_message,\n    failure_message: failure_message,\n  },\n}];"
+      },
+      "id": "9c449706-5744-4e40-b5b6-5c131199de69",
+      "name": "Build Cart Result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "hassuccess",
+              "leftValue": "={{ $json.has_success }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "7bdc1e63-f1c5-4315-8511-f03a255e023b",
+      "name": "Order Has Success?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -64,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Emit one item per successful line so stock can be deducted and rows recorded.\nconst s = $('Build Cart Result').first().json || {};\nconst ok = s.items_ok || [];\nreturn ok.map(function (li) {\n  return {\n    json: {\n      Order_ID: s.Order_ID,\n      Customer_Name: s.Customer_Name,\n      Phone: s.Phone,\n      Delivery_Address: s.Delivery_Address,\n      Item_Name: li.Item_Name,\n      SKU: li.SKU,\n      Quantity: li.Quantity,\n      Unit_Price: li.Unit_Price,\n      Total_Price: li.Total_Price,\n      remaining_after: li.remaining_after,\n      email: s.email,\n      Timestamp: s.Timestamp,\n      Status: 'CONFIRMED',\n    },\n  };\n});"
+      },
+      "id": "d2a3a412-0cb5-41f8-b9ae-8bdf618fab35",
+      "name": "Split OK Lines",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Inventory"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "matchingColumns": [
+            "Item_Name"
+          ],
+          "value": {
+            "Item_Name": "={{ $json.Item_Name }}",
+            "Stock_Count": "={{ $json.remaining_after }}"
+          },
+          "schema": [
+            {
+              "id": "Item_Name",
+              "displayName": "Item_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Stock_Count",
+              "displayName": "Stock_Count",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "24b4fe37-8442-4a84-905a-b81abbb11463",
+      "name": "Deduct Stock",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        400,
+        -112
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Orders"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Order_ID": "={{ $json.Order_ID }}",
+            "Customer_Name": "={{ $json.Customer_Name }}",
+            "Phone": "={{ $json.Phone }}",
+            "Delivery_Address": "={{ $json.Delivery_Address }}",
+            "Item_Name": "={{ $json.Item_Name }}",
+            "SKU": "={{ $json.SKU }}",
+            "Quantity": "={{ $json.Quantity }}",
+            "Unit_Price": "={{ $json.Unit_Price }}",
+            "Total_Price": "={{ $json.Total_Price }}",
+            "Timestamp": "={{ $json.Timestamp }}",
+            "Status": "={{ $json.Status }}"
+          },
+          "schema": [
+            {
+              "id": "Order_ID",
+              "displayName": "Order_ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Customer_Name",
+              "displayName": "Customer_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Phone",
+              "displayName": "Phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Delivery_Address",
+              "displayName": "Delivery_Address",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Item_Name",
+              "displayName": "Item_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "SKU",
+              "displayName": "SKU",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Quantity",
+              "displayName": "Quantity",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Unit_Price",
+              "displayName": "Unit_Price",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Total_Price",
+              "displayName": "Total_Price",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "14e877d4-09c1-47d2-aa14-70556c3e7cfc",
+      "name": "Record Order",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        688,
+        -80
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://7107.api.greenapi.com/waInstance71073269254/sendMessage/523d343606504a558eb68b31123eec739c323fca91d84a719c",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "chatId",
+              "value": "={{ $('Build Cart Result').first().json.chatId }}"
+            },
+            {
+              "name": "message",
+              "value": "={{ $('Build Cart Result').first().json.confirm_message }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "33dc666e-3504-45fb-ac3c-a93020775832",
+      "name": "WhatsApp Confirm (Green API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        896,
+        -128
+      ],
+      "executeOnce": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Build a styled multi-line HTML invoice and attach it as a binary file.\nconst o = $('Build Cart Result').first().json || {};\nconst items = o.items_ok || [];\n\nlet rows = '';\nfor (let i = 0; i < items.length; i++) {\n  const it = items[i];\n  rows += '<tr style=\"border-bottom:1px solid #ddd;\">'\n    + '<td style=\"padding:8px;\">' + it.Item_Name + ' <span style=\"color:#999;\">(' + (it.SKU || '') + ')</span></td>'\n    + '<td style=\"padding:8px;text-align:right;\">' + it.Quantity + '</td>'\n    + '<td style=\"padding:8px;text-align:right;\">' + it.Unit_Price + '</td>'\n    + '<td style=\"padding:8px;text-align:right;\">' + it.Total_Price + '</td>'\n    + '</tr>';\n}\n\nconst html = '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Invoice ' + o.Order_ID + '</title></head>'\n  + '<body style=\"font-family:Arial,sans-serif;color:#333;max-width:640px;margin:0 auto;padding:24px;\">'\n  + '<h1 style=\"color:#2c3e50;border-bottom:3px solid #e67e22;padding-bottom:8px;\">Building Material Store</h1>'\n  + '<h2 style=\"color:#7f8c8d;\">Order Invoice</h2>'\n  + '<p><strong>Order ID:</strong> ' + o.Order_ID + '<br/><strong>Date:</strong> ' + o.Timestamp + '</p>'\n  + '<h3>Customer</h3><p>' + o.Customer_Name + '<br/>' + o.Phone + '<br/>' + o.Delivery_Address + '</p>'\n  + '<h3>Order Details</h3>'\n  + '<table style=\"width:100%;border-collapse:collapse;\"><thead>'\n  + '<tr style=\"background:#2c3e50;color:#fff;\"><th style=\"padding:8px;text-align:left;\">Item</th><th style=\"padding:8px;text-align:right;\">Qty</th><th style=\"padding:8px;text-align:right;\">Unit Price</th><th style=\"padding:8px;text-align:right;\">Total</th></tr>'\n  + '</thead><tbody>' + rows + '</tbody>'\n  + '<tfoot><tr><td colspan=\"3\" style=\"padding:8px;text-align:right;font-weight:bold;\">Total Amount</td><td style=\"padding:8px;text-align:right;font-weight:bold;font-size:18px;color:#27ae60;\">' + o.grand_total + '</td></tr></tfoot>'\n  + '</table>'\n  + '<p style=\"margin-top:24px;color:#27ae60;font-weight:bold;\">Status: ' + o.Status + '</p>'\n  + '<p style=\"font-size:12px;color:#999;margin-top:32px;\">Thank you for your order.</p>'\n  + '</body></html>';\n\nconst binaryData = await this.helpers.prepareBinaryData(Buffer.from(html, 'utf8'), 'invoice-' + o.Order_ID + '.html', 'text/html');\n\nreturn [{\n  json: {\n    Order_ID: o.Order_ID,\n    Customer_Name: o.Customer_Name,\n    email: o.email,\n    grand_total: o.grand_total,\n    ok_count: o.ok_count,\n  },\n  binary: { data: binaryData },\n}];"
+      },
+      "id": "b8c3c811-5ad3-4b65-9c2f-20e01106c612",
+      "name": "Build Invoice",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1104,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.email || 'orders@example.com' }}",
+        "subject": "=Your Order Invoice {{ $json.Order_ID }}",
+        "message": "=<h2>Thank you for your order, {{ $json.Customer_Name }}!</h2>\n<p>Your order <strong>{{ $json.Order_ID }}</strong> with {{ $json.ok_count }} item(s) has been confirmed.</p>\n<p><strong>Total Amount:</strong> {{ $json.grand_total }}</p>\n<p>Your detailed invoice is attached to this email.</p>",
+        "options": {
+          "appendAttribution": false,
+          "attachmentsUi": {
+            "attachmentsBinary": [
+              {}
+            ]
+          }
+        }
+      },
+      "id": "af882e6b-900b-4160-afdc-72024398c4b7",
+      "name": "Email Invoice",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1328,
+        64
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://7107.api.greenapi.com/waInstance71073269254/sendMessage/523d343606504a558eb68b31123eec739c323fca91d84a719c",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "chatId",
+              "value": "={{ $('Build Cart Result').first().json.chatId }}"
+            },
+            {
+              "name": "message",
+              "value": "={{ $('Build Cart Result').first().json.failure_message }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "da479ed4-d7df-48d9-969c-0231665e6787",
+      "name": "WhatsApp Failure (Green API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        112,
+        48
+      ],
+      "executeOnce": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Inventory"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "Item_Name",
+              "lookupValue": "={{ $json['Item Name'] }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "9a47919c-4f78-406a-b342-02bfc5364c21",
+      "name": "Lookup Inventory1",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1472,
+        1760
+      ],
+      "alwaysOutputData": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Combine form input with the inventory lookup result.\nconst form = $('Restock Form1').first().json || {};\nconst item_name = form['Item Name'] != null ? String(form['Item Name']).trim() : '';\nconst new_stock = Number(form['New Stock Volume']);\n\nlet rows = [];\ntry { rows = $('Lookup Inventory1').all(); } catch (e) { rows = []; }\nconst matched = rows\n  .map(r => r.json)\n  .filter(j => j && j.Item_Name != null && String(j.Item_Name).trim() === item_name);\n\nconst found = matched.length > 0;\nconst previous_stock = found && matched[0].Stock_Count != null ? Number(matched[0].Stock_Count) : null;\n\nreturn [{\n  json: {\n    item_name,\n    new_stock: Number.isFinite(new_stock) ? new_stock : null,\n    previous_stock,\n    found,\n    timestamp: new Date().toISOString(),\n  },\n}];"
+      },
+      "id": "6b7f6afe-5c0d-4798-9c31-038470b159ce",
+      "name": "Evaluate Restock1",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1248,
+        1760
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "found",
+              "leftValue": "={{ $json.found }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "589c6a9a-738e-45ba-bfc4-65c25f049f19",
+      "name": "Item Found?1",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -1024,
+        1760
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Inventory"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "matchingColumns": [
+            "Item_Name"
+          ],
+          "value": {
+            "Item_Name": "={{ $json.item_name }}",
+            "Stock_Count": "={{ $json.new_stock }}"
+          },
+          "schema": [
+            {
+              "id": "Item_Name",
+              "displayName": "Item_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Stock_Count",
+              "displayName": "Stock_Count",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "eed6e6f8-38ab-4271-82c8-526e5375e9e8",
+      "name": "Update Inventory Stock1",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -800,
+        1664
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Audit_Logs"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Item_Name": "={{ $('Evaluate Restock1').item.json.item_name }}",
+            "Previous_Stock": "={{ $('Evaluate Restock1').item.json.previous_stock }}",
+            "New_Stock": "={{ $('Evaluate Restock1').item.json.new_stock }}",
+            "Action": "RESTOCK",
+            "Timestamp": "={{ $('Evaluate Restock1').item.json.timestamp }}",
+            "Source": "Manager Form"
+          },
+          "schema": [
+            {
+              "id": "Item_Name",
+              "displayName": "Item_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Previous_Stock",
+              "displayName": "Previous_Stock",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "New_Stock",
+              "displayName": "New_Stock",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Action",
+              "displayName": "Action",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Source",
+              "displayName": "Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "48c2d8e9-6761-474d-8e8a-719e9c3e5d25",
+      "name": "Log Restock (Audit)1",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -576,
+        1664
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "completion",
+        "completionTitle": "Stock Updated",
+        "completionMessage": "=Stock for {{ $('Evaluate Restock1').item.json.item_name }} updated to {{ $('Evaluate Restock1').item.json.new_stock }} units.",
+        "options": {}
+      },
+      "id": "5f09df8f-dbb9-4e33-bc28-95a58a939dc2",
+      "name": "Restock Confirmed1",
+      "type": "n8n-nodes-base.form",
+      "typeVersion": 2.5,
+      "position": [
+        -352,
+        1664
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Audit_Logs"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Item_Name": "={{ $('Evaluate Restock1').item.json.item_name }}",
+            "Previous_Stock": "",
+            "New_Stock": "={{ $('Evaluate Restock1').item.json.new_stock }}",
+            "Action": "RESTOCK_FAILED_ITEM_NOT_FOUND",
+            "Timestamp": "={{ $('Evaluate Restock1').item.json.timestamp }}",
+            "Source": "Manager Form"
+          },
+          "schema": [
+            {
+              "id": "Item_Name",
+              "displayName": "Item_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Previous_Stock",
+              "displayName": "Previous_Stock",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "New_Stock",
+              "displayName": "New_Stock",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Action",
+              "displayName": "Action",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Source",
+              "displayName": "Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "83ad21a9-c3e8-48e3-acb6-604ad9fe9896",
+      "name": "Log Failed Restock (Audit)1",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -800,
+        1856
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "completion",
+        "completionTitle": "Item Not Found",
+        "completionMessage": "=No inventory item named \"{{ $('Evaluate Restock1').item.json.item_name }}\" was found. The attempt has been logged. Please check the item name and try again.",
+        "options": {}
+      },
+      "id": "5949069e-0304-41d7-8624-5dcae1bad09f",
+      "name": "Item Not Found1",
+      "type": "n8n-nodes-base.form",
+      "typeVersion": 2.5,
+      "position": [
+        -576,
+        1856
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "content": "Global erro Hndler",
+        "color": "#FFFFFF"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        368
+      ],
+      "id": "437515e4-356b-40da-8111-71fd7aea60f8",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "content": "Master Order Processing",
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1296,
+        -160
+      ],
+      "id": "48ae09f9-99e7-47e0-9b5d-aed82d86a7a0",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "item_name"
+            },
+            {
+              "name": "quantity",
+              "type": "number"
+            }
+          ]
+        }
+      },
+      "id": "0d3e6dea-e804-4765-976f-12078c2c391e",
+      "name": "When Called by Order Workflow",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -1728,
+        2480
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Atomic balance check. Never throws so the parent execution loop is safe.\nconst inputs = $('When Called by Order Workflow').first().json || {};\nconst item_name = (inputs.item_name != null) ? String(inputs.item_name).trim() : '';\nconst quantity = Number(inputs.quantity);\n\n// Read the inventory lookup result (may be empty if no match / lookup failed).\nlet rows = [];\ntry { rows = $('Lookup Inventory2').all(); } catch (e) { rows = []; }\nconst matched = rows\n  .map(r => r.json)\n  .filter(j => j && j.Item_Name != null && String(j.Item_Name).trim() === item_name);\n\nif (matched.length === 0) {\n  return [{ json: { success: false, reason: 'ITEM_NOT_FOUND', item_name, quantity, low_stock: false } }];\n}\n\nconst row = matched[0];\nconst stock_count = Number(row.Stock_Count) || 0;\nconst unit_price = Number(row.Unit_Price) || 0;\nconst low_stock_threshold = Number(row.Low_Stock_Threshold) || 0;\nconst sku = row.SKU != null ? String(row.SKU) : '';\n\nif (!Number.isFinite(quantity) || quantity <= 0) {\n  return [{ json: { success: false, reason: 'INVALID_QUANTITY', item_name, quantity, available: stock_count, low_stock: false } }];\n}\n\nif (quantity > stock_count) {\n  return [{ json: { success: false, reason: 'INSUFFICIENT_STOCK', item_name, quantity, available: stock_count, low_stock: false } }];\n}\n\nconst remaining_after = stock_count - quantity;\nconst total_price = Number((unit_price * quantity).toFixed(2));\nconst low_stock = remaining_after <= low_stock_threshold;\n\nreturn [{\n  json: {\n    success: true,\n    reason: 'OK',\n    item_name,\n    sku,\n    quantity,\n    unit_price,\n    stock_count,\n    remaining_after,\n    total_price,\n    low_stock,\n    low_stock_threshold,\n  },\n}];"
+      },
+      "id": "fe518de4-3a91-4c7b-9463-c0b3cac43808",
+      "name": "Balance Check",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1280,
+        2480
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "low",
+              "leftValue": "={{ $json.low_stock }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "6a80109f-9b4e-4663-b8cd-3b5d1eb4ddd8",
+      "name": "Is Low Stock?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -1056,
+        2480
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Build the dynamic restock link from the environment base URL.\nconst r = $('Balance Check').first().json;\nconst base = ($env.WEBHOOK_URL || '').replace(/\\/$/, '');\nconst restock_url = base + '/form/restock?item=' + encodeURIComponent(r.item_name || '');\nreturn [{ json: Object.assign({}, r, { restock_url }) }];"
+      },
+      "id": "4b9db05d-2649-4c86-badb-b91d0495a884",
+      "name": "Prepare Restock Link",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -832,
+        2400
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "contact@example.com",
+        "subject": "={{ \"LOW STOCK ALERT: \" + $json.item_name }}",
+        "message": "=<h2 style=\"color:#e67e22;\">Low Stock Alert</h2>\n<p>The following item has reached or fallen below its low-stock threshold:</p>\n<table style=\"border-collapse:collapse;font-family:Arial,sans-serif;\">\n  <tr><td style=\"padding:6px;font-weight:bold;\">Item</td><td style=\"padding:6px;\">{{ $json.item_name }}</td></tr>\n  <tr><td style=\"padding:6px;font-weight:bold;\">Remaining Stock</td><td style=\"padding:6px;\">{{ $json.remaining_after }}</td></tr>\n  <tr><td style=\"padding:6px;font-weight:bold;\">Threshold</td><td style=\"padding:6px;\">{{ $json.low_stock_threshold }}</td></tr>\n</table>\n<p style=\"margin-top:16px;\"><a href=\"{{ $json.restock_url }}\" style=\"background:#27ae60;color:#fff;padding:10px 16px;text-decoration:none;border-radius:4px;\">Restock Now</a></p>\n<p style=\"font-size:12px;color:#888;\">{{ $json.restock_url }}</p>",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "644143f0-e2a9-4423-9465-8cd1fc4b954b",
+      "name": "Email Manager (Low Stock)",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        -608,
+        2304
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://7107.api.greenapi.com/waInstance71073269254/sendMessage/523d343606504a558eb68b31123eec739c323fca91d84a719c",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "chatId"
+            },
+            {
+              "name": "message",
+              "value": "=LOW STOCK: {{ $json.item_name }} at {{ $json.remaining_after }} units (threshold {{ $json.low_stock_threshold }}). Restock: {{ $json.restock_url }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "dd1e8722-fe21-41fc-a06f-183595195f84",
+      "name": "WhatsApp Manager (Green API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -608,
+        2496
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Always return the clean balance-check result to the parent workflow,\n// regardless of which branch (low-stock alert or not) executed.\nconst r = $('Balance Check').first().json;\nreturn [{ json: r }];"
+      },
+      "id": "c85830ce-85e6-47b5-bf49-e9bf1877717e",
+      "name": "Return Result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -384,
+        2576
+      ]
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Inventory"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "Item_Name",
+              "lookupValue": "={{ $json.item_name }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "a20c80e4-86a4-461e-acb3-faac468d223f",
+      "name": "Lookup Inventory2",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1504,
+        2480
+      ],
+      "alwaysOutputData": true,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "content": "Stock Calculation",
+        "color": "#312020"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -144,
+        2384
+      ],
+      "id": "0911daff-ced9-4f6c-936d-c69f643273c1",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "content": "Restock Portal)",
+        "color": "#BCEAA4"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        112,
+        1712
+      ],
+      "id": "571a5627-4e98-4115-af0e-0961374554e8",
+      "name": "Sticky Note4"
+    },
+    {
+      "parameters": {
+        "formTitle": "Inventory Manager",
+        "formDescription": "Add a new product or update an existing one. If the Item Name already exists it will be updated, otherwise a new product is added.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Item Name",
+              "placeholder": "e.g. Cement",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Stock Count",
+              "fieldType": "number",
+              "placeholder": "e.g. 100",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Unit Price",
+              "fieldType": "number",
+              "placeholder": "e.g. 850",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "SKU",
+              "placeholder": "e.g. CEM-01"
+            },
+            {
+              "fieldLabel": "Low Stock Threshold",
+              "fieldType": "number",
+              "placeholder": "e.g. 10"
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Save Product",
+          "path": "inventory"
+        }
+      },
+      "id": "124b6903-350d-432a-af49-159799dcab6f",
+      "name": "Inventory Form",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.6,
+      "position": [
+        -1552,
+        3072
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "jsCode": "const f = $('Inventory Form').first().json || {};\nconst item = f['Item Name'] != null ? String(f['Item Name']).trim() : '';\nconst stock = Number(f['Stock Count']);\nconst price = Number(f['Unit Price']);\nconst sku = f['SKU'] != null ? String(f['SKU']).trim() : '';\nconst threshold = Number(f['Low Stock Threshold']);\nreturn [{\n  json: {\n    Item_Name: item,\n    Stock_Count: Number.isFinite(stock) ? stock : 0,\n    Unit_Price: Number.isFinite(price) ? price : 0,\n    SKU: sku,\n    Low_Stock_Threshold: Number.isFinite(threshold) ? threshold : 0,\n  },\n}];"
+      },
+      "id": "3020e572-00df-4a97-a0f1-0c3b25602946",
+      "name": "Normalize",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1328,
+        3072
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "list",
+          "value": "270342241",
+          "cachedResultName": "Inventory"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [
+            "Item_Name"
+          ],
+          "schema": [
+            {
+              "id": "Item_Name",
+              "displayName": "Item_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Stock_Count",
+              "displayName": "Stock_Count",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Is_Available_In_Shop",
+              "displayName": "Is_Available_In_Shop",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Unit_Price",
+              "displayName": "Unit_Price",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "SKU",
+              "displayName": "SKU",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Low_Stock_Threshold",
+              "displayName": "Low_Stock_Threshold",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {
+          "handlingExtraData": "insertInNewColumn"
+        }
+      },
+      "id": "497d3610-4734-472c-9226-bf2e662457c7",
+      "name": "Upsert Product",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1104,
+        3072
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1mVzAnP6nUAprWz1zqUMd3CKkTTqsDy76WIl4sElT_TA",
+          "cachedResultName": "Store Inventory"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "list",
+          "value": "1662320801",
+          "cachedResultName": "Audit_Logs"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Item_Name": "={{ $('Normalize').item.json.Item_Name }}",
+            "Previous_Stock": "",
+            "New_Stock": "={{ $('Normalize').item.json.Stock_Count }}",
+            "Action": "INVENTORY_UPSERT",
+            "Timestamp": "={{ $now.toISO() }}",
+            "Source": "Inventory Manager Form"
+          },
+          "schema": [
+            {
+              "id": "Item_Name",
+              "displayName": "Item_Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Previous_Stock",
+              "displayName": "Previous_Stock",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "New_Stock",
+              "displayName": "New_Stock",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Action",
+              "displayName": "Action",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "Source",
+              "displayName": "Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "095497c2-099d-4a89-8a3a-a37e317de5dd",
+      "name": "Log Audit",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -880,
+        3072
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "content": "inventry manager"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -400,
+        3008
+      ],
+      "id": "7e556cb1-67ee-4dec-96b5-cda18e3a58b1",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "path": "9fe0455f-f8ae-4cb2-a69b-f5240ae137da",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -1472,
+        1904
+      ],
+      "id": "77b0d8e4-b046-4a56-aa6c-c822427ddd72",
+      "name": "Webhook",
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    }
+  ],
+  "connections": {
+    "On Workflow Error": {
+      "main": [
+        [
+          {
+            "node": "Format Error Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Error Payload": {
+      "main": [
+        [
+          {
+            "node": "Send Admin Alert Email",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Log to Error_Logs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Order Webhook": {
+      "main": [
+        [
+          {
+            "node": "Parse Cart",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Cart": {
+      "main": [
+        [
+          {
+            "node": "Check Stock",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Stock": {
+      "main": [
+        [
+          {
+            "node": "Build Cart Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Cart Result": {
+      "main": [
+        [
+          {
+            "node": "Order Has Success?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Order Has Success?": {
+      "main": [
+        [
+          {
+            "node": "Split OK Lines",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "WhatsApp Failure (Green API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split OK Lines": {
+      "main": [
+        [
+          {
+            "node": "Deduct Stock",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Deduct Stock": {
+      "main": [
+        [
+          {
+            "node": "Record Order",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Record Order": {
+      "main": [
+        [
+          {
+            "node": "WhatsApp Confirm (Green API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WhatsApp Confirm (Green API)": {
+      "main": [
+        [
+          {
+            "node": "Build Invoice",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Invoice": {
+      "main": [
+        [
+          {
+            "node": "Email Invoice",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lookup Inventory1": {
+      "main": [
+        [
+          {
+            "node": "Evaluate Restock1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Evaluate Restock1": {
+      "main": [
+        [
+          {
+            "node": "Item Found?1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Item Found?1": {
+      "main": [
+        [
+          {
+            "node": "Update Inventory Stock1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Log Failed Restock (Audit)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Inventory Stock1": {
+      "main": [
+        [
+          {
+            "node": "Log Restock (Audit)1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Restock (Audit)1": {
+      "main": [
+        [
+          {
+            "node": "Restock Confirmed1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Failed Restock (Audit)1": {
+      "main": [
+        [
+          {
+            "node": "Item Not Found1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "When Called by Order Workflow": {
+      "main": [
+        [
+          {
+            "node": "Lookup Inventory2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Balance Check": {
+      "main": [
+        [
+          {
+            "node": "Is Low Stock?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is Low Stock?": {
+      "main": [
+        [
+          {
+            "node": "Prepare Restock Link",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Return Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Restock Link": {
+      "main": [
+        [
+          {
+            "node": "Email Manager (Low Stock)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "WhatsApp Manager (Green API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WhatsApp Manager (Green API)": {
+      "main": [
+        [
+          {
+            "node": "Return Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lookup Inventory2": {
+      "main": [
+        [
+          {
+            "node": "Balance Check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Inventory Form": {
+      "main": [
+        [
+          {
+            "node": "Normalize",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize": {
+      "main": [
+        [
+          {
+            "node": "Upsert Product",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upsert Product": {
+      "main": [
+        [
+          {
+            "node": "Log Audit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Lookup Inventory1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "active": false
+}

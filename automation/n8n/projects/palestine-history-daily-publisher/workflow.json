@@ -1,0 +1,596 @@
+{
+  "name": "Palestine History Daily Post",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "palestine_roadmap"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "status",
+              "keyValue": "pending"
+            }
+          ]
+        },
+        "limit": 1,
+        "orderBy": true,
+        "orderByColumn": "day",
+        "orderByDirection": "ASC"
+      },
+      "id": "2e604932-ee4d-49e2-8805-e5395363abbc",
+      "name": "Get Next Topic",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        6800,
+        2848
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Write today's post for a daily Palestine history series. Day {{ $json.day }} of the roadmap. Topic: {{ $json.topic }}. Focus: {{ $json.focus }}. Research it with at least 4 Wikipedia lookups before writing.",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "You write a daily history series that presents the Palestinian perspective and advocates for Palestinian rights and dignity. The series is openly pro-Palestine and built on verifiable evidence.\n\nRules:\n- Use the search tool. Prefer reputable and primary sources: UN agencies (OCHA, UNRWA, OHCHR), ICJ and ICC documents, Human Rights Watch, Amnesty, B'Tselem, Al Haq, Al Jazeera, Reuters, AP, BBC, Institute for Palestine Studies, and academic historians.\n- Every fact, date, figure and quote must come from a source you retrieved. Never invent anything. If figures are disputed, say so.\n- Caption: strong hook in the first line, then 3 to 5 short paragraphs, a closing line, then a final line starting with \"Sources:\" naming 2 to 4 sources. Maximum 1500 characters in total. Do NOT include hashtags in the caption. Plain text only, no HTML or markdown, and avoid the characters < and >.\n- Criticize policies and governments, never people for their identity. No dehumanizing language, no incitement, no antisemitism or hatred toward any group.\n- imagePrompt: a respectful illustration, archival-style map, or symbolic artwork (olive trees, keys, embroidery, old city architecture) suited to the topic. No gore, no violence, no real identifiable people, no logos, and little or no text in the image.\n- topicHashtags: 8 to 12 relevant hashtags, each starting with #, no spaces. Do not repeat #FreePalestine.\n- sources: the real URLs you used.",
+          "maxIterations": 8
+        }
+      },
+      "id": "37385946-2583-4fcf-92c6-24cfcd13dbc0",
+      "name": "Research And Caption Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        7008,
+        2832
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {},
+      "id": "d6f9f4f6-7f5b-44c2-b942-e628ac8c2bd6",
+      "name": "wikipedia_search",
+      "type": "@n8n/n8n-nodes-langchain.toolWikipedia",
+      "typeVersion": 1,
+      "position": [
+        7152,
+        3136
+      ]
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{ \"caption\": \"Hook line, then 3-5 short paragraphs of researched history, then a closing line, then Sources: Name1, Name2, Name3\", \"imagePrompt\": \"Illustration prompt for the post image\", \"topicHashtags\": [\"#Nakba\", \"#PalestineHistory\"], \"sources\": [ { \"title\": \"Source title\", \"url\": \"https://example.org/article\" } ] }"
+      },
+      "id": "f44139ce-634a-439d-8456-0d218de2251d",
+      "name": "Post Parser",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        7280,
+        3136
+      ],
+      "retryOnFail": false,
+      "alwaysOutputData": false,
+      "executeOnce": false,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Write today's post for a daily Palestine history series.\n\nTopic: {{ $('Get Next Topic').item.json.topic }}\nFocus areas: {{ $('Get Next Topic').item.json.focus }}\n\n",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "You write a daily history series that presents the Palestinian perspective and advocates for Palestinian rights and dignity. The series is openly pro-Palestine and built on verifiable evidence.\n",
+          "maxIterations": 3
+        }
+      },
+      "id": "d8bd23d8-02e3-473e-91e8-841914f848c8",
+      "name": "Caption Without Search Fallback",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        7440,
+        3024
+      ]
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{ \"caption\": \"Hook line, then 3-5 short paragraphs, then a closing line, then Sources: Name1, Name2\", \"imagePrompt\": \"Illustration prompt for the post image\", \"topicHashtags\": [\"#PalestineHistory\"], \"sources\": [ { \"title\": \"Source name\", \"url\": \"https://example.org\" } ] }"
+      },
+      "id": "c221af4b-9ca9-4571-808d-ca4eaa1dac30",
+      "name": "Fallback Post Parser",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        7536,
+        3264
+      ],
+      "retryOnFail": false
+    },
+    {
+      "parameters": {
+        "url": "=https://gen.pollinations.ai/image/{{ encodeURIComponent(\"Square 1:1 social media illustration, respectful and artistic, no text. \" + $json.output.imagePrompt) }}?width=1024&height=1024&seed={{ Math.floor(Math.random() * 100000) }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpTemplatedCustomAuth",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          },
+          "timeout": 120000
+        }
+      },
+      "id": "dd8a0e2f-f694-418b-8b0e-2ce6a0feb4e6",
+      "name": "Generate Post Image (Free)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        7696,
+        2848
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 10000
+    },
+    {
+      "parameters": {
+        "operation": "sendPhoto",
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "binaryData": true,
+        "additionalFields": {}
+      },
+      "id": "2bc01870-ddd0-4a43-86d0-24db62aa0706",
+      "name": "Send Image To Me",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        8000,
+        2736
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "=Tap the caption below to copy it, then press the Instagram button.\n\n<code>{{ $('Build Final Caption').item.json.finalCaption.replaceAll('&', '&amp;') }}</code>",
+        "replyMarkup": "inlineKeyboard",
+        "inlineKeyboard": {
+          "rows": [
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "Open Instagram",
+                    "additionalFields": {
+                      "url": "https://www.instagram.com/"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "b021e37b-0abc-4f1e-bde0-3b026cc7b5eb",
+      "name": "Send Caption To Me With Instagram Button",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        8304,
+        2736
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "palestine_roadmap"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyValue": "={{ $('Get Next Topic').item.json.id }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "status": "posted"
+          },
+          "schema": [
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "3c032bb1-8683-451e-85da-dd997064e56d",
+      "name": "Mark Topic As Posted",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        8608,
+        2736
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "sendPhoto",
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "binaryData": true,
+        "additionalFields": {}
+      },
+      "id": "5fc95f94-a279-4694-8682-de8127276676",
+      "name": "Send Image To Channel",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        8000,
+        2976
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "={{ $('Build Final Caption').item.json.finalCaption.replaceAll('&', '&amp;') }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "12f96434-32c4-4954-8509-b7d4821cf3c6",
+      "name": "Send Caption To Channel",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        8304,
+        2976
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "sendTo": "contact@example.com",
+        "subject": "=Today's Palestine history post: {{ $('Get Next Topic').item.json.topic }}",
+        "message": "=<div style=\"font-family:Arial,sans-serif;max-width:600px\"><p>Today's post is ready. The image is attached: save it to your phone. Copy the caption below, then press the button.</p><p style=\"text-align:center;margin:24px 0\"><a href=\"https://www.instagram.com/\" style=\"background:#E1306C;color:#ffffff;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:bold\">Open Instagram</a></p><div style=\"background:#f4f4f4;padding:16px;border-radius:8px\">{{ $('Build Final Caption').item.json.finalCaption.replaceAll('&', '&amp;').split('\\n').join('<br>') }}</div></div>",
+        "options": {
+          "appendAttribution": false,
+          "attachmentsUi": {
+            "attachmentsBinary": [
+              {}
+            ]
+          }
+        }
+      },
+      "id": "3e9ab2f8-cfc6-4b34-9314-413abce42399",
+      "name": "Email Post With Instagram Button",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        8000,
+        3216
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {},
+      "id": "074f4282-d46c-41ff-b7ef-5f1b2f9e1b65",
+      "name": "Post Now Button",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        6496,
+        2976
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Daily Palestine history post\nEach day (or when you press Post Now) the next roadmap topic is researched, written and illustrated with Hugging Face models.\n- Telegram chat: image + tap-to-copy caption + Open Instagram button\n- Email: image attached + caption + Open Instagram button\n- Telegram channel: posted automatically\nThe topic is marked posted after your Telegram copy is delivered, so it never repeats.",
+        "height": 1024,
+        "width": 2256,
+        "color": 4
+      },
+      "id": "82552eed-2e47-46f3-be97-283bdeb33a34",
+      "name": "Sticky Note 3e5977b9",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        6480,
+        2480
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {}
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        6496,
+        2720
+      ],
+      "id": "c9f955a4-55f4-4f90-a6dd-d2eb46be52f2",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.5-flash",
+        "options": {
+          "maxOutputTokens": 204
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.1,
+      "position": [
+        7008,
+        3200
+      ],
+      "id": "f0bdef12-09c6-4285-8ec2-bd47b508ab90",
+      "name": "Google Gemini Chat Model"
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.1-flash-lite",
+        "options": {
+          "maxOutputTokens": 204
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.1,
+      "position": [
+        7360,
+        3280
+      ],
+      "id": "edae897c-65d6-4ad2-a6ac-2068af2dc28a",
+      "name": "google gemini fallback"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "90a827bb-e799-4a72-bf03-4169b8d5ad16",
+              "name": "final caption",
+              "value": "={{ $json.output.caption }}  #FreePalestine #Palestine #PalestinianHistory #Gaza #WestBank #Jerusalem #Humanrights {{ $json.output.topicHashtags.slice(0, 20).join(\" \") }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        7456,
+        2752
+      ],
+      "id": "789bd5ab-a27c-49ab-8eb6-1278cba5bf18",
+      "name": "Final caption",
+      "retryOnFail": true
+    }
+  ],
+  "connections": {
+    "Get Next Topic": {
+      "main": [
+        [
+          {
+            "node": "Research And Caption Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Research And Caption Agent": {
+      "main": [
+        [
+          {
+            "node": "Final caption",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Caption Without Search Fallback",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "wikipedia_search": {
+      "ai_tool": [
+        [
+          {
+            "node": "Research And Caption Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Post Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Research And Caption Agent",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fallback Post Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Caption Without Search Fallback",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Post Image (Free)": {
+      "main": [
+        [
+          {
+            "node": "Send Image To Me",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Send Image To Channel",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Email Post With Instagram Button",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Image To Me": {
+      "main": [
+        [
+          {
+            "node": "Send Caption To Me With Instagram Button",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Caption To Me With Instagram Button": {
+      "main": [
+        [
+          {
+            "node": "Mark Topic As Posted",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Image To Channel": {
+      "main": [
+        [
+          {
+            "node": "Send Caption To Channel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Post Now Button": {
+      "main": [
+        [
+          {
+            "node": "Get Next Topic",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get Next Topic",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Research And Caption Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "google gemini fallback": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Caption Without Search Fallback",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Final caption": {
+      "main": [
+        [
+          {
+            "node": "Generate Post Image (Free)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Caption Without Search Fallback": {
+      "main": [
+        [
+          {
+            "node": "Final caption",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "nodeGroups": []
+}

@@ -1,0 +1,327 @@
+{
+  "name": "UK Hotel Groups Gemini + Crawl4AI + Sleuth Loop",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Upload UK Hotel Groups File",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Upload File",
+              "fieldType": "file",
+              "acceptFileTypes": ".xlsx,.xls,.csv",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "d05c282f-e45a-4733-b37f-53c49f7e480b",
+      "name": "Upload File Form",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        160,
+        544
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "operation": "xlsx",
+        "binaryPropertyName": "Upload_File",
+        "options": {}
+      },
+      "id": "34144915-a8bf-4d15-a641-aeb333d5aa93",
+      "name": "Read Excel Rows",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [
+        368,
+        544
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().filter(i => i.json.Group && i.json.Group !== \"The 40 groups\" && !String(i.json.Group).startsWith(\"For each\") && !String(i.json.Group).startsWith(\"-\") && !String(i.json.Group).startsWith(\"Name,\"));"
+      },
+      "id": "02dbebae-c36d-4ae9-9117-0f46431b4bd6",
+      "name": "Filter Valid 40 Groups",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        560,
+        544
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "4406e0b8-2a60-4ce9-948a-88e7a9d78b45",
+      "name": "Loop Over 40 Groups",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        768,
+        544
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://googleapis.com",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "googlePalmApi",
+        "options": {}
+      },
+      "id": "0825cf4d-a8d8-4ddb-b5e5-ab4297880328",
+      "name": "Gemini AI Research",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1200,
+        544
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const orig = $('Loop Over 40 Groups').item.json;\nlet ai = {};\ntry {\n  let txt = $input.item.json.candidates[0].content.parts[0].text || '{}';\n  txt = txt.replace(/```json/gi, '').replace(/```/g, '').trim();\n  ai = JSON.parse(txt);\n} catch (e) {\n  ai = { comment: JSON.stringify($input.item.json.error || $input.item.json) };\n}\nreturn {\n  json: {\n    ...orig,\n    'Owner/MD: Name': ai.owner_name || orig['Owner/MD: Name'] || '',\n    'Owner/MD: Job title': ai.owner_title || orig['Owner/MD: Job title'] || '',\n    'Owner/MD: LinkedIn': ai.owner_linkedin || orig['Owner/MD: LinkedIn'] || '',\n    'Finance Director: Name': ai.fd_name || orig['Finance Director: Name'] || '',\n    'Finance Director: Job title': ai.fd_title || orig['Finance Director: Job title'] || '',\n    'Finance Director: LinkedIn': ai.fd_linkedin || orig['Finance Director: LinkedIn'] || '',\n    'Head of Engineering: Name': ai.eng_name || orig['Head of Engineering: Name'] || '',\n    'Head of Engineering: Job title': ai.eng_title || orig['Head of Engineering: Job title'] || '',\n    'Head of Engineering: LinkedIn': ai.eng_linkedin || orig['Head of Engineering: LinkedIn'] || '',\n    _domain: ai.company_domain || '',\n    _public_phones: ai.public_phones || '',\n    _public_emails: ai.public_emails || '',\n    Comments: ai.comment || orig.Comments || ''\n  }\n};"
+      },
+      "id": "14b99f2e-604f-4df1-bfe7-945a76ab6382",
+      "name": "Map Gemini Fields",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1424,
+        544
+      ]
+    },
+    {
+      "parameters": {
+        "url": "=http://docker.internal{{ encodeURIComponent($json['Owner/MD: Name']) }}&domain={{ encodeURIComponent($json._domain) }}",
+        "options": {}
+      },
+      "id": "8ffb6716-c505-4d18-a38a-b5212ef2ff18",
+      "name": "Sleuth Owner Email",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1648,
+        432
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "=http://docker.internal{{ encodeURIComponent($json['Finance Director: Name']) }}&domain={{ encodeURIComponent($json._domain) }}",
+        "options": {}
+      },
+      "id": "44ea03c6-9ac8-4bb1-bb8d-30fe7ea655b7",
+      "name": "Sleuth FD Email",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1648,
+        544
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "=http://docker.internal{{ encodeURIComponent($json['Head of Engineering: Name']) }}&domain={{ encodeURIComponent($json._domain) }}",
+        "options": {}
+      },
+      "id": "068fe2a7-9ffd-4876-a5d8-99a5cd85b83e",
+      "name": "Sleuth Eng Email",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1648,
+        672
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const row = $('Map Gemini Fields').item.json;\nconst getEm = (nodeName) => {\n  try {\n    const out = $(nodeName).item.json.output || '';\n    const m = out.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}/);\n    return m ? m[0] : '';\n  } catch (e) { return ''; }\n};\nconst { _domain, _public_phones, _public_emails, ...cleanRow } = row;\ncleanRow['Owner/MD: Email'] = getEm('Sleuth Owner Email') || cleanRow['Owner/MD: Email'] || '';\ncleanRow['Finance Director: Email'] = getEm('Sleuth FD Email') || cleanRow['Finance Director: Email'] || '';\ncleanRow['Head of Engineering: Email'] = getEm('Sleuth Eng Email') || cleanRow['Head of Engineering: Email'] || '';\nif (_public_phones || _public_emails) {\n  cleanRow.Comments = [cleanRow.Comments, _public_phones ? 'Public Phones: ' + _public_phones : '', _public_emails ? 'Public Emails: ' + _public_emails : ''].filter(Boolean).join(' | ');\n}\nreturn { json: cleanRow };"
+      },
+      "id": "ab8e0a5b-1cf5-4c9a-80df-d071e2abd4b2",
+      "name": "Save Row Result",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1856,
+        544
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "xlsx",
+        "options": {
+          "fileName": "enriched_uk_hotels.xlsx"
+        }
+      },
+      "id": "34d29f33-0c22-40f2-8476-9cc955a65e05",
+      "name": "Export Enriched Excel",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        976,
+        800
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "enrich",
+        "operation": "enrichCompany",
+        "companyIdentifier": "={{ $json['Source link'] }}"
+      },
+      "type": "n8n-nodes-dataforb2b.dataForB2B",
+      "typeVersion": 1,
+      "position": [
+        976,
+        544
+      ],
+      "id": "fa530518-9571-42c0-89b3-e74088827353",
+      "name": "Enrich company"
+    }
+  ],
+  "connections": {
+    "Upload File Form": {
+      "main": [
+        [
+          {
+            "node": "Read Excel Rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Excel Rows": {
+      "main": [
+        [
+          {
+            "node": "Filter Valid 40 Groups",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Valid 40 Groups": {
+      "main": [
+        [
+          {
+            "node": "Loop Over 40 Groups",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over 40 Groups": {
+      "main": [
+        [
+          {
+            "node": "Export Enriched Excel",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Enrich company",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini AI Research": {
+      "main": [
+        [
+          {
+            "node": "Map Gemini Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Map Gemini Fields": {
+      "main": [
+        [
+          {
+            "node": "Sleuth Owner Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sleuth Owner Email": {
+      "main": [
+        [
+          {
+            "node": "Sleuth FD Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sleuth FD Email": {
+      "main": [
+        [
+          {
+            "node": "Sleuth Eng Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sleuth Eng Email": {
+      "main": [
+        [
+          {
+            "node": "Save Row Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save Row Result": {
+      "main": [
+        [
+          {
+            "node": "Loop Over 40 Groups",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enrich company": {
+      "main": [
+        [
+          {
+            "node": "Gemini AI Research",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "active": false
+}

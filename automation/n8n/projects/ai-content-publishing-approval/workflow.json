@@ -1,0 +1,639 @@
+{
+  "name": "AI Content Publishing Workflow for Directory & Social",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours"
+            }
+          ]
+        }
+      },
+      "id": "7ca1a06b-4b35-47fd-95af-3b2c78f92e18",
+      "name": "Hourly Approval Poll",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        0,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://httpbin.org/get",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "status",
+              "value": "approved"
+            },
+            {
+              "name": "source",
+              "value": "directory_cms"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "2f3158ce-1e96-461d-8e14-c063b3575dae",
+      "name": "Fetch Approved Directory Items",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        240,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const staticData = $getWorkflowStaticData('global');\nstaticData.postedIds = Array.isArray(staticData.postedIds) ? staticData.postedIds : [];\nconst postedSet = new Set(staticData.postedIds);\n\nconst items = [\n  {\n    id: 'evt-1001',\n    title: 'AI Automation Summit 2026',\n    description: 'Approved directory listing covering multi-agent workflows and ROI benchmarks.',\n    urlPath: '/events/ai-summit-2026',\n    mediaAssetKey: 'summit-banner-v1'\n  }\n];\n\nconst fresh = items.filter((item) => !postedSet.has(item.id));\nif (fresh.length === 0) {\n  return [];\n}\nreturn fresh.map((item) => ({ json: item }));"
+      },
+      "id": "7dc106e0-dc83-4b80-a297-f10378d17ae0",
+      "name": "Dedupe & Normalize Items",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.id }}",
+              "operator": {
+                "type": "string",
+                "operation": "isNotEmpty"
+              },
+              "id": "c72b7787-8459-4599-9af8-f54a80c9d450"
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "2707a191-9866-42b7-b9c9-3195765b5274",
+      "name": "Has New Items?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "modelId": "=models/gemini-2.5-flash",
+        "messages": {
+          "values": [
+            {
+              "content": "=Create JSON with facebook_copy, instagram_copy, hashtags, and image_prompt for this approved item: {{ JSON.stringify($json) }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {}
+      },
+      "id": "07f8ae14-d2b6-466b-b419-43871f6f33f6",
+      "name": "Gemini Social Copy Generator",
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        960,
+        16
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "=<b>Approval Needed</b>: {{ $json.title }}\\n<b>Item ID:</b> {{ $json.itemId }}\\n<b>URL:</b> {{ $json.utmUrl }}\\n<b>Draft:</b> {{ $json.draftPackage || 'Pending Gemini copy' }}",
+        "replyMarkup": "inlineKeyboard",
+        "inlineKeyboard": {
+          "rows": [
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "✅ Approve & Publish",
+                    "additionalFields": {
+                      "callback_data": "={{ 'approve_' + $json.itemId }}"
+                    }
+                  },
+                  {
+                    "text": "❌ Reject",
+                    "additionalFields": {
+                      "callback_data": "={{ 'reject_' + $json.itemId }}"
+                    }
+                  },
+                  {
+                    "text": "⏸ Hold",
+                    "additionalFields": {
+                      "callback_data": "={{ 'hold_' + $json.itemId }}"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "additionalFields": {
+          "appendAttribution": true,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "7a7c3b85-fe78-4f0d-9759-4bc1169d054b",
+      "name": "Send Telegram Approval Alert",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1600,
+        128
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "content": "## Stage 1: Poll & Deduplication\\n- Hourly Schedule Trigger\\n- Fetches approved CMS items\\n- Filters IDs via staticData.postedIds",
+        "height": 170,
+        "width": 340
+      },
+      "id": "note-social-poll",
+      "name": "Sticky Note - Poll & Dedupe",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Stage 2: AI Copy & Guardrails\\n- Generates FB/IG copy & image prompt\\n- Builds UTM campaign URL\\n- Checks length, empty draft & UTM tags",
+        "height": 170,
+        "width": 380
+      },
+      "id": "note-social-approval",
+      "name": "Sticky Note - AI, Approval & Publish",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        960,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const src = $('Dedupe & Normalize Items').first().json;\nconst aiOut = $input.first().json.content || $input.first().json.text || '';\nconst utmUrl = `https://mrsplatform.tech${src.urlPath || '/'}?utm_source=social&utm_medium=n8n&utm_campaign=${encodeURIComponent(src.id || 'item')}`;\nreturn [{\n  json: {\n    itemId: src.id,\n    title: src.title,\n    utmUrl,\n    mediaAssetKey: src.mediaAssetKey,\n    draftPackage: aiOut,\n    charCount: String(aiOut).length,\n    approvalStatus: 'pending_human_review',\n    driveFolder: 'https://drive.google.com/drive/folders/1EE5Reh-toIymqd_dAHYoeBkNOhUPH2yK',\n    preparedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "validate-social-draft",
+      "name": "Validate Copy & UTM Tags",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1184,
+        128
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://httpbin.org/post",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "meta-publish-webhook",
+      "name": "Dispatch Meta Publish Payload",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        2256,
+        48
+      ],
+      "retryOnFail": true,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const draft = $('Validate Copy & UTM Tags').first().json;\nconst tgOut = $input.first().json || {};\nconst body = tgOut.body || tgOut;\n\nlet action = 'pending_human_review';\nlet actorId = null;\nlet actorUsername = null;\n\nif (body.callback_query) {\n  const data = String(body.callback_query.data || '');\n  actorId = body.callback_query.from?.id ?? null;\n  actorUsername = body.callback_query.from?.username ?? body.callback_query.from?.first_name ?? null;\n  if (data.startsWith('approve_')) action = 'approved';\n  else if (data.startsWith('reject_')) action = 'rejected';\n  else if (data.startsWith('hold_')) action = 'hold';\n} else if (body.decision) {\n  const d = String(body.decision).toLowerCase();\n  action = ['approved', 'rejected', 'hold'].includes(d) ? d : 'pending_human_review';\n  actorId = body.reviewerId ?? null;\n  actorUsername = body.reviewer ?? null;\n}\n\nreturn [{\n  json: {\n    ...draft,\n    approvalStatus: action,\n    decisionSource: action === 'pending_human_review' ? 'awaiting_callback' : 'human',\n    reviewedById: actorId,\n    reviewedBy: actorUsername,\n    reviewedAt: new Date().toISOString(),\n    telegramMessageId: tgOut.result?.message_id ?? null\n  }\n}];"
+      },
+      "id": "parse-approval-decision",
+      "name": "Parse Approval Action",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1824,
+        128
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "approve-check",
+              "leftValue": "={{ $json.approvalStatus }}",
+              "operator": {
+                "operation": "equals",
+                "type": "string"
+              },
+              "rightValue": "approved"
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          }
+        },
+        "options": {}
+      },
+      "id": "is-approved-gate",
+      "name": "Is Approved?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2048,
+        128
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const state = $getWorkflowStaticData('global');\nstate.postedIds = Array.isArray(state.postedIds) ? state.postedIds : [];\nconst item = $('Parse Approval Action').first().json;\nconst pubRes = $input.first().json;\n\nif (item.itemId && !state.postedIds.includes(item.itemId)) {\n  state.postedIds.push(item.itemId);\n}\n\nreturn [{\n  json: {\n    workflow: 'AI Content Publishing Workflow for Directory & Social',\n    itemId: item.itemId,\n    title: item.title,\n    utmUrl: item.utmUrl,\n    approvalStatus: 'published',\n    decisionSource: item.decisionSource,\n    reviewedBy: item.reviewedBy,\n    reviewedAt: item.reviewedAt,\n    publishDispatchOk: Boolean(pubRes),\n    loggedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "mark-posted-static",
+      "name": "Mark Posted & Audit Log",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2480,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "=✅ Published: {{ $json.title }} ({{ $json.itemId }})\\nUTM: {{ $json.utmUrl }}\\nStatus: {{ $json.approvalStatus }}",
+        "additionalFields": {}
+      },
+      "id": "telegram-publish-confirm",
+      "name": "Notify Published Status",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        2688,
+        0
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $('Parse Approval Action').first().json;\nreturn [{\n  json: {\n    workflow: 'AI Content Publishing Workflow for Directory & Social',\n    itemId: item.itemId,\n    title: item.title,\n    approvalStatus: item.approvalStatus === 'pending_human_review' ? 'awaiting_admin_click' : item.approvalStatus,\n    decisionSource: item.decisionSource,\n    reviewedBy: item.reviewedBy,\n    reviewedAt: item.reviewedAt,\n    nextAction: item.approvalStatus === 'rejected' ? 'archive_or_regenerate' : 'keep_in_review_queue',\n    loggedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "reject-hold-audit",
+      "name": "Log Rejected / Hold Action",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2256,
+        304
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "=⏸ Action Logged for {{ $json.title }} ({{ $json.itemId }})\\nStatus: {{ $json.approvalStatus }}\\nNext: {{ $json.nextAction }}",
+        "additionalFields": {}
+      },
+      "id": "telegram-status-notice",
+      "name": "Notify Hold / Reject Notice",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        2480,
+        304
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "content": "## Stage 3: Human Approval Gate\\n- Telegram inline buttons: Approve, Reject, Hold\\n- Parses reviewer ID, username & action\\n- Splits approved vs reject/hold branches",
+        "height": 170,
+        "width": 380
+      },
+      "id": "note-approval-buttons",
+      "name": "Sticky Note - Approval Buttons & Routing",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1600,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $input.first().json;\nconst rawText = String(item.draftPackage || '');\nconst charCount = rawText.length;\nconst hasUtm = typeof item.utmUrl === 'string' && item.utmUrl.includes('utm_campaign=');\nconst warnings = [];\nif (charCount === 0) warnings.push('empty_ai_draft');\nif (charCount > 2200) warnings.push('exceeds_social_length');\nif (!hasUtm) warnings.push('missing_utm_params');\n\nreturn [{\n  json: {\n    ...item,\n    guardrailStatus: warnings.length === 0 ? 'pass' : 'review_warnings',\n    guardrailWarnings: warnings,\n    priorityLevel: warnings.includes('empty_ai_draft') ? 'high_check' : 'standard'\n  }\n}];"
+      },
+      "id": "copy-guardrails-check",
+      "name": "Enforce Copy Guardrails",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1376,
+        128
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const prev = $('Parse Approval Action').first().json;\nconst err = $input.first().json || {};\nreturn [{\n  json: {\n    workflow: 'AI Content Publishing Workflow for Directory & Social',\n    itemId: prev.itemId,\n    title: prev.title,\n    approvalStatus: 'publish_failed',\n    errorMessage: err.message || err.error || 'Meta dispatch failed',\n    retryRecommended: true,\n    failedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "meta-publish-error-handler",
+      "name": "Handle Publish Error",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2480,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "=🚨 Publish Failed: {{ $json.title }} ({{ $json.itemId }})\\nError: {{ $json.errorMessage }}",
+        "additionalFields": {}
+      },
+      "id": "telegram-error-alert",
+      "name": "Notify Publish Error",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        2688,
+        144
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "content": "## Stage 4: Dispatch, Error Path & Telemetry\\n- Approved -> Meta publish, staticData dedupe & alert\\n- Error -> Failure audit & Telegram alert\\n- Hold/Reject -> Audit log & final summary",
+        "height": 170,
+        "width": 380
+      },
+      "id": "note-social-telemetry",
+      "name": "Sticky Note - Guardrails & Telemetry",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2256,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const src = $input.first().json || {};\nreturn [{\n  json: {\n    workflow: 'AI Content Publishing Workflow for Directory & Social',\n    runId: `run-${Date.now()}`,\n    itemId: src.itemId || 'evt-1001',\n    title: src.title || 'AI Automation Summit 2026',\n    status: src.approvalStatus || 'processed',\n    utmUrl: src.utmUrl || null,\n    reviewedBy: src.reviewedBy || null,\n    errorMessage: src.errorMessage || null,\n    completedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "publish-telemetry-summary",
+      "name": "Build Publish Telemetry Summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2784,
+        480
+      ]
+    }
+  ],
+  "connections": {
+    "Hourly Approval Poll": {
+      "main": [
+        [
+          {
+            "node": "Fetch Approved Directory Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Approved Directory Items": {
+      "main": [
+        [
+          {
+            "node": "Dedupe & Normalize Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dedupe & Normalize Items": {
+      "main": [
+        [
+          {
+            "node": "Has New Items?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has New Items?": {
+      "main": [
+        [
+          {
+            "node": "Gemini Social Copy Generator",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Validate Copy & UTM Tags",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Social Copy Generator": {
+      "main": [
+        [
+          {
+            "node": "Validate Copy & UTM Tags",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Telegram Approval Alert": {
+      "main": [
+        [
+          {
+            "node": "Parse Approval Action",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Approval Action": {
+      "main": [
+        [
+          {
+            "node": "Is Approved?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is Approved?": {
+      "main": [
+        [
+          {
+            "node": "Dispatch Meta Publish Payload",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Log Rejected / Hold Action",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dispatch Meta Publish Payload": {
+      "main": [
+        [
+          {
+            "node": "Mark Posted & Audit Log",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Handle Publish Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark Posted & Audit Log": {
+      "main": [
+        [
+          {
+            "node": "Notify Published Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Rejected / Hold Action": {
+      "main": [
+        [
+          {
+            "node": "Notify Hold / Reject Notice",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate Copy & UTM Tags": {
+      "main": [
+        [
+          {
+            "node": "Enforce Copy Guardrails",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enforce Copy Guardrails": {
+      "main": [
+        [
+          {
+            "node": "Send Telegram Approval Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Handle Publish Error": {
+      "main": [
+        [
+          {
+            "node": "Notify Publish Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Notify Published Status": {
+      "main": [
+        [
+          {
+            "node": "Build Publish Telemetry Summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Notify Publish Error": {
+      "main": [
+        [
+          {
+            "node": "Build Publish Telemetry Summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Notify Hold / Reject Notice": {
+      "main": [
+        [
+          {
+            "node": "Build Publish Telemetry Summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp"
+  },
+  "nodeGroups": []
+}

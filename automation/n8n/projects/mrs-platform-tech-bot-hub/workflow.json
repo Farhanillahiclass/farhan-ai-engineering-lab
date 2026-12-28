@@ -1,0 +1,943 @@
+{
+  "name": "MRS Platform Tech — Full Bot Hub & Monitor",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours"
+            }
+          ]
+        }
+      },
+      "id": "6c6f20c8-2c61-4641-9278-e57cbf245d1a",
+      "name": "Every Hour Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        96
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://mrsplatform.tech/",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "rawPageText"
+            }
+          }
+        }
+      },
+      "id": "9b78b08f-c1f7-4ae0-a1a6-e9619a154d50",
+      "name": "Fetch MRS Platform Site",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        224,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 1500,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {},
+      "id": "a23ce414-f83f-4c6e-8747-6a17e0dd4abd",
+      "name": "Merge MRS Sources",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        448,
+        96
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://mrsplatform.tech/lms/",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "rawPageText"
+            }
+          }
+        }
+      },
+      "id": "202063d0-9a1f-4c2d-be76-a4b37a4a30dc",
+      "name": "Fetch MRS LMS & Internships",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        224,
+        192
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 1500,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const targetUrl = \"https://mrsplatform.tech/\";\nconst seen = new Set();\nconst out = [];\n\nfor (const item of $input.all()) {\n  const j = item.json || {};\n  const rawText = String(j.rawPageText || \"\").replace(/<[^>]*>/g, \" \").replace(/&[a-zA-Z0-9#]+;/g, \" \").replace(/\\s+/g, \" \").trim();\n  const title = j.rawPageText ? \"MRS Platform Tech Live Snapshot\" : \"MRS Platform Tech Monitor\";\n  const postKey = targetUrl + \"::\" + title;\n  if (seen.has(postKey)) continue;\n  seen.add(postKey);\n\n  const score = j.rawPageText ? 45 : 30;\n  const priority = score >= 40 ? \"HIGH\" : \"MEDIUM\";\n  const safeCodeId = \"mrs_live_\" + String(Date.now()).slice(-8);\n  const summary = rawText.slice(0, 220) || \"Live check for https://mrsplatform.tech/\";\n\n  out.push({\n    json: {\n      post_key: postKey,\n      safe_code_id: safeCodeId,\n      title,\n      link: targetUrl,\n      priority,\n      score,\n      lead_email: \"contact@example.com\",\n      lead_company: \"MRS Platform Tech\",\n      lead_stage: \"NEW_LEAD\",\n      last_seen_at: new Date().toISOString(),\n      alertText: \"[\" + priority + \" | MRS Platform] \" + title + \"\\nURL: \" + targetUrl + \"\\nSummary: \" + summary\n    }\n  });\n}\n\nreturn out;"
+      },
+      "id": "36289db9-7783-4238-94b5-b1bd7a547d84",
+      "name": "Extract & Score MRS Lead",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        672,
+        96
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.post_key ?? \"\" }}",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty"
+              },
+              "rightValue": ""
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "9acbdbbd-9117-4163-ad45-de81a8b81a4d",
+      "name": "Has MRS Leads?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        896,
+        96
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "DDoGepZkkASU0Nqs"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "post_key",
+              "keyValue": "={{ $json.post_key }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "schema": [
+            {
+              "id": "post_key",
+              "displayName": "post_key",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "title",
+              "displayName": "title",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "link",
+              "displayName": "link",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "priority",
+              "displayName": "priority",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "score",
+              "displayName": "score",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "lead_email",
+              "displayName": "lead_email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "lead_company",
+              "displayName": "lead_company",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "lead_stage",
+              "displayName": "lead_stage",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "last_seen_at",
+              "displayName": "last_seen_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "date",
+              "canBeUsedToMatch": false
+            }
+          ],
+          "value": {
+            "last_seen_at": "={{ $json.last_seen_at }}",
+            "lead_company": "={{ $json.lead_company }}",
+            "lead_email": "={{ $json.lead_email }}",
+            "lead_stage": "={{ $json.lead_stage }}",
+            "link": "={{ $json.link }}",
+            "post_key": "={{ $json.post_key }}",
+            "priority": "={{ $json.priority }}",
+            "score": "={{ $json.score }}",
+            "title": "={{ $json.title }}"
+          }
+        },
+        "options": {}
+      },
+      "id": "cec498fc-0067-4fb1-8716-558e075ec620",
+      "name": "Save MRS Lead to Tracker",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1120,
+        96
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 1500
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $vars.TELEGRAM_CHAT_ID || \"\" }}",
+        "text": "={{ $(\"Extract & Score MRS Lead\").item.json.alertText }}",
+        "replyMarkup": "inlineKeyboard",
+        "inlineKeyboard": {
+          "rows": [
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "Live Courses",
+                    "additionalFields": {
+                      "callback_data": "cmd:live_courses"
+                    }
+                  },
+                  {
+                    "text": "Internships",
+                    "additionalFields": {
+                      "callback_data": "cmd:internships"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "Coming Soon",
+                    "additionalFields": {
+                      "callback_data": "cmd:coming_soon"
+                    }
+                  },
+                  {
+                    "text": "Founders & Team",
+                    "additionalFields": {
+                      "callback_data": "cmd:founders_team"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "Services & FAQ",
+                    "additionalFields": {
+                      "callback_data": "cmd:services"
+                    }
+                  },
+                  {
+                    "text": "Confirm Lead",
+                    "additionalFields": {
+                      "callback_data": "={{ \"confirm_auto:\" + $(\"Extract & Score MRS Lead\").item.json.safe_code_id }}"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "additionalFields": {
+          "appendAttribution": false,
+          "disable_web_page_preview": true
+        }
+      },
+      "id": "26481583-2759-4d8c-a675-1f2a023e8261",
+      "name": "Send MRS Alert",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1344,
+        96
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "updates": [
+          "callback_query",
+          "message"
+        ],
+        "additionalFields": {}
+      },
+      "id": "aa644239-ff25-49ef-97f7-2385e6ffed7a",
+      "name": "Telegram Bot Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        704
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "resource": "callback",
+        "queryId": "={{ $json.callback_query?.id ?? \"\" }}",
+        "additionalFields": {
+          "show_alert": false,
+          "text": "Loading MRS Platform..."
+        }
+      },
+      "id": "cc83d558-e319-4bdd-8e9c-208b3782110d",
+      "name": "Ack Callback Query",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        224,
+        704
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.callback_query?.id ?? \"\" }}",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty"
+              },
+              "rightValue": ""
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "d4c2bad4-266f-4018-8e69-1cd79b7841da",
+      "name": "Is Callback Query?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        448,
+        704
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": false,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.callback_query?.data ?? \"\" }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "startsWith"
+                    },
+                    "rightValue": "confirm_auto:"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": false,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.callback_query?.data ?? \"\" }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "startsWith"
+                    },
+                    "rightValue": "fetch_url:"
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra",
+          "renameFallbackOutput": "HubMenu"
+        }
+      },
+      "id": "2aebe535-c57d-4252-a0da-b1467c0b5e77",
+      "name": "Route Button Action",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.5,
+      "position": [
+        672,
+        592
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "DDoGepZkkASU0Nqs"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "post_key",
+              "condition": "ilike",
+              "keyValue": "={{ \"%\" + ($json.callback_query?.data ?? \"\").replace(\"confirm_auto:\", \"\") + \"%\" }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "schema": [
+            {
+              "id": "lead_stage",
+              "displayName": "lead_stage",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": false
+            },
+            {
+              "id": "last_seen_at",
+              "displayName": "last_seen_at",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "date",
+              "canBeUsedToMatch": false
+            }
+          ],
+          "value": {
+            "lead_stage": "AUTOMATION_CONFIRMED",
+            "last_seen_at": "={{ $now.toISO() }}"
+          }
+        },
+        "options": {}
+      },
+      "id": "2be6d2a9-8cc5-455d-99e6-5e9688e379e0",
+      "name": "Update Confirmed Lead",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        896,
+        416
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "chatId": "={{ String($(\"Telegram Bot Trigger\").first().json.callback_query?.message?.chat?.id ?? $vars.TELEGRAM_CHAT_ID ?? \"\") }}",
+        "text": "={{ \"Lead Confirmed (AUTOMATION_CONFIRMED) for MRS Platform Tech\\nAction: \" + ($(\"Telegram Bot Trigger\").first().json.callback_query?.data ?? \"confirm_auto\") }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "id": "62043c49-501d-49d5-87f6-ed55f586d389",
+      "name": "Send Confirm Message",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1120,
+        416
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://mrsplatform.tech/",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "rawPageText"
+            }
+          }
+        }
+      },
+      "id": "42d09261-5ee0-4c75-9153-9abbc3f1f752",
+      "name": "Fetch Live MRS Page",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        896,
+        608
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "chatId": "={{ String($(\"Telegram Bot Trigger\").first().json.callback_query?.message?.chat?.id ?? $(\"Telegram Bot Trigger\").first().json.message?.chat?.id ?? $vars.TELEGRAM_CHAT_ID ?? \"\") }}",
+        "text": "={{ \"MRS Platform Live Snapshot:\\n\" + String($json.rawPageText ?? \"\").replace(/<[^>]*>/g, \" \").replace(/\\s+/g, \" \").trim().slice(0, 600) }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "disable_web_page_preview": true
+        }
+      },
+      "id": "c39d4610-ed4c-4195-afe8-4e539aebb4cf",
+      "name": "Send Live Snapshot",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1120,
+        608
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const trig = $(\"Telegram Bot Trigger\").first().json || {};\nconst cbData = String(trig.callback_query?.data || \"\").trim().toLowerCase();\nconst text = String(trig.message?.text || \"\").trim().toLowerCase();\nconst key = cbData || text;\nconst chatId = String(trig.callback_query?.message?.chat?.id ?? trig.message?.chat?.id ?? \"\");\n\nlet replyText = \"\";\nif (key.includes(\"live_courses\") || key.includes(\"course\")) {\n  replyText = [\n    \"MRS Platform - Courses & Diplomas\",\n    \"- Python Programming (3 Months, Live, PKR 5,000)\",\n    \"- From Zero to Agentic AI - One-Year Diploma (12 Months, AI/ML/CV)\",\n    \"Link: https://mrsplatform.tech/lms/\"\n  ].join(\"\\n\");\n} else if (key.includes(\"intern\")) {\n  replyText = [\n    \"MRS Platform - Internships (12 Weeks Remote)\",\n    \"- AI & Workflow Automation Internship (Mentor: Muhammad Farhan)\",\n    \"- Machine Learning Internship\",\n    \"- Python Development Internship\",\n    \"- Video Editing & Motion Graphics\",\n    \"- Remote Sensing & GIS with GeoAI\",\n    \"Link: https://mrsplatform.tech/internships/\"\n  ].join(\"\\n\");\n} else if (key.includes(\"coming_soon\") || key.includes(\"cohort\")) {\n  replyText = [\n    \"Coming Soon / Open Cohorts\",\n    \"- Youth Cohort Deeniyat (Girls) - Applications Open\",\n    \"- Next AI/Automation & Research cohorts announced on https://mrsplatform.tech/\"\n  ].join(\"\\n\");\n} else if (key.includes(\"founder\") || key.includes(\"team\")) {\n  replyText = [\n    \"MRS Leadership & Core Team\",\n    \"- Founder & Director: Muhammad Ramzan (MPhil AI Scholar, PUCIT)\",\n    \"- Core Team: Muhammad Farhan, Muhammad Anas, Muhammad Rehan, Lishba Saddique, Hadia Eman, Shahzaib\",\n    \"Link: https://mrsplatform.tech/team/\"\n  ].join(\"\\n\");\n} else {\n  replyText = [\n    \"Welcome to MRS Platform Tech Bot (Muslim Revive Skills)\",\n    \"Use the buttons below to explore real-time info:\",\n    \"- Live Courses (https://mrsplatform.tech/lms/)\",\n    \"- Internships (https://mrsplatform.tech/internships/)\",\n    \"- Coming Soon & Cohorts\",\n    \"- Founders & Core Team (https://mrsplatform.tech/team/)\",\n    \"- Services, Research Library & 1-on-1 Counseling (https://mrsplatform.tech/counseling/)\"\n  ].join(\"\\n\");\n}\n\nreturn [{ json: { chatId, replyText } }];"
+      },
+      "id": "2549cdcf-ea02-4bcd-8c81-9d92d6683613",
+      "name": "Build MRS Bot Hub Reply",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        896,
+        800
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chatId || $vars.TELEGRAM_CHAT_ID || \"\" }}",
+        "text": "={{ $json.replyText }}",
+        "replyMarkup": "inlineKeyboard",
+        "inlineKeyboard": {
+          "rows": [
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "Live Courses",
+                    "additionalFields": {
+                      "callback_data": "cmd:live_courses"
+                    }
+                  },
+                  {
+                    "text": "Internships",
+                    "additionalFields": {
+                      "callback_data": "cmd:internships"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "Coming Soon",
+                    "additionalFields": {
+                      "callback_data": "cmd:coming_soon"
+                    }
+                  },
+                  {
+                    "text": "Founders & Team",
+                    "additionalFields": {
+                      "callback_data": "cmd:founders_team"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "Services & FAQ",
+                    "additionalFields": {
+                      "callback_data": "cmd:services"
+                    }
+                  },
+                  {
+                    "text": "Live Snapshot",
+                    "additionalFields": {
+                      "callback_data": "fetch_url:mrs"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "additionalFields": {
+          "appendAttribution": false,
+          "disable_web_page_preview": true
+        }
+      },
+      "id": "d48f5613-0a9e-47aa-a050-cf1ce96098ee",
+      "name": "Send MRS Hub Reply",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1120,
+        800
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "models/gemini-3-flash-preview"
+        },
+        "messages": {
+          "values": [
+            {
+              "content": "={{ \"Analyze this MRS Platform Tech lead and provide a 3-bullet qualification & outreach note: \" + JSON.stringify($json) }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "id": "3fdbef33-5c77-459f-bc2f-b76bee1af9fa",
+      "name": "Gemini Lead Analyst",
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        1232,
+        -64
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 1500,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "content": "## MRS Platform Tech — Full Bot Hub & Monitor\\n- Hourly monitor + Data Table tracker + Telegram interactive hub\\n- Gemini AI (`models/gemini-3-flash-preview`) lead analysis\\n- Resilient Telegram & HTTP nodes with full execution logging",
+        "height": 200,
+        "width": 560,
+        "color": 4
+      },
+      "id": "c4a9cc9e-4cae-4ccb-b27d-9ce7d7fb2c51",
+      "name": "Sticky Note — Bot Hub & Gemini AI",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -176,
+        -176
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Interactive Telegram Routing\\n- `confirm_auto:` updates tracker stage to `AUTOMATION_CONFIRMED`\\n- `fetch_url:` fetches live snapshot\\n- Fallback routes to MRS Bot Hub menu",
+        "height": 180,
+        "width": 540,
+        "color": 2
+      },
+      "id": "771fab3c-187a-44c8-9e5b-c40d785aa53d",
+      "name": "Sticky Note — Callback & Snapshot Routing",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        256,
+        400
+      ]
+    }
+  ],
+  "connections": {
+    "Every Hour Trigger": {
+      "main": [
+        [
+          {
+            "node": "Fetch MRS Platform Site",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Fetch MRS LMS & Internships",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch MRS Platform Site": {
+      "main": [
+        [
+          {
+            "node": "Merge MRS Sources",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge MRS Sources": {
+      "main": [
+        [
+          {
+            "node": "Extract & Score MRS Lead",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch MRS LMS & Internships": {
+      "main": [
+        [
+          {
+            "node": "Merge MRS Sources",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Extract & Score MRS Lead": {
+      "main": [
+        [
+          {
+            "node": "Has MRS Leads?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has MRS Leads?": {
+      "main": [
+        [
+          {
+            "node": "Save MRS Lead to Tracker",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save MRS Lead to Tracker": {
+      "main": [
+        [
+          {
+            "node": "Send MRS Alert",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Gemini Lead Analyst",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Telegram Bot Trigger": {
+      "main": [
+        [
+          {
+            "node": "Ack Callback Query",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ack Callback Query": {
+      "main": [
+        [
+          {
+            "node": "Is Callback Query?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is Callback Query?": {
+      "main": [
+        [
+          {
+            "node": "Route Button Action",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Build MRS Bot Hub Reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route Button Action": {
+      "main": [
+        [
+          {
+            "node": "Update Confirmed Lead",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Fetch Live MRS Page",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Build MRS Bot Hub Reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Confirmed Lead": {
+      "main": [
+        [
+          {
+            "node": "Send Confirm Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Live MRS Page": {
+      "main": [
+        [
+          {
+            "node": "Send Live Snapshot",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build MRS Bot Hub Reply": {
+      "main": [
+        [
+          {
+            "node": "Send MRS Hub Reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true,
+    "saveDataErrorExecution": "all",
+    "saveDataSuccessExecution": "all"
+  },
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp"
+  },
+  "nodeGroups": []
+}
