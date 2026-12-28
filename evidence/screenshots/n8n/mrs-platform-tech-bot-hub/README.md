@@ -2,6 +2,16 @@
 
 This evidence folder is reserved for screenshots that actually belong to the MRS Platform Tech Full Bot Hub workflow.
 
+## Screenshot gallery
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="./mrs-platform-tech-bot-hub-workflow-overview-001.webp"><img src="./mrs-platform-tech-bot-hub-workflow-overview-001.webp" alt="MRS Bot Hub workflow overview" width="100%"></a><p align="center"><sub>Workflow overview</sub></p></td>
+<td width="33%" valign="top"><a href="./mrs-platform-tech-bot-hub-callback-execution-002.webp"><img src="./mrs-platform-tech-bot-hub-callback-execution-002.webp" alt="MRS Bot Hub callback execution" width="100%"></a><p align="center"><sub>Callback routing</sub></p></td>
+<td width="33%" valign="top"><a href="./mrs-platform-tech-bot-hub-telegram-response-003.webp"><img src="./mrs-platform-tech-bot-hub-telegram-response-003.webp" alt="MRS Bot Hub Telegram response" width="100%"></a><p align="center"><sub>Telegram response</sub></p></td>
+</tr>
+</table>
+
 ## Confirmed screenshot set supplied in chat
 
 | Filename | Description |
