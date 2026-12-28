@@ -44,9 +44,9 @@ Use the **Download Project ZIP** badge above to download this project's prepared
 1. Download and extract this project's ZIP.
 2. Install a compatible Python version if required.
 3. Open the extracted project folder.
-4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
-5. If the bundle includes **run.bat**, double-click it to launch the project.
-6. If the original-source ZIP does not contain portfolio launcher files, follow the original repository README and project-specific instructions.
+4. Double-click **setup.bat** once. It creates the project's local `.venv` environment and installs the configured dependencies.
+5. Double-click **run.bat** to choose the Streamlit interface or CLI.
+6. The launchers are included in this portfolio ZIP; they are not assumed to exist in the original source repository.
 
 > A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
 
@@ -65,7 +65,7 @@ Some projects use notebooks, model files, external applications or additional sy
 
 ## Run and test notes
 
-Use setup.bat to create the environment, then run.bat to start the configured Streamlit app. main.py is also present for CLI use; follow the original README for the correct command.
+Use `setup.bat` to create the isolated environment. Then use `run.bat` and select the Streamlit interface or CLI. The included runner installs the Streamlit dependency from `requirements.txt`; it does not configure a hosted LLM or external AI service.
 
 A missing test suite is **Not configured**, not a passing result. No new runtime test is claimed by this portfolio page.
 
