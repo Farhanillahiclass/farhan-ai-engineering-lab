@@ -56,3 +56,14 @@ This portfolio is a curated directory of work and project case studies. Source r
 ## Review policy
 
 A repository appearing here does not mean it has passed source-code review or has been migrated. Each candidate needs source inspection, license and ownership checks, test execution where appropriate, privacy/security review, and an evidence-backed project description before being promoted to a featured project.
+
+
+## Detailed portfolio records
+
+- [Independent ILLI AI reference](./independent/illi-ai/README.md)
+- [Independent Gyrus AI Agent reference](./independent/gyrus-ai-agent/README.md)
+- [Python, ML and automation candidate records](./candidates/)
+- [FlowForge-AI deferred review record](./candidates/flowforge-ai/README.md)
+- [Protected and excluded repository boundaries](./protected/README.md)
+
+Each candidate folder records the original source and what remains to be reviewed. Candidate pages do not mean code has been migrated or the project has passed a complete audit.
