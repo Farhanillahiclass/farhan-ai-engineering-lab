@@ -1,3 +1,5 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Exoplanet Detection using Deep Learning isometric project banner" width="100%"></p>
+
 # 🌌 Exoplanet Detection using Deep Learning (1D-CNN)
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)](https://www.python.org/)
@@ -68,18 +70,13 @@ The model utilizes a **1D Convolutional Neural Network (1D-CNN)** designed speci
 
 ```text
 Exoplanet-Detection-DeepLearning/
-│
-├── data/
-│   ├── exoTrain.csv         # Raw Kepler Training Data (Git ignored)
-│   └── exoTest.csv          # Raw Kepler Testing Data (Git ignored)
-│
-├── exoplanet_detection.ipynb # Jupyter Notebook with full pipeline & visual outputs
-├── README.md                # Project documentation
-├── requirements.txt         # Required Python packages
-└── .gitignore               # Excludes large CSV datasets
-
+├── exoplanet_detection.ipynb  # Full notebook pipeline and model outputs
+├── requirements.txt           # TensorFlow, pandas, NumPy, scikit-learn, Jupyter
+├── .gitignore                 # Excludes local data and generated files
+└── README.md
 ```
 
+The Kepler CSV datasets are downloaded separately and are not committed to this repository.
 
 
 # 🛠️ Installation & Usage
@@ -120,3 +117,50 @@ GitHub: [@Farhanillahiclass](https://github.com/Farhanillahiclass)
 LinkedIn: [Muhammad Farhan](https://www.linkedin.com/in/farhanmrsofficial)  
 
 Created with 🌌 for Space Science and Machine Learning Exploration.
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Exoplanet Detection using Deep Learning architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Exoplanet Detection using Deep Learning modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TensorFlow-25364a?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"> <img src="https://img.shields.io/badge/Keras-25364a?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"> <img src="https://img.shields.io/badge/Pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+
+Technology badges reflect the project documentation and declared dependencies.
+
+
+## Repository structure (verified)
+
+```text
+Exoplanet-Detection-DeepLearning/
+├── exoplanet_detection.ipynb  # End-to-end notebook and model analysis
+├── requirements.txt           # TensorFlow, pandas, NumPy, scikit-learn, Jupyter
+└── .gitignore                 # Local data and generated files
+
+# Dataset files are downloaded separately and are not tracked in this repository.
+```
+
+
+## License status
+
+The repository does not currently declare an SPDX license in its root metadata. Please review the repository's license situation before reusing or redistributing this project; no new license has been assumed in this documentation.
+
+
+## ⭐ Support this project
+
+If this project is useful, please [star this repository](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning./stargazers), share it with other developers, or open an issue with suggestions.
+
+## 👋 Follow & connect
+
+- [GitHub profile](https://github.com/Farhanillahiclass) · [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Issues and feedback](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning./issues)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

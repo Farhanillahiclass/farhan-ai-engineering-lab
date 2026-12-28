@@ -1,4 +1,8 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Education Opportunities Alert Bot isometric project banner" width="100%"></p>
+
 # 🎓 Edu Opportunities Alert Bot
+
+<p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Feedparser-25364a?style=for-the-badge&logo=feedparser&logoColor=white" alt="Feedparser"> <img src="https://img.shields.io/badge/PyWhatKit-25364a?style=for-the-badge&logo=python&logoColor=white" alt="PyWhatKit"> <img src="https://img.shields.io/badge/RSS-25364a?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"></p>
 
 Ek Python automation bot jo **scholarships, free online courses, aur
 education-related updates** ko real-time multiple sources se fetch karta
@@ -29,20 +33,20 @@ pip install -r requirements.txt
 Apne default browser mein [web.whatsapp.com](https://web.whatsapp.com)
 khol kar QR scan karein aur login rakhein.
 
-### 4) WhatsApp Group ID set karein
-`bot.py` kholein aur `GROUP_ID` set karein:
+### 4) Configure the WhatsApp destination
 
-Group ka invite link kholein (Group Info -> Invite via Link), jaise:
-```
-https://chat.whatsapp.com/AbCdEfGhIjKlMnOp
-```
-Sirf **aakhri part** (`AbCdEfGhIjKlMnOp`) copy karke `bot.py` mein daal dein:
-```python
-GROUP_ID = "AbCdEfGhIjKlMnOp"
+Copy the example configuration:
+
+```bash
+cp .env.example .env
 ```
 
-> ⚠️ Bot us group ka member zaroor hona chahiye jis number se WhatsApp
-> Web login hai.
+Set **exactly one** destination in `.env`:
+
+- `WHATSAPP_GROUP_ID` for a group, or
+- `WHATSAPP_PHONE_NUMBER` for one contact.
+
+You can also adjust `SEND_AFTER_MINUTES` and `MAX_ITEMS_PER_DAY`. The bot loads this local file with python-dotenv. Never commit your real `.env` file; it is ignored by Git.
 
 ### 5) Test run karein
 ```bash
@@ -82,3 +86,51 @@ crontab -e
 
 ## 📄 License
 MIT
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Education Opportunities Alert Bot architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Education Opportunities Alert Bot modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Feedparser-25364a?style=for-the-badge&logo=feedparser&logoColor=white" alt="Feedparser"> <img src="https://img.shields.io/badge/PyWhatKit-25364a?style=for-the-badge&logo=python&logoColor=white" alt="PyWhatKit"> <img src="https://img.shields.io/badge/RSS-25364a?style=for-the-badge&logo=rss&logoColor=white" alt="RSS">
+
+Technology badges reflect the project documentation and declared dependencies.
+
+
+## Repository structure (verified)
+
+```text
+edu-opportunities-alert-bot/
+├── bot.py              # Feed collection, filtering and message delivery
+├── requirements.txt    # feedparser and pywhatkit
+├── LICENSE
+└── .gitignore
+```
+
+
+## ⭐ Support this project
+
+If this project is useful, please [star this repository](https://github.com/Farhanillahiclass/edu-opportunities-alert-bot/stargazers), share it with other developers, or open an issue with suggestions.
+
+## 👋 Follow & connect
+
+- [GitHub profile](https://github.com/Farhanillahiclass) · [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Issues and feedback](https://github.com/Farhanillahiclass/edu-opportunities-alert-bot/issues)
+
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
+
+## Privacy & configuration
+
+- Destination identifiers and delivery settings are read from local environment configuration, not hard-coded into the source.
+- Keep `.env` private and use `.env.example` only as a placeholder template.
+- This project automates WhatsApp Web through PyWhatKit; it is not an official WhatsApp Business API integration.
