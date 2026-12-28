@@ -2,7 +2,7 @@
 
 A modular personal AI agent repository with local/cloud brain components, voice interaction, intent classification, a dashboard and a collection of productivity and desktop-assistance modules.
 
-**Original source:** [Farhanillahiclass/gyrus-ai-agent](https://github.com/Farhanillahiclass/gyrus-ai-agent)
+**Original source:** [Farhanillahiclass/gyrus-ai-agent](https://github.com/Farhanillahiclass/gyrus-ai-agent) · [▶ Watch project demo](https://youtu.be/VoCrIiGrgeU)
 
 ## Project overview
 
