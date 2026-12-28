@@ -59,7 +59,7 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 <td width="50%" valign="top">
 <h3>Phishing URL Detector</h3>
 <p>URL feature engineering and ML interface</p>
-<p><a href="./candidates/phishing-url-detector/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download ZIP</a></p>
+<p><a href="./candidates/phishing-url-detector/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download ZIP</a> · <a href="https://youtu.be/GZZocSfDivo">▶ Watch demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Python Programming</h3>
@@ -83,7 +83,7 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 <td width="50%" valign="top">
 <h3>PyGuide AI</h3>
 <p>Knowledge-base Python learning assistant</p>
-<p><a href="./candidates/pyguide-ai/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download ZIP</a></p>
+<p><a href="./candidates/pyguide-ai/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download ZIP</a> · <a href="https://youtu.be/j7-jUHT5Yzw">▶ Watch demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Smart Vision Assistant Pro</h3>
@@ -120,12 +120,12 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 <td width="50%" valign="top">
 <h3>ILLI AI</h3>
 <p>Independent AI assistant; source and package remain in their original locations.</p>
-<p><a href="https://github.com/Farhanillahiclass/illi-ai-assistant">Source repository</a> · <a href="https://pypi.org/project/illi-ai-professional/">PyPI package</a> · <a href="./candidates/illi-ai/README.md">Showcase page</a></p>
+<p><a href="https://github.com/Farhanillahiclass/illi-ai-assistant">Source repository</a> · <a href="https://pypi.org/project/illi-ai-professional/">PyPI package</a> · <a href="./candidates/illi-ai/README.md">Showcase page</a> · <a href="https://youtu.be/vnCPb6D8FA0">▶ Watch demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Gyrus AI Agent</h3>
 <p>Independent AI agent project; source remains in its original repository.</p>
-<p><a href="https://github.com/Farhanillahiclass/gyrus-ai-agent">Source repository</a> · <a href="./candidates/gyrus-ai-agent/README.md">Showcase page</a></p>
+<p><a href="https://github.com/Farhanillahiclass/gyrus-ai-agent">Source repository</a> · <a href="./candidates/gyrus-ai-agent/README.md">Showcase page</a> · <a href="https://youtu.be/VoCrIiGrgeU">▶ Watch demo</a></p>
 </td>
 </tr>
 </table>
