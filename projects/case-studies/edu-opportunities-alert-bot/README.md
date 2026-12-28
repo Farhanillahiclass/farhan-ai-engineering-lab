@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/edu-opportunities-alert-bot/portfolio-visuals/architecture.svg" alt="edu-opportunities-alert-bot architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/edu-opportunities-alert-bot/portfolio-visuals/project-cards.svg" alt="edu-opportunities-alert-bot capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/edu-opportunities-alert-bot.svg" alt="edu-opportunities-alert-bot project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Opportunity-monitoring bot aggregating education-related listings and preparing alerts for scholarships, courses and related opportunities.</strong></p>

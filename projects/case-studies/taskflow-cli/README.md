@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/taskflow-cli/portfolio-visuals/architecture.svg" alt="taskflow-cli architecture" width="100%"></p>
 <p align="center"><img src="../../source/taskflow-cli/portfolio-visuals/project-cards.svg" alt="taskflow-cli project modules" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/taskflow-cli.svg" alt="taskflow-cli project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Modular, menu-driven Python task manager with separate domain, business-logic, persistence and command-line layers.</strong></p>

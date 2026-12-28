@@ -6,9 +6,9 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-workflow-overview-001.webp"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-workflow-overview-001.webp" alt="Full workflow canvas" width="100%"></a><p align="center"><sub>Full workflow canvas</sub></p></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-callback-execution-002.webp"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-callback-execution-002.webp" alt="Callback routing view" width="100%"></a><p align="center"><sub>Callback routing view</sub></p></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-telegram-response-003.webp"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-telegram-response-003.webp" alt="Telegram response example" width="100%"></a><p align="center"><sub>Telegram response example</sub></p></td>
+<td width="33%" valign="top"><a href="./screenshots/workflow-overview-001.webp"><img src="./screenshots/workflow-overview-001.webp" alt="Full workflow canvas" width="100%"></a><p align="center"><sub>Full workflow canvas</sub></p></td>
+<td width="33%" valign="top"><a href="./screenshots/callback-execution-002.webp"><img src="./screenshots/callback-execution-002.webp" alt="Callback routing view" width="100%"></a><p align="center"><sub>Callback routing view</sub></p></td>
+<td width="33%" valign="top"><a href="./screenshots/telegram-response-003.webp"><img src="./screenshots/telegram-response-003.webp" alt="Telegram response example" width="100%"></a><p align="center"><sub>Telegram response example</sub></p></td>
 </tr>
 </table>
 

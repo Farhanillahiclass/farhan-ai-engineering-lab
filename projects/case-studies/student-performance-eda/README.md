@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/student-performance-eda-feature-engineering/portfolio-visuals/architecture.svg" alt="student-performance-eda architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/student-performance-eda-feature-engineering/portfolio-visuals/project-cards.svg" alt="student-performance-eda capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/student-performance-eda-feature-engineering.svg" alt="student-performance-eda project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Notebook-based data analysis project exploring student-performance data, feature engineering and pass/fail classification preparation.</strong></p>

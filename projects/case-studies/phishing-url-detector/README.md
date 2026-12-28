@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/phishing-url-detector/portfolio-visuals/architecture.svg" alt="phishing-url-detector architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/phishing-url-detector/portfolio-visuals/project-cards.svg" alt="phishing-url-detector capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/phishing-url-detector.svg" alt="phishing-url-detector project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Streamlit application and machine-learning pipeline classifying URL strings using engineered lexical/structural features and a KNN classifier.</strong></p>

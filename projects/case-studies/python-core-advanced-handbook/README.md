@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/Python-Core-and-Advanced-Handbook/portfolio-visuals/architecture.svg" alt="python-core-advanced-handbook architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/Python-Core-and-Advanced-Handbook/portfolio-visuals/project-cards.svg" alt="python-core-advanced-handbook capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/Python-Core-and-Advanced-Handbook.svg" alt="python-core-advanced-handbook project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>A chapter-organized Python learning handbook combining explanations, scripts, practice notebooks and exercises from core foundations through advanced topics.</strong></p>
