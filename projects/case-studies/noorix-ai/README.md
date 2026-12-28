@@ -1,5 +1,12 @@
 # NOORIX-AI — Contribution Record
 
+
+## Visual gallery
+
+<p align="center"><img src="../../assets/covers/noorix-ai.svg" alt="noorix-ai project cover" width="100%"></p>
+<p align="center"><img src="../../assets/diagrams/noorix-contribution-architecture.svg" alt="NOORIX contribution architecture" width="100%"></p>
+<p align="center"><img src="../../assets/diagrams/noorix-contribution-cards.svg" alt="NOORIX contribution cards" width="100%"></p>
+
 <p align="center"><img src="../../assets/covers/noorix-ai.svg" alt="NOORIX-AI visual" width="100%"></p>
 
 
@@ -32,3 +39,14 @@ The source repository's actual license, security policy, and contribution guidan
 ## Review status
 
 This is an attribution placeholder, not a claim that the contribution audit is complete. Replace the pending fields only after reviewing the relevant commit history and confirming the contribution scope.
+
+
+## ⭐ Support & follow
+
+- [Support the upstream NOORIX-AI project](https://github.com/Farhanillahiclass/NOORIX-AI)
+- [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
