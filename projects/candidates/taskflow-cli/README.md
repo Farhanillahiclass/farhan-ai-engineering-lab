@@ -29,7 +29,17 @@ Modular, menu-driven Python task manager with separate domain, business-logic, p
 
 ## Screenshots and demo
 
-Project-specific screenshots will be embedded after existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
+These terminal captures show the CLI flow and test output supplied with the source project.
+
+| Main menu and add task | View and sort tasks |
+|---|---|
+| ![Menu and add task](../../source/taskflow-cli/screenshots/01_menu_and_add_task.png) | ![View and sort tasks](../../source/taskflow-cli/screenshots/02_view_and_sort.png) |
+
+| Summary report | Unit-test terminal capture |
+|---|---|
+| ![Summary report](../../source/taskflow-cli/screenshots/03_summary_report.png) | ![Unit tests](../../source/taskflow-cli/screenshots/04_unit_tests%20-%20Copy.png) |
+
+<sub>The test image is a supplied screenshot; it is not a fresh test run performed during this portfolio update.</sub>
 
 ## Individual project download
 
