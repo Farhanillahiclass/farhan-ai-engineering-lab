@@ -1,17 +1,34 @@
 # Python Core & Advanced Handbook
 
-Python learning/reference material.
+A structured Python learning resource organized into chapters, Markdown explanations, notebooks, scripts and practice material.
 
-**Original source:** [https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook)
+**Original source:** [Farhanillahiclass/Python-Core-and-Advanced-Handbook](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook)
+
+## Project summary
+
+A structured Python learning resource organized into chapters, Markdown explanations, notebooks, scripts and practice material.
+
+## Review findings and cautions
+
+Check original ownership and attribution of all prose/examples, validate chapter links and notebooks, and distinguish completed source-backed content from future roadmap sections. Do not copy third-party book text.
+
+## Setup
+
+Clone the original repository into `source-repos/Python-Core-and-Advanced-Handbook` using the workspace clone script. Follow the source repository's current setup instructions. Review dependency versions, datasets, model files and licenses before execution.
 
 ## Portfolio status
-Review ownership, originality, references and content quality.
 
-## Promotion checklist
-- [ ] Inspect source code and project structure.
-- [ ] Verify license, data provenance and ownership.
-- [ ] Run relevant tests or reproduce notebook results locally.
-- [ ] Review privacy, secrets and sample data.
-- [ ] Prepare an evidence-backed description and screenshots.
+- Source repository remains authoritative.
+- No project source code has been copied into this portfolio.
+- No runtime verification is claimed in this page.
+- Reported metrics and scientific claims remain unverified until independently reproduced.
 
-This page is a portfolio tracking record. It does not claim that the source has been fully audited or migrated. The original repository remains the source of truth.
+## Completion checklist
+
+- [ ] Inspect source tree and key implementation files.
+- [ ] Verify license, data provenance and attribution.
+- [ ] Review security, privacy and responsible-use limitations.
+- [ ] Run tests or reproduce notebook results locally.
+- [ ] Capture clean screenshots and add verified demo references.
+- [ ] Replace this checklist with confirmed evidence and limitations.
+
