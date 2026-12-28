@@ -7,6 +7,9 @@
 
 # Daily Evening Digest for Slack
 
+<p align="center"><a href="https://youtu.be/HcXO7-SIWKY"><img src="https://img.youtube.com/vi/HcXO7-SIWKY/hqdefault.jpg" alt="▶ Watch Daily Evening Digest for Slack demo" width="640"></a></p>
+<p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>

@@ -1,5 +1,8 @@
 # AI Lead Research & Outreach
 
+<p align="center"><a href="https://youtu.be/lsFmZfiaqXo"><img src="https://img.youtube.com/vi/lsFmZfiaqXo/hqdefault.jpg" alt="▶ Watch AI Lead Research & Outreach demo" width="640"></a></p>
+<p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>

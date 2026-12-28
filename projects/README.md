@@ -58,6 +58,7 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 <tr>
 <td width="50%" valign="top">
 <h3>Phishing URL Detector</h3>
+<a href="https://youtu.be/GZZocSfDivo"><img src="https://img.youtube.com/vi/GZZocSfDivo/hqdefault.jpg" alt="▶ Watch Phishing URL Detector demo" width="100%"></a>
 <p>URL feature engineering and ML interface</p>
 <p><a href="./candidates/phishing-url-detector/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download ZIP</a> · <a href="https://youtu.be/GZZocSfDivo">▶ Watch demo</a></p>
 </td>
@@ -75,6 +76,7 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 </td>
 <td width="50%" valign="top">
 <h3>Quantum Star Simulation</h3>
+<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/quantum_star_simulation/quantum_state_plot.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/quantum_star_simulation/quantum_state_plot.png" alt="Quantum Star Simulation plot" width="100%"></a>
 <p>Qiskit educational simulation</p>
 <p><a href="./candidates/quantum-star-simulation/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/quantum_star_simulation.zip">Download ZIP</a></p>
 </td>
@@ -82,6 +84,7 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 <tr>
 <td width="50%" valign="top">
 <h3>PyGuide AI</h3>
+<a href="https://youtu.be/j7-jUHT5Yzw"><img src="https://img.youtube.com/vi/j7-jUHT5Yzw/hqdefault.jpg" alt="▶ Watch PyGuide AI demo" width="100%"></a>
 <p>Knowledge-base Python learning assistant</p>
 <p><a href="./candidates/pyguide-ai/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download ZIP</a> · <a href="https://youtu.be/j7-jUHT5Yzw">▶ Watch demo</a></p>
 </td>
@@ -99,6 +102,7 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 </td>
 <td width="50%" valign="top">
 <h3>TaskFlow CLI</h3>
+<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png" alt="TaskFlow CLI preview" width="100%"></a>
 <p>Local task manager and JSON persistence</p>
 <p><a href="./candidates/taskflow-cli/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip">Download ZIP</a></p>
 </td>
@@ -124,6 +128,7 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 </td>
 <td width="50%" valign="top">
 <h3>Gyrus AI Agent</h3>
+<a href="https://youtu.be/VoCrIiGrgeU"><img src="https://img.youtube.com/vi/VoCrIiGrgeU/hqdefault.jpg" alt="▶ Watch Gyrus AI Agent demo" width="100%"></a>
 <p>Independent AI agent project; source remains in its original repository.</p>
 <p><a href="https://github.com/Farhanillahiclass/gyrus-ai-agent">Source repository</a> · <a href="./candidates/gyrus-ai-agent/README.md">Showcase page</a> · <a href="https://youtu.be/VoCrIiGrgeU">▶ Watch demo</a></p>
 </td>

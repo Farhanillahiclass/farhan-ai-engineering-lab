@@ -40,7 +40,8 @@ Python learning assistant with Streamlit and command-line interfaces, using a lo
 
 ## Screenshots and demo
 
-Project-specific screenshots will be embedded after existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
+<p align="center"><a href="https://youtu.be/j7-jUHT5Yzw"><img src="https://img.youtube.com/vi/j7-jUHT5Yzw/hqdefault.jpg" alt="▶ Watch PyGuide AI demo" width="640"></a></p>
+<p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
 
 **Video demo:** [▶ Watch PyGuide AI demonstration](https://youtu.be/j7-jUHT5Yzw)
 

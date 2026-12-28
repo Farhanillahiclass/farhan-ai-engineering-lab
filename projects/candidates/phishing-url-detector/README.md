@@ -40,7 +40,8 @@ Streamlit application and machine-learning pipeline classifying URL strings usin
 
 ## Screenshots and demo
 
-Project-specific screenshots will be embedded here after the existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
+<p align="center"><a href="https://youtu.be/GZZocSfDivo"><img src="https://img.youtube.com/vi/GZZocSfDivo/hqdefault.jpg" alt="▶ Watch Phishing URL Detector demo" width="640"></a></p>
+<p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
 
 **Video demo:** [▶ Watch Phishing URL Detector demonstration](https://youtu.be/GZZocSfDivo)
 

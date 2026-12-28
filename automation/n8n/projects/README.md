@@ -34,6 +34,7 @@ A curated collection of n8n automation projects. Each workflow has its own docum
 <tr>
 <td width="50%" valign="top">
 <h3>Palestine History Daily Publisher</h3>
+<a href="https://youtu.be/td_Mdv8ZgPw"><img src="https://img.youtube.com/vi/td_Mdv8ZgPw/hqdefault.jpg" alt="▶ Watch palestine-history-daily-publisher demo" width="100%"></a>
 <p>Selected n8n workflow · Individual export and setup guide.</p>
 <p><a href="./palestine-history-daily-publisher/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/palestine-history-daily-publisher/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/palestine-history-daily-publisher.zip">Download ZIP</a> · <a href="https://youtu.be/td_Mdv8ZgPw">▶ Watch demo</a></p>
 </td>
@@ -51,6 +52,7 @@ A curated collection of n8n automation projects. Each workflow has its own docum
 </td>
 <td width="50%" valign="top">
 <h3>CV Job Hunter V2</h3>
+<a href="https://youtu.be/QWFjVAurx3o"><img src="https://img.youtube.com/vi/QWFjVAurx3o/hqdefault.jpg" alt="▶ Watch cv-job-hunter-v2 demo" width="100%"></a>
 <p>Selected n8n workflow · Individual export and setup guide.</p>
 <p><a href="./cv-job-hunter-v2/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/cv-job-hunter-v2/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/cv-job-hunter-v2.zip">Download ZIP</a> · <a href="https://youtu.be/QWFjVAurx3o">▶ Watch demo</a></p>
 </td>
@@ -87,6 +89,7 @@ A curated collection of n8n automation projects. Each workflow has its own docum
 </td>
 <td width="50%" valign="top">
 <h3>Daily Evening Slack Digest</h3>
+<a href="https://youtu.be/HcXO7-SIWKY"><img src="https://img.youtube.com/vi/HcXO7-SIWKY/hqdefault.jpg" alt="▶ Watch daily-evening-slack-digest demo" width="100%"></a>
 <p>Selected n8n workflow · Individual export and setup guide.</p>
 <p><a href="./daily-evening-slack-digest/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/daily-evening-slack-digest/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/daily-evening-slack-digest.zip">Download ZIP</a> · <a href="https://youtu.be/HcXO7-SIWKY">▶ Watch demo</a></p>
 </td>
@@ -106,6 +109,7 @@ A curated collection of n8n automation projects. Each workflow has its own docum
 <tr>
 <td width="50%" valign="top">
 <h3>AI Lead Research &amp; Outreach</h3>
+<a href="https://youtu.be/lsFmZfiaqXo"><img src="https://img.youtube.com/vi/lsFmZfiaqXo/hqdefault.jpg" alt="▶ Watch ai-lead-research-outreach demo" width="100%"></a>
 <p>Selected n8n workflow · Individual export and setup guide.</p>
 <p><a href="./ai-lead-research-outreach/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/ai-lead-research-outreach/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/ai-lead-research-outreach.zip">Download ZIP</a> · <a href="https://youtu.be/lsFmZfiaqXo">▶ Watch demo</a></p>
 </td>

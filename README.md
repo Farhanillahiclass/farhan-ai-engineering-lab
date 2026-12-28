@@ -49,6 +49,7 @@ A curated portfolio of independent work across AI/ML, Python engineering, data s
 <tr>
 <td width="50%" valign="top">
 <h3>TaskFlow CLI</h3>
+<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png" alt="TaskFlow CLI preview" width="100%"></a>
 <p>Modular Python CLI and JSON persistence</p>
 <p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip">Download ZIP</a></p>
 </td>
@@ -98,54 +99,46 @@ These independent projects remain in their original repositories and are linked 
 ## Project demo videos
 
 <table>
-<tr>
-<td width="50%" valign="top">
+<tr><td width="50%" valign="top">
 <h3>Daily Evening Digest — Slack</h3>
-<p>n8n workflow demonstration</p>
+<a href="https://youtu.be/HcXO7-SIWKY"><img src="https://img.youtube.com/vi/HcXO7-SIWKY/hqdefault.jpg" alt="▶ Watch Daily Evening Digest — Slack demo" width="100%"></a>
 <p><a href="https://youtu.be/HcXO7-SIWKY">▶ Watch demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>ILLI AI Assistant</h3>
-<p>Independent project showcase</p>
+<a href="https://youtu.be/vnCPb6D8FA0"><img src="https://img.youtube.com/vi/vnCPb6D8FA0/hqdefault.jpg" alt="▶ Watch ILLI AI Assistant demo" width="100%"></a>
 <p><a href="https://youtu.be/vnCPb6D8FA0">▶ Watch demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</td></tr>
+<tr><td width="50%" valign="top">
 <h3>Palestine Research Publisher</h3>
-<p>n8n research and publishing workflow</p>
+<a href="https://youtu.be/td_Mdv8ZgPw"><img src="https://img.youtube.com/vi/td_Mdv8ZgPw/hqdefault.jpg" alt="▶ Watch Palestine Research Publisher demo" width="100%"></a>
 <p><a href="https://youtu.be/td_Mdv8ZgPw">▶ Watch demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Gyrus AI Agent</h3>
-<p>Independent AI agent showcase</p>
+<a href="https://youtu.be/VoCrIiGrgeU"><img src="https://img.youtube.com/vi/VoCrIiGrgeU/hqdefault.jpg" alt="▶ Watch Gyrus AI Agent demo" width="100%"></a>
 <p><a href="https://youtu.be/VoCrIiGrgeU">▶ Watch demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</td></tr>
+<tr><td width="50%" valign="top">
 <h3>CV Job Hunter</h3>
-<p>n8n CV-based job-finding workflow</p>
+<a href="https://youtu.be/QWFjVAurx3o"><img src="https://img.youtube.com/vi/QWFjVAurx3o/hqdefault.jpg" alt="▶ Watch CV Job Hunter demo" width="100%"></a>
 <p><a href="https://youtu.be/QWFjVAurx3o">▶ Watch demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Phishing URL Detector</h3>
-<p>Machine-learning security project</p>
+<a href="https://youtu.be/GZZocSfDivo"><img src="https://img.youtube.com/vi/GZZocSfDivo/hqdefault.jpg" alt="▶ Watch Phishing URL Detector demo" width="100%"></a>
 <p><a href="https://youtu.be/GZZocSfDivo">▶ Watch demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</td></tr>
+<tr><td width="50%" valign="top">
 <h3>PyGuide AI</h3>
-<p>Python learning assistant</p>
+<a href="https://youtu.be/j7-jUHT5Yzw"><img src="https://img.youtube.com/vi/j7-jUHT5Yzw/hqdefault.jpg" alt="▶ Watch PyGuide AI demo" width="100%"></a>
 <p><a href="https://youtu.be/j7-jUHT5Yzw">▶ Watch demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>AI-Powered Lead Research</h3>
-<p>n8n lead research and outreach workflow</p>
+<a href="https://youtu.be/lsFmZfiaqXo"><img src="https://img.youtube.com/vi/lsFmZfiaqXo/hqdefault.jpg" alt="▶ Watch AI-Powered Lead Research demo" width="100%"></a>
 <p><a href="https://youtu.be/lsFmZfiaqXo">▶ Watch demo</a></p>
-</td>
-</tr>
+</td></tr>
 </table>
 
 ## Contribution and collaboration
