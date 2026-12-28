@@ -1,5 +1,12 @@
 # TaskFlow CLI
 
+
+## Visual gallery
+
+<p align="center"><img src="../../assets/covers/taskflow-cli.svg" alt="taskflow-cli project cover" width="100%"></p>
+<p align="center"><img src="../../source/taskflow-cli/portfolio-visuals/architecture.svg" alt="taskflow-cli architecture" width="100%"></p>
+<p align="center"><img src="../../source/taskflow-cli/portfolio-visuals/project-cards.svg" alt="taskflow-cli project modules" width="100%"></p>
+
 <p align="center"><img src="../../assets/covers/taskflow-cli.svg" alt="taskflow-cli project visual" width="100%"></p>
 
 
@@ -110,3 +117,14 @@ Check the **LICENSE** file in the downloaded source repository before reuse or r
 ---
 
 [Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
+
+
+## ⭐ Support & follow
+
+- [Star the original project](https://github.com/Farhanillahiclass/taskflow-cli/stargazers)
+- [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
