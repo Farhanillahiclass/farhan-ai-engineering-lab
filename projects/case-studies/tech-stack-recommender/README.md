@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/tech-stack-recommender/portfolio-visuals/architecture.svg" alt="tech-stack-recommender architecture" width="100%"></p>
 <p align="center"><img src="../../source/tech-stack-recommender/portfolio-visuals/project-cards.svg" alt="tech-stack-recommender project modules" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/tech-stack-recommender.svg" alt="Tech Stack Recommender visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Content-based recommendation engine mapping a list of skills to matching job roles using TF-IDF weighting and cosine similarity implemented with the Python standard library.</strong></p>
