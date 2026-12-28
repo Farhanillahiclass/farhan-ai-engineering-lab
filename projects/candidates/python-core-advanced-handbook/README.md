@@ -3,7 +3,7 @@
 <p align="center"><strong>A chapter-organized Python learning handbook combining explanations, scripts, practice notebooks and exercises from core foundations through advanced topics.</strong></p>
 
 <p align="center">
-<a href="https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Python-Core-and-Advanced-Handbook.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
 <a href="https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
 </p>
 
@@ -32,9 +32,9 @@ Project-specific screenshots will be embedded after existing captures are checke
 
 ## Individual project download
 
-Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
+Use the **Download Project ZIP** badge above to download this project's prepared ZIP bundle from the portfolio repository.
 
-- [Download this project only — ZIP](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook/archive/refs/heads/main.zip)
+- [Download this project only — ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Python-Core-and-Advanced-Handbook.zip)
 - [Browse source repository](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook)
 - [Read the original project documentation](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook#readme)
 
@@ -78,7 +78,7 @@ Check the **LICENSE** file in the downloaded source repository before reuse or r
 
 ## Project status
 
-- [x] Individual source repository and ZIP download link identified.
+- [x] Portfolio project ZIP bundle link configured.
 - [x] Project-specific overview and usage guidance documented.
 - [ ] Verified screenshots published in this portfolio.
 - [ ] Clean-environment runtime verification recorded.
