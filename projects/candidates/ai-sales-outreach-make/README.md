@@ -1,17 +1,32 @@
-# AI Sales Outreach Agent — Make
+# AI Sales Outreach Agent — Make.com
 
-Make.com automation case study for sales outreach and lead qualification.
+Make.com scenario that processes inbound Gmail leads, researches company context, classifies lead priority, proposes calendar slots, drafts a personalized email for human review, and sends Slack notifications.
 
-**Original source:** [https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make)
+**Original source:** [Farhanillahiclass/AI-Sales-Outreach-Agent-Make](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make)
+
+## Source review notes
+
+The source README describes draft creation and connection setup. Present it as draft-first outreach, not an autonomous sender, unless execution evidence proves otherwise. Verify template availability, provider terms, consent and unsubscribe handling, and data privacy.
 
 ## Portfolio status
-Blueprint and template require secret, connection-reference and human-approval review.
 
-## Promotion checklist
-- [ ] Inspect source code and project structure.
-- [ ] Verify license, data provenance and ownership.
-- [ ] Run relevant tests or reproduce notebook results locally.
-- [ ] Review privacy, secrets and sample data.
-- [ ] Prepare an evidence-backed description and screenshots.
+- Original source repository remains authoritative.
+- No source code has been copied into this portfolio.
+- No independent runtime test is claimed.
+- This page records a static README-level review and the next verification steps.
 
-This page is a portfolio tracking record. It does not claim that the source has been fully audited or migrated. The original repository remains the source of truth.
+## Setup
+
+Clone the original repository into the local `source-repos/` workspace and follow its own setup guide. Verify dependencies, data/model files and environment configuration before running. Never commit credentials, personal identifiers, browser sessions or private datasets.
+
+## Completion checklist
+
+- [ ] Inspect full source tree and implementation.
+- [ ] Verify license and dataset/model provenance.
+- [ ] Review privacy and security configuration.
+- [ ] Run safe local tests or reproduce notebook results.
+- [ ] Capture clean screenshots using synthetic/demo data.
+- [ ] Attach verified video/demo references.
+- [ ] Update results only after independent verification.
+
+This is a portfolio tracking page, not a claim of production readiness.
