@@ -1,6 +1,6 @@
 # Project Portfolio
 
-A curated showcase of original AI, machine-learning, Python, data-science and automation projects. Every project has its own documentation page and an **individual source ZIP download**. Download buttons point to the project's canonical repository archive, not the complete portfolio repository.
+A curated showcase of original AI, machine-learning, Python, data-science and automation projects. Every project has its own documentation page and an **individual portfolio ZIP download**. Each download contains only the selected project's prepared source bundle.
 
 > **Choose one project:** open its case study, use its Download ZIP badge, extract it, and follow that page's Windows setup/run guide.
 
@@ -8,23 +8,23 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 
 | Project | Focus | Individual download | Project page |
 |---|---|---|---|
-| AI Sales Outreach Agent — Make.com | Lead research and human-reviewed outreach automation | [Download ZIP](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/archive/refs/heads/main.zip) | [Case study](./candidates/ai-sales-outreach-make/README.md) |
-| Bacterial Growth & Diffusion Simulator | Scientific computing and mathematical models | [Download ZIP](https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator/archive/refs/heads/main.zip) | [Case study](./candidates/bacterial-growth-diffusion-simulator/README.md) |
-| WhatsApp Automation MVP | Flask webhook and dashboard | [Download ZIP](https://github.com/Farhanillahiclass/chatbot/archive/refs/heads/main.zip) | [Case study](./candidates/whatsapp-automation-mvp/README.md) |
-| Education Opportunities Alert Bot | Opportunity aggregation and alerts | [Download ZIP](https://github.com/Farhanillahiclass/edu-opportunities-alert-bot/archive/refs/heads/main.zip) | [Case study](./candidates/edu-opportunities-alert-bot/README.md) |
+| AI Sales Outreach Agent — Make.com | Lead research and human-reviewed outreach automation | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/AI-Sales-Outreach-Agent-Make.zip) | [Case study](./candidates/ai-sales-outreach-make/README.md) |
+| Bacterial Growth & Diffusion Simulator | Scientific computing and mathematical models | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/bacterial-growth-diffusion-simulator.zip) | [Case study](./candidates/bacterial-growth-diffusion-simulator/README.md) |
+| WhatsApp Automation MVP | Flask webhook and dashboard | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/chatbot.zip) | [Case study](./candidates/whatsapp-automation-mvp/README.md) |
+| Education Opportunities Alert Bot | Opportunity aggregation and alerts | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/edu-opportunities-alert-bot.zip) | [Case study](./candidates/edu-opportunities-alert-bot/README.md) |
 | Exoplanet Detection — 1D CNN | Deep learning and time-series notebooks | [Download ZIP](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning./archive/refs/heads/main.zip) | [Case study](./candidates/exoplanet-detection-deep-learning/README.md) |
-| Galaxy Classification — SDSS | Astronomical machine learning | [Download ZIP](https://github.com/Farhanillahiclass/Galaxy-Classification-SDSS-ML/archive/refs/heads/main.zip) | [Case study](./candidates/galaxy-classification-sdss/README.md) |
-| Iris Classification — KNN | Supervised learning pipeline | [Download ZIP](https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline/archive/refs/heads/main.zip) | [Case study](./candidates/iris-knn-pipeline/README.md) |
-| Loan Approval — Logistic Regression | Applied classification case study | [Download ZIP](https://github.com/Farhanillahiclass/loan-approval-logistic-regression/archive/refs/heads/main.zip) | [Case study](./candidates/loan-approval-logistic-regression/README.md) |
-| Phishing URL Detector | URL feature engineering and ML interface | [Download ZIP](https://github.com/Farhanillahiclass/phishing-url-detector/archive/refs/heads/main.zip) | [Case study](./candidates/phishing-url-detector/README.md) |
-| Python Programming | Python learning notebooks | [Download ZIP](https://github.com/Farhanillahiclass/python_programming/archive/refs/heads/main.zip) | [Case study](./candidates/python-programming/README.md) |
-| Python Core & Advanced Handbook | Chapter-based Python learning resource | [Download ZIP](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook/archive/refs/heads/main.zip) | [Case study](./candidates/python-core-advanced-handbook/README.md) |
-| Quantum Star Simulation | Qiskit educational simulation | [Download ZIP](https://github.com/Farhanillahiclass/quantum_star_simulation/archive/refs/heads/main.zip) | [Case study](./candidates/quantum-star-simulation/README.md) |
-| PyGuide AI | Knowledge-base Python learning assistant | [Download ZIP](https://github.com/Farhanillahiclass/simple_ai_chatbot/archive/refs/heads/main.zip) | [Case study](./candidates/pyguide-ai/README.md) |
-| Smart Vision Assistant Pro | OCR and computer vision notebook | [Download ZIP](https://github.com/Farhanillahiclass/smart-vision-assistant-pro/archive/refs/heads/main.zip) | [Case study](./candidates/smart-vision-assistant-pro/README.md) |
-| Student Performance EDA | Exploratory analysis and feature engineering | [Download ZIP](https://github.com/Farhanillahiclass/student-performance-eda-feature-engineering/archive/refs/heads/main.zip) | [Case study](./candidates/student-performance-eda/README.md) |
-| TaskFlow CLI | Local task manager and JSON persistence | [Download ZIP](https://github.com/Farhanillahiclass/taskflow-cli/archive/refs/heads/main.zip) | [Case study](./candidates/taskflow-cli/README.md) |
-| Tech Stack Recommender | TF-IDF and cosine-similarity CLI | [Download ZIP](https://github.com/Farhanillahiclass/tech-stack-recommender/archive/refs/heads/main.zip) | [Case study](./candidates/tech-stack-recommender/README.md) |
+| Galaxy Classification — SDSS | Astronomical machine learning | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Galaxy-Classification-SDSS-ML.zip) | [Case study](./candidates/galaxy-classification-sdss/README.md) |
+| Iris Classification — KNN | Supervised learning pipeline | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Iris-Classification-using-KNN-Pipeline.zip) | [Case study](./candidates/iris-knn-pipeline/README.md) |
+| Loan Approval — Logistic Regression | Applied classification case study | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/loan-approval-logistic-regression.zip) | [Case study](./candidates/loan-approval-logistic-regression/README.md) |
+| Phishing URL Detector | URL feature engineering and ML interface | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip) | [Case study](./candidates/phishing-url-detector/README.md) |
+| Python Programming | Python learning notebooks | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/python_programming.zip) | [Case study](./candidates/python-programming/README.md) |
+| Python Core & Advanced Handbook | Chapter-based Python learning resource | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Python-Core-and-Advanced-Handbook.zip) | [Case study](./candidates/python-core-advanced-handbook/README.md) |
+| Quantum Star Simulation | Qiskit educational simulation | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/quantum_star_simulation.zip) | [Case study](./candidates/quantum-star-simulation/README.md) |
+| PyGuide AI | Knowledge-base Python learning assistant | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip) | [Case study](./candidates/pyguide-ai/README.md) |
+| Smart Vision Assistant Pro | OCR and computer vision notebook | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/smart-vision-assistant-pro.zip) | [Case study](./candidates/smart-vision-assistant-pro/README.md) |
+| Student Performance EDA | Exploratory analysis and feature engineering | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/student-performance-eda-feature-engineering.zip) | [Case study](./candidates/student-performance-eda/README.md) |
+| TaskFlow CLI | Local task manager and JSON persistence | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip) | [Case study](./candidates/taskflow-cli/README.md) |
+| Tech Stack Recommender | TF-IDF and cosine-similarity CLI | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/tech-stack-recommender.zip) | [Case study](./candidates/tech-stack-recommender/README.md) |
 
 ## Showcase-only independent projects
 
@@ -56,9 +56,9 @@ Each workflow has its own JSON export, documentation and import guidance. Use **
 
 ## Download and Windows launcher guidance
 
-- The Download ZIP links above download only the selected project's canonical source repository.
+- The Download ZIP links above download the selected project's prepared archive from `downloads/projects/` in this portfolio repository.
 - Each project's page explains the project-specific setup and run path.
-- A portfolio-specific setup.bat/run.bat launcher is included only when it is present in the downloaded portfolio source bundle. The original repository ZIP may not contain these generated helper files.
+- Windows launcher files are included where available in the prepared project archive. Check each project's page for its exact setup and run instructions.
 - Python projects should use separate virtual environments. Notebook projects require Jupyter and may need model/data assets. External automation projects must be imported into their own platform.
 - Review each project's license, dataset terms and third-party model/asset terms before redistribution.
 
