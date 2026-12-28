@@ -25,6 +25,11 @@ The automated script targets these 18 repositories:
 - `phishing-url-detector`
 - `pakistani-punjabi-blindspot` (retain fork attribution)
 
+## Included independent flagship projects
+
+- `illi-ai-assistant` — user's independent project; clone and document without modifying its original repository.
+- `gyrus-ai-agent` — user's independent project; clone and document without modifying its original repository.
+
 ## Deliberate exclusions
 
 - `illi-ai-assistant` and `gyrus-ai-agent` — independent showcase links only; never clone or copy into this workspace.
