@@ -1,52 +1,57 @@
 # Selected n8n Automation Workflows
 
-This directory contains the portfolio shortlist selected from the two workflow-library ZIP archives reviewed on 2026-12-28.
+This directory documents selected projects from the user's n8n backup archives. The authoritative archive and version are recorded for each project. Raw workflow exports are not published until sanitized and validated.
 
-The workflow exports are **not published yet**. Each candidate must pass the privacy, credential, security, import, and execution checks listed below before its sanitized export is added.
+## Primary portfolio shortlist
 
-## Selected candidates
-
-| # | Workflow | Portfolio decision | Current status |
+| # | Workflow | Authoritative source | Status |
 |---|---|---|---|
-| 1 | RSS Lead Monitor & Telegram Bot Hub — V6 | Primary RSS lead-monitoring project; keep V3 as historical fallback only | Security fixes required |
-| 2 | AI Lead Research & Personalized Outreach | Advanced multi-stage research, human approval, email, and follow-up workflow | Configure and test |
-| 3 | CV Job Hunter V2 | CV intake, job aggregation, filtering, AI scoring, tracking, and notifications | Remove personal configuration data |
-| 4 | Palestine History Daily Post | Research, writing, fact-checking, and publishing-assistance pipeline | Configure credentials; human review required |
-| 5 | Next Apply — Native Telegram Engine | Primary Next Apply version; do not publish the exposed-token WhatsApp variant | Improve scoring and wording |
-| 6 | MRS Platform Tech — Full Bot Hub & Monitor | Primary MRS bot-hub version; prefer over the overlapping 12-node alert copy | Configure credentials and validate |
-| 7 | Daily Evening Digest Slack | Compact scheduled jobs and AI-news digest | Configure credentials and test |
-| 8 | Hotel Groups Enrichment | Specialist role/contact enrichment workflow | Remove client-specific references and configure |
+| 1 | RSS Lead Monitor & Telegram Bot Hub V6 | `palestine_latest.zip → New folder/RSS Lead Monitor & Telegram Bot Hub (8).json` | Latest execution screenshot shows Succeeded; static security fixes remain |
+| 2 | AI Lead Research & Personalized Outreach | `recovered_workflows.zip → 27_AI-Powered_Lead_Research_&_Per...` plus earlier reviewed Drive export where applicable | Static review completed; runtime evidence pending |
+| 3 | CV Job Hunter V2 | `recovered_workflows.zip → 18_CV_Job_Hunter_v2_-_Remote_Jobs.json` | Static review completed; private config cleanup required |
+| 4 | Palestine History Daily Post | `palestine_latest.zip → New folder/Palestine History Daily Post.json` | Correct latest source selected; 19 nodes; runtime validation pending |
+| 5 | Next Apply — Native Telegram Engine | `recovered_workflows.zip → 12_Next_Apply_-_Native_Telegram_E.json` | 17-node preferred Telegram version; runtime validation pending |
+| 6 | MRS Platform Tech — Full Bot Hub & Monitor | `palestine_latest.zip → New folder/MRS Platform Tech — Full Bot Hub & Monitor (1).json` | Latest 21-node source selected; screenshots show canvas and partial callback route |
+| 7 | Daily Evening Digest Slack | `recovered_workflows.zip → 3_Daily_Evening_Digest_Slack.json` | 6-node static review; runtime evidence pending |
+| 8 | UK Hotel Groups Enrichment | `recovered_workflows.zip → 22_UK_Hotel_Groups_Gemini_+_Crawl.json` | 12-node backup variant; reconcile with 7-node Drive version before release |
 
-
-## Individual static reviews
-
+## Individual reviews
 - [RSS Lead Monitor V6 hardening guide](security/rss-lead-monitor-v6-hardening.md)
 - [AI Lead Research & Personalized Outreach](reviews/task-2-ai-lead-research-outreach-review.md)
 - [CV Job Hunter V2](reviews/cv-job-hunter-v2-review.md)
-- [Palestine History Daily Post](reviews/palestine-history-daily-post-review.md)
+- [Palestine History Daily Post — latest source](reviews/palestine-history-daily-post-review.md)
 - [Next Apply — Native Telegram Engine](reviews/next-apply-native-telegram-review.md)
-- [MRS Platform Tech — Full Bot Hub & Monitor](reviews/mrs-platform-tech-bot-hub-review.md)
+- [MRS Platform Tech — Full Bot Hub & Monitor — latest source](reviews/mrs-platform-tech-bot-hub-review.md)
 - [Daily Evening Digest Slack](reviews/daily-evening-digest-slack-review.md)
 - [Hotel Groups Enrichment](reviews/hotel-groups-enrichment-review.md)
 
-## Required release checks
+## Additional archive projects for later portfolio selection
+- AI Content Publishing Workflow for Directory & Social — 22 nodes.
+- CRM Weekly Sales Intelligence & Digest — 20 nodes.
+- Healthcare Provider Matching & Ranking Engine — 16 nodes.
+- Enterprise AI Lead Enrichment — 7-node webhook/agent/email workflow.
+- B2B Lead Enrichment Engine — 23 nodes.
+- Autonomous Outreach Intelligence — 40 nodes.
+- Building Material Store Management — 42 nodes plus a helper sub-workflow.
+- MRS Live Student Lead Generation & Email — 25 nodes.
+- MRS Student Outreach — 22 nodes.
+- MRS Official Multi-Platform — 19 nodes.
+- Website Uptime Monitor — 19 nodes.
+- MRS Cohort Group Auto-Add — 9 nodes.
+- YouTube automation — 8 nodes.
+- Other small helpers and manifests are inventoried in [the backup source map](../../audit/workflow-backup-source-map.md).
 
-- Replace credentials with n8n credential references or documented environment variables.
-- Remove tokens, personal identifiers, private chat IDs, client sheet IDs, private URLs, and sample customer data.
-- Fix the RSS V6 webhook guard so a missing token fails closed.
-- Restrict RSS V6 outbound callback URLs to a strict allow-list and enforce idempotency.
-- Import each workflow into a separate test workspace and map credentials.
-- Run safe test data and record execution evidence.
-- Document external services, required credentials, setup steps, limitations, and screenshots.
-- Do not describe a workflow as tested or production-ready without successful execution evidence.
+## Release requirements
+- Remove tokens, credentials, personal identifiers, private chat IDs, private sheet IDs, client data and environment-specific settings.
+- Import each selected export into a separate test workspace.
+- Configure credentials and safe test destinations.
+- Test success, empty-result, duplicate, error and callback paths as applicable.
+- Capture execution-history screenshots and document exactly what was tested.
+- Do not describe a workflow as production-ready based only on static JSON or a canvas screenshot.
 
-## Important review notes
-
-- The shortlist is based on static inspection of supplied ZIP archives, not live Google Drive access.
-- Complete JSON structure and node connections were checked, but runtime behavior was not proven.
-- Some other JSON files in the archives were manifests or empty shells, not importable n8n exports.
-- The WhatsApp Next Apply variant is excluded because its export contained a credential-like token in its request URL. Rotate that token if it is genuine.
-- The CV Job Hunter export contained personal configuration values and must be sanitized before sharing.
-- The Palestine workflow's Instagram step is a manual handoff, not direct Instagram auto-publishing.
-
-See [the detailed Drive workflow library review](../../audit/drive-workflow-library-review.md) for the full findings and version decisions.
+## Important notes
+- Static reviews are not runtime tests.
+- The latest Palestine and MRS exports come from `palestine_latest.zip`; these supersede earlier variants.
+- The RSS V6 execution screenshot records execution #133 as Succeeded in 18.665 seconds on 28 Dec 2026. This is evidence for that execution only, not all branches or security controls.
+- The WhatsApp Next Apply variant is excluded from publication due to a credential-like token in its URL; rotate it if genuine.
+- Video and LinkedIn URLs supplied with the MRS screenshots belong to different projects. Their individual project titles are not reliably identifiable from the URL-only references available here; they remain unassigned until verified.
