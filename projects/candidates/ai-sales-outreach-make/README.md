@@ -1,32 +1,90 @@
 # AI Sales Outreach Agent — Make.com
 
-Make.com scenario that processes inbound Gmail leads, researches company context, classifies lead priority, proposes calendar slots, drafts a personalized email for human review, and sends Slack notifications.
+<p align="center"><strong>Make.com automation blueprint for inbound lead processing, company research, lead prioritization, proposed calendar slots, human-reviewed personalized email drafts and Slack notifications.</strong></p>
 
-**Original source:** [Farhanillahiclass/AI-Sales-Outreach-Agent-Make](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make)
+<p align="center">
+<a href="https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
+</p>
 
-## Source review notes
+<p align="center">
+<img src="https://img.shields.io/badge/Category-Automation%20blueprint-0F766E?style=flat-square" alt="Automation blueprint">
+<img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
+</p>
 
-The source README describes draft creation and connection setup. Present it as draft-first outreach, not an autonomous sender, unless execution evidence proves otherwise. Verify template availability, provider terms, consent and unsubscribe handling, and data privacy.
+## Overview
 
-## Portfolio status
+Make.com automation blueprint for inbound lead processing, company research, lead prioritization, proposed calendar slots, human-reviewed personalized email drafts and Slack notifications.
 
-- Original source repository remains authoritative.
-- No source code has been copied into this portfolio.
-- No independent runtime test is claimed.
-- This page records a static README-level review and the next verification steps.
+**Project type:** Automation blueprint  
+**Technology:** Make.com · Gmail · AI-assisted research · Calendar · Slack  
+**Canonical source:** [AI-Sales-Outreach-Agent-Make](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make)
 
-## Setup
+## Key features
 
-Clone the original repository into the local `source-repos/` workspace and follow its own setup guide. Verify dependencies, data/model files and environment configuration before running. Never commit credentials, personal identifiers, browser sessions or private datasets.
+- Processes inbound lead information through a connected scenario.
+- Adds company context and lead-priority classification.
+- Prepares personalized email drafts for human review.
+- Can notify a team through Slack and suggest calendar slots.
 
-## Completion checklist
+## Screenshots and demo
 
-- [ ] Inspect full source tree and implementation.
-- [ ] Verify license and dataset/model provenance.
-- [ ] Review privacy and security configuration.
-- [ ] Run safe local tests or reproduce notebook results.
-- [ ] Capture clean screenshots using synthetic/demo data.
-- [ ] Attach verified video/demo references.
-- [ ] Update results only after independent verification.
+Project-specific screenshots will be embedded here after the existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
 
-This is a portfolio tracking page, not a claim of production readiness.
+## Individual project download
+
+Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
+
+- [Download this project only — ZIP](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/archive/refs/heads/main.zip)
+- [Browse source repository](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make)
+- [Read the original project documentation](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make#readme)
+
+## Windows setup and run guide
+
+1. Download and extract this project's ZIP.
+2. Install a compatible Python version if required.
+3. Open the extracted project folder.
+4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
+5. If the bundle includes **run.bat**, double-click it to launch the project.
+6. If you downloaded the original-source ZIP above and it does not contain the portfolio launcher files, follow the original repository README and project-specific instructions.
+
+> A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
+
+### Manual Python environment (when needed)
+
+Open PowerShell in the extracted project folder:
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+~~~
+
+Some projects use notebooks, model files, external applications or additional system dependencies. Follow the project-specific notes above and the original README. Do not install all projects into one shared environment.
+
+## Run and test notes
+
+Import the blueprint into Make.com, inspect every module, reconnect your own services, map fields and test with synthetic lead data. This is a Make.com blueprint, not an n8n workflow.
+
+Test status is reported only when a test suite is actually configured and executed. A missing test suite is **Not configured**, not a passing result. No new runtime test is claimed by this portfolio page.
+
+## Limitations and responsible use
+
+Draft-first workflow: do not describe it as autonomous email sending. Confirm consent, unsubscribe handling, provider terms and data privacy.
+
+## License and attribution
+
+Check the **LICENSE** file in the downloaded source repository before reuse or redistribution. A missing license does not automatically grant permission. Dataset, model-weight and third-party asset terms may differ from the source-code license.
+
+## Project status
+
+- [x] Individual source repository and ZIP download link identified.
+- [x] Project-specific overview and usage guidance documented.
+- [ ] Verified screenshots published in this portfolio.
+- [ ] Clean-environment runtime verification recorded.
+- [ ] Reported metrics independently reproduced, where applicable.
+
+---
+
+[Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
