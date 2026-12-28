@@ -28,7 +28,9 @@ Qiskit-based educational simulation project exploring quantum-state behavior thr
 
 ## Screenshots and demo
 
-Project-specific screenshots will be embedded after existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
+![Quantum state simulation plot](../../source/quantum_star_simulation/quantum_state_plot.png)
+
+<sub>Source-provided visualization for educational exploration; not evidence of a validated astrophysical model.</sub>
 
 ## Individual project download
 
