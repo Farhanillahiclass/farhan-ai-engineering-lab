@@ -2,6 +2,8 @@
 
 # 🛡️ Phishing URL Detector
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/phishing-url-detector/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/phishing-url-detector?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 **Classify any URL as legitimate or phishing in milliseconds — using only the URL text.**
 No page downloads, no WHOIS lookups, no paid APIs.
 

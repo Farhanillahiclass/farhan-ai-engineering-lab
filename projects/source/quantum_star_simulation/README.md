@@ -2,6 +2,8 @@
 
 # 🌌 Quantum State Simulation of Stellar Particles using IBM Qiskit
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/quantum_star_simulation/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/quantum_star_simulation?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 <p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Qiskit-25364a?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit"> <img src="https://img.shields.io/badge/Qiskit-Aer-25364a?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit Aer"> <img src="https://img.shields.io/badge/Pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"></p>
 
 ## 📌 Project Overview

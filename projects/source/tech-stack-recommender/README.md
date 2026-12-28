@@ -2,6 +2,8 @@
 
 # Tech Stack Recommender
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/tech-stack-recommender/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/tech-stack-recommender?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)]()
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)]()
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadfarhanmrs)

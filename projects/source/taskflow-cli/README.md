@@ -2,6 +2,8 @@
 
 # TaskFlow CLI — Enterprise Task Management Console
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/taskflow-cli/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/taskflow-cli?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Python Version](https://img.shields.io/badge/Python-3.9%2B-brightgreen.svg)
 ![Build Status](https://img.shields.io/badge/Tests-10%20Passed-success.svg)

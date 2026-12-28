@@ -4,6 +4,8 @@
 
 # Python Core and Advanced Handbook
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/Python-Core-and-Advanced-Handbook?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 **A zero-to-hero Python course built from Muhammad Farhan's notebooks, scripts, and learning notes.**
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)

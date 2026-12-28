@@ -1,5 +1,7 @@
 # Python Programming — Learning Notebooks
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/python_programming/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/python_programming?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="Python Programming isometric banner" width="100%"></p>
 
 <p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/Jupyter-Notebook-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook"></p>

@@ -1,5 +1,7 @@
 # PyGuide AI — Smart Python Learning Engine
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/simple_ai_chatbot/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/simple_ai_chatbot?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="PyGuide AI isometric project banner" width="100%"></p>
 
 <p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Streamlit-25364a?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/JSON-25364a?style=for-the-badge&logo=json&logoColor=white" alt="JSON"></p>
