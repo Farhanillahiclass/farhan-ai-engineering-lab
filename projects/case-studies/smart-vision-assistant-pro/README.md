@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/smart-vision-assistant-pro/portfolio-visuals/architecture.svg" alt="smart-vision-assistant-pro architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/smart-vision-assistant-pro/portfolio-visuals/project-cards.svg" alt="smart-vision-assistant-pro capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/smart-vision-assistant-pro.svg" alt="smart-vision-assistant-pro project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Notebook-based computer-vision project combining OCR and object-detection approaches to explore visual information extraction.</strong></p>
