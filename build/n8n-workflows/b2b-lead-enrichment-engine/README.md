@@ -62,7 +62,7 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-`Form Trigger` · `HTTP Request` · `Wait` · `IF` · `Extract From File` · `Code` · `Jira`
+<img src="https://img.shields.io/badge/Form-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Form Trigger"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Wait-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Wait"> <img src="https://img.shields.io/badge/IF-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="IF"> <img src="https://img.shields.io/badge/Extract-From-File-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Extract From File"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/Jira-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Jira">
 
 ## ⭐ Support & follow
 

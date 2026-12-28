@@ -76,7 +76,7 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-`Webhook` · `Schedule Trigger` · `Code` · `Switch` · `PostgreSQL` · `HTTP Request` · `Respond to Webhook`
+<img src="https://img.shields.io/badge/Webhook-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Webhook"> <img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/Switch-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Switch"> <img src="https://img.shields.io/badge/PostgreSQL-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Respond-to-Webhook-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Respond to Webhook">
 
 ## ⭐ Support & follow
 
