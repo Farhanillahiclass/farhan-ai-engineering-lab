@@ -18,7 +18,7 @@ This is Muhammad Farhan's independent project. The original GitHub repository re
 
 ## Setup
 
-Clone the original repository into the sibling `source-repos/` workspace using the portfolio clone script. Follow the current upstream README and installation guide. Use a clean virtual environment and review all environment/configuration files before running.
+This is a showcase-only project in the consolidated portfolio. Its complete source code, original README, Git history and ongoing development remain in the original repository linked above. Do not clone or copy its source into `projects/source/` as part of this portfolio migration. Follow the original repository's README and installation guide for setup.
 
 ## Verification checklist
 
