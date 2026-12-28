@@ -22,14 +22,15 @@ A curated catalogue of 17 independent project bundles. Each card links to its ca
 
 ## Showcase-only independent repositories
 
-These projects remain in their own canonical repositories. Their source is not copied into this portfolio:
+These projects remain in their original repositories. The cards below are portfolio visuals and links only; their source code and Git history are not copied into this repository.
 
-- [ILLI AI](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI package](https://pypi.org/project/illi-ai-professional/) · [demo](https://youtu.be/vnCPb6D8FA0)
-- [Gyrus AI Agent](https://github.com/Farhanillahiclass/gyrus-ai-agent) · [demo](https://youtu.be/VoCrIiGrgeU)
-
-## Contribution and collaboration
-
-- [NOORIX-AI contribution record](./candidates/noorix-ai/README.md) — collaboration/contribution only; not a sole-ownership claim.
+<table>
+<tr>
+<td width="50%" valign="top"><h3>ILLI AI</h3><img src="./assets/covers/illi-ai.svg" alt="ILLI AI showcase visual" width="100%"><p>Offline-first AI assistant · original repository remains canonical.</p><p><a href="https://github.com/Farhanillahiclass/illi-ai-assistant">Original repository</a> · <a href="https://pypi.org/project/illi-ai-professional/">PyPI package</a> · <a href="https://youtu.be/vnCPb6D8FA0">Watch demo</a> · <a href="./candidates/illi-ai/README.md">Case study</a></p></td>
+<td width="50%" valign="top"><h3>Gyrus AI Agent</h3><img src="./assets/covers/gyrus-ai-agent.svg" alt="Gyrus AI Agent showcase visual" width="100%"><p>Independent AI agent project · source remains in its original repository.</p><p><a href="https://github.com/Farhanillahiclass/gyrus-ai-agent">Original repository</a> · <a href="https://youtu.be/VoCrIiGrgeU">Watch demo</a> · <a href="./candidates/gyrus-ai-agent/README.md">Case study</a></p></td>
+</tr>
+<tr><td colspan="2"><h3>NOORIX-AI — Contribution &amp; Collaboration</h3><img src="./assets/covers/noorix-ai.svg" alt="NOORIX-AI contribution visual" width="100%"><p>Contribution record only. This portfolio does not claim sole ownership or copy the project source.</p><p><a href="https://github.com/Farhanillahiclass/NOORIX-AI">Original repository</a> · <a href="./candidates/noorix-ai/README.md">Contribution record</a></p></td></tr>
+</table>
 
 ## Project structure
 
