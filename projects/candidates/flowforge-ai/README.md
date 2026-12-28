@@ -4,4 +4,4 @@ This page is retained as a compatibility link so older bookmarks and repository 
 
 **The canonical project case study has moved:** [Open flowforge-ai case study](../../case-studies/flowforge-ai/README.md).
 
-The source project files remain in their existing location under [projects/source](../../source/README.md) where applicable. This compatibility page does not change project ownership or source-code attribution.
+The project source bundles remain organized under the [source directory](../../source/). This compatibility page does not change project ownership or source-code attribution.
