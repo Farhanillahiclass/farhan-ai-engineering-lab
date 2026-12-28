@@ -1,0 +1,11 @@
+{
+  "id": "tech-stack-recommender",
+  "folder": "tech-stack-recommender",
+  "name": "Tech Stack Recommender",
+  "kind": "package_cli",
+  "entry": "src/tech_stack_recommender/cli.py",
+  "notebook": null,
+  "tests": true,
+  "description": "Python package and CLI recommender.",
+  "extras": []
+}

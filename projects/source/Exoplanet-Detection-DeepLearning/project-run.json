@@ -1,0 +1,13 @@
+{
+  "id": "exoplanet-detection",
+  "folder": "Exoplanet-Detection-DeepLearning",
+  "name": "Exoplanet Detection — Deep Learning",
+  "kind": "notebook",
+  "entry": null,
+  "notebook": "exoplanet_detection.ipynb",
+  "tests": false,
+  "description": "Notebook project; dependencies may be substantial.",
+  "extras": [
+    "jupyterlab"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "loan-approval-logistic-regression",
+  "folder": "loan-approval-logistic-regression",
+  "name": "Loan Approval — Logistic Regression",
+  "kind": "notebook",
+  "entry": null,
+  "notebook": "Loan_Approval_Screening_LogisticRegression.ipynb",
+  "tests": false,
+  "description": "Educational notebook, not a real lending service.",
+  "extras": [
+    "jupyterlab"
+  ]
+}

@@ -1,0 +1,6 @@
+opencv-contrib-python-headless
+pytesseract
+ipywidgets
+pillow
+matplotlib
+numpy

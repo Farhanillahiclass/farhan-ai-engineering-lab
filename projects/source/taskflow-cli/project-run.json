@@ -1,0 +1,11 @@
+{
+  "id": "taskflow-cli",
+  "folder": "taskflow-cli",
+  "name": "TaskFlow CLI",
+  "kind": "python",
+  "entry": "run.py",
+  "notebook": null,
+  "tests": true,
+  "description": "Command-line task manager.",
+  "extras": []
+}

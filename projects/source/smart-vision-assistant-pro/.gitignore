@@ -1,0 +1,18 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Project outputs — don't commit generated results or downloaded models
+vision_results/
+*.caffemodel
+MobileNetSSD_deploy.prototxt
+demo_text.png
+demo_face.jpg
+.vision_setup_done
+
+# OS
+.DS_Store
+Thumbs.db

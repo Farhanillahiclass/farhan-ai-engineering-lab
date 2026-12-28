@@ -1,0 +1,13 @@
+{
+  "id": "smart-vision-assistant-pro",
+  "folder": "smart-vision-assistant-pro",
+  "name": "Smart Vision Assistant Pro",
+  "kind": "notebook",
+  "entry": null,
+  "notebook": "smart-vision-assistant.ipynb",
+  "tests": false,
+  "description": "Computer-vision notebook; external model/tool requirements may apply.",
+  "extras": [
+    "jupyterlab"
+  ]
+}

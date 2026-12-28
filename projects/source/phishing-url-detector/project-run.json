@@ -1,0 +1,13 @@
+{
+  "id": "phishing-url-detector",
+  "folder": "phishing-url-detector",
+  "name": "Phishing URL Detector",
+  "kind": "streamlit",
+  "entry": "src/app.py",
+  "notebook": null,
+  "tests": true,
+  "description": "Local Streamlit app; educational use only.",
+  "extras": [
+    "streamlit"
+  ]
+}

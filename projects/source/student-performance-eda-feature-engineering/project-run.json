@@ -1,0 +1,13 @@
+{
+  "id": "student-performance-eda",
+  "folder": "student-performance-eda-feature-engineering",
+  "name": "Student Performance EDA & Feature Engineering",
+  "kind": "notebook",
+  "entry": null,
+  "notebook": "notebook/project1_student_pass_fail.ipynb",
+  "tests": false,
+  "description": "Jupyter notebook project.",
+  "extras": [
+    "jupyterlab"
+  ]
+}

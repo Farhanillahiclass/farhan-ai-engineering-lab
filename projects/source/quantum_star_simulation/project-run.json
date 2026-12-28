@@ -1,0 +1,13 @@
+{
+  "id": "quantum-star-simulation",
+  "folder": "quantum_star_simulation",
+  "name": "Quantum Star Simulation",
+  "kind": "notebook",
+  "entry": null,
+  "notebook": "notebooks/01_quantum_simulation.ipynb",
+  "tests": false,
+  "description": "Educational notebook and Qiskit-related source modules.",
+  "extras": [
+    "jupyterlab"
+  ]
+}

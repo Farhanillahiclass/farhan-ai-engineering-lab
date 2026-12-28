@@ -1,0 +1,13 @@
+{
+  "id": "python-programming",
+  "folder": "python_programming",
+  "name": "Python Programming",
+  "kind": "notebook",
+  "entry": null,
+  "notebook": "Basic.ipynb",
+  "tests": false,
+  "description": "Learning notebooks; choose others from Jupyter file browser.",
+  "extras": [
+    "jupyterlab"
+  ]
+}

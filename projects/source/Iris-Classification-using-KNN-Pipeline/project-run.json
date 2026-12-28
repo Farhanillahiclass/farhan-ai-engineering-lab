@@ -1,0 +1,13 @@
+{
+  "id": "iris-knn-pipeline",
+  "folder": "Iris-Classification-using-KNN-Pipeline",
+  "name": "Iris Classification — KNN Pipeline",
+  "kind": "notebook",
+  "entry": null,
+  "notebook": "iris-classification-knn-pipeline-ipynb (1).ipynb",
+  "tests": false,
+  "description": "Notebook project.",
+  "extras": [
+    "jupyterlab"
+  ]
+}

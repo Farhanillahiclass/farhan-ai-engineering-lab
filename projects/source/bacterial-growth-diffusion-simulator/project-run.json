@@ -1,0 +1,11 @@
+{
+  "id": "bacterial-growth-diffusion-simulator",
+  "folder": "bacterial-growth-diffusion-simulator",
+  "name": "Bacterial Growth & Diffusion Simulator",
+  "kind": "python",
+  "entry": "src/main.py",
+  "notebook": null,
+  "tests": true,
+  "description": "Python simulation with model tests.",
+  "extras": []
+}

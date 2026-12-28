@@ -1,0 +1,13 @@
+{
+  "id": "galaxy-classification",
+  "folder": "Galaxy-Classification-SDSS-ML",
+  "name": "Galaxy Classification — SDSS ML",
+  "kind": "notebook",
+  "entry": null,
+  "notebook": "Glaxy_classification.ipynb",
+  "tests": false,
+  "description": "Notebook project.",
+  "extras": [
+    "jupyterlab"
+  ]
+}

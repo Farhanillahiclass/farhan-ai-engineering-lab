@@ -1,0 +1,13 @@
+{
+  "id": "chatbot",
+  "folder": "chatbot",
+  "name": "Chatbot / WhatsApp Assistant",
+  "kind": "chatbot",
+  "entry": null,
+  "notebook": null,
+  "tests": false,
+  "description": "Choose Streamlit, CLI, or WhatsApp dashboard after setup.",
+  "extras": [
+    "streamlit"
+  ]
+}

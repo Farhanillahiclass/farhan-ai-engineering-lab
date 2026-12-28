@@ -1,0 +1,13 @@
+{
+  "id": "simple-ai-chatbot",
+  "folder": "simple_ai_chatbot",
+  "name": "Simple AI Chatbot",
+  "kind": "chatbot_simple",
+  "entry": null,
+  "notebook": null,
+  "tests": false,
+  "description": "Choose Streamlit UI or CLI after setup.",
+  "extras": [
+    "streamlit"
+  ]
+}

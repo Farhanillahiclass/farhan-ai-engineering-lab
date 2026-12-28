@@ -1,0 +1,13 @@
+{
+  "id": "python-handbook",
+  "folder": "Python-Core-and-Advanced-Handbook",
+  "name": "Python Core & Advanced Handbook",
+  "kind": "notebook",
+  "entry": null,
+  "notebook": "PYTHON_TEXTBOOK",
+  "tests": false,
+  "description": "Learning handbook with notebooks and examples.",
+  "extras": [
+    "jupyterlab"
+  ]
+}

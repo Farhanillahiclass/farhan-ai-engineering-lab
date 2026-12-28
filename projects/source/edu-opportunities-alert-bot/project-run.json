@@ -1,0 +1,11 @@
+{
+  "id": "edu-opportunities-alert-bot",
+  "folder": "edu-opportunities-alert-bot",
+  "name": "Education Opportunities Alert Bot",
+  "kind": "python",
+  "entry": "bot.py",
+  "notebook": null,
+  "tests": false,
+  "description": "Configure any required service credentials locally before use.",
+  "extras": []
+}

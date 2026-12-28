@@ -1,0 +1,122 @@
+# 🌌 Exoplanet Detection using Deep Learning (1D-CNN)
+
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)](https://www.python.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.0%2B-orange?style=for-the-badge&logo=tensorflow)](https://www.tensorflow.org/)
+[![Kaggle](https://img.shields.io/badge/Dataset-Kaggle-blue?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/)
+
+A Deep Learning system built using TensorFlow/Keras to detect distant **Exoplanets** using time-series light intensity data collected by **NASA's Kepler Space Telescope**.
+
+---
+
+## 📌 Table of Contents
+- [Overview](#-overview)
+- [How It Works (Transit Method)](#-how-it-works-transit-method)
+- [Dataset](#-dataset)
+- [Model Architecture](#-model-architecture)
+- [Project Directory Structure](#-project-directory-structure)
+- [Installation & Usage](#-installation--usage)
+- [Results](#-results)
+- [Author](#-author)
+
+---
+
+## 🚀 Overview
+When an exoplanet passes directly between its host star and the observer (the Kepler Telescope), it blocks a small fraction of the star's light. This periodic dimming is recorded over time as a **light curve**. 
+
+Using a **1D Convolutional Neural Network (1D-CNN)**, this model analyzes time-series light curves to automatically classify whether a given star hosts an exoplanet or not.
+
+---
+
+## 🔭 How It Works (Transit Method)
+1. **Light Curve Analysis:** Stars exhibit variations in flux over time.
+2. **Transit Detection:** A dip in flux at regular intervals indicates a potential exoplanet transit.
+3. **Deep Learning Classification:** A 1D-CNN extracts features from temporal variations in brightness to distinguish planetary transits from noise.
+
+---
+
+## 📊 Dataset
+This project utilizes the **Kepler Labelled Time Series Data** available on Kaggle.
+
+- **`exoTrain.csv`**: Contains training samples with 3,197 flux values per star.
+- **`exoTest.csv`**: Contains testing samples for model evaluation.
+- **Labels:**
+  - `1` (Originally Label `2`): Star has at least one confirmed Exoplanet.
+  - `0` (Originally Label `1`): Star does not have a confirmed Exoplanet.
+
+---
+
+## 🧠 Model Architecture
+
+The model utilizes a **1D Convolutional Neural Network (1D-CNN)** designed specifically for sequential, time-series data:
+
+| Layer (Type) | Output Shape | Feature Extraction / Purpose |
+| :--- | :--- | :--- |
+| **Conv1D** (32 filters, Kernel 5) | `(3193, 32)` | Captures initial temporal features |
+| **MaxPool1D** (Pool Size 2) | `(1596, 32)` | Downsamples time steps |
+| **Dropout** (0.2) | `(1596, 32)` | Prevents overfitting |
+| **Conv1D** (64 filters, Kernel 5) | `(1592, 64)` | Extracts higher-level transit patterns |
+| **MaxPool1D** (Pool Size 2) | `(796, 64)` | Downsamples feature maps |
+| **Dropout** (0.3) | `(796, 64)` | Regularization |
+| **Flatten** | `(50944)` | Converts 2D feature map to 1D |
+| **Dense** (64 units, ReLU) | `(64)` | Fully connected decision layer |
+| **Dropout** (0.5) | `(64)` | Regularization |
+| **Dense** (1 unit, Sigmoid) | `(1)` | Outputs binary probability (0 or 1) |
+
+---
+
+## 📁 Project Directory Structure
+
+```text
+Exoplanet-Detection-DeepLearning/
+│
+├── data/
+│   ├── exoTrain.csv         # Raw Kepler Training Data (Git ignored)
+│   └── exoTest.csv          # Raw Kepler Testing Data (Git ignored)
+│
+├── exoplanet_detection.ipynb # Jupyter Notebook with full pipeline & visual outputs
+├── README.md                # Project documentation
+├── requirements.txt         # Required Python packages
+└── .gitignore               # Excludes large CSV datasets
+
+```
+
+
+
+# 🛠️ Installation & Usage
+## 1. Clone the Repository
+ ```
+Bash
+git clone [https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.git](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.git)
+cd Exoplanet-Detection-DeepLearning
+```
+
+# 2. Install Dependencies
+```Bash
+pip install -r requirements.txt
+```
+
+# 3. Download Data
+Download `exoTrain.csv` and `exoTest.csv` from Kaggle and place them inside the data/ folder.
+
+4. Run the Jupyter Notebook
+```Bash
+jupyter notebook exoplanet_detection.ipynb
+
+```
+
+📈 Results
+* Evaluation Accuracy: ~99.12%
+
+* Loss Function: Binary Cross-Entropy
+
+* Optimizer: Adam
+
+  
+👤 Author
+Muhammad Farhan 
+
+GitHub: [@Farhanillahiclass](https://github.com/Farhanillahiclass)
+
+LinkedIn: [Muhammad Farhan](https://www.linkedin.com/in/farhanmrsofficial)  
+
+Created with 🌌 for Space Science and Machine Learning Exploration.

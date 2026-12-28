@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tech-stack-recommender"
+version = "1.0.0"
+description = "Content-based tech stack / job role recommender using TF-IDF and Cosine Similarity."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Farhan" }]
+keywords = ["recommendation-system", "tf-idf", "cosine-similarity", "content-based-filtering"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+tech-stack-recommender = "tech_stack_recommender.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
