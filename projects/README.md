@@ -76,6 +76,7 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 </td>
 <td width="50%" valign="top">
 <h3>Quantum Star Simulation</h3>
+<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/quantum_star_simulation/quantum_state_plot.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/quantum_star_simulation/quantum_state_plot.png" alt="Quantum Star Simulation plot" width="100%"></a>
 <p>Qiskit educational simulation</p>
 <p><a href="./candidates/quantum-star-simulation/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/quantum_star_simulation.zip">Download ZIP</a></p>
 </td>
@@ -101,6 +102,7 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 </td>
 <td width="50%" valign="top">
 <h3>TaskFlow CLI</h3>
+<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png" alt="TaskFlow CLI preview" width="100%"></a>
 <p>Local task manager and JSON persistence</p>
 <p><a href="./candidates/taskflow-cli/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip">Download ZIP</a></p>
 </td>
