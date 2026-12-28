@@ -98,7 +98,16 @@ for name in "${REPOSITORIES[@]}"; do
 
   while IFS= read -r -d '' file; do
     rel="${file#"${src}/"}"
-    if [[ "${rel}" =~ ${SENSITIVE_NAME_RE} ]]; then
+    if [[ "${rel}" == ".env.example" ]]; then
+      # This exact chatbot template was manually inspected: it contains placeholders only.
+      # Any other .env* file remains subject to the sensitive-file review below.
+      if [[ "${safe_name}" == "chatbot" ]]; then
+        echo "SAFE TEMPLATE (manually inspected; placeholder values only): ${rel}" | tee -a "${REPORT_FILE}"
+      else
+        echo "REVIEW REQUIRED: ${rel}" | tee -a "${REPORT_FILE}"
+        ((flagged+=1))
+      fi
+    elif [[ "${rel}" =~ ${SENSITIVE_NAME_RE} ]]; then
       echo "REVIEW REQUIRED: ${rel}" | tee -a "${REPORT_FILE}"
       ((flagged+=1))
     fi
