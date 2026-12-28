@@ -1,39 +1,49 @@
 # Palestine History Daily Post — Static Workflow Review
 
-## Source reviewed
-- Export: `Palestine-History-Workflow_2026-11-15.json`
-- Source archive: `Automation Workflow Library (All Projects)`
-- Nodes: **54**
-- Export snapshot: `active: false`
-- Review type: static JSON inspection only; no n8n import or execution performed.
+## Authoritative source
+- Archive: `palestine_latest.zip`
+- Export: `New folder/Palestine History Daily Post.json`
+- Nodes: **19** (18 functional nodes + 1 sticky note)
+- Export metadata: `active: false`
+- Review type: static JSON inspection; no n8n import or execution performed as part of this archive review.
+
+This is the correct latest Palestine workflow source designated by the user. Do not replace it with the older Real photos variant from recovered_workflows.zip.
 
 ## Purpose and flow
-This workflow researches a selected historical topic, drafts a post, runs a fact-checking stage, prepares a caption and image assets, and sends preview/publishing messages through Telegram and email. It includes a daily scheduled trigger and a manual trigger.
+The workflow selects the next topic from an n8n Data Table, sends it to a research/caption agent, uses Wikipedia search as a research tool, parses structured output and has a fallback caption agent/parser path. It then generates a post image, sends a personal preview through Telegram, provides a caption with a manual Instagram handoff button, marks the topic as posted, and sends image/caption messages to a Telegram channel. It also includes an email delivery path, a manual Post Now trigger and a schedule trigger.
 
-The export contains parallel/alternative research and generation paths using agent/model nodes, Cloudflare API requests, Wikipedia, Semantic Scholar, Wikimedia Commons, Tavily and Firecrawl. It also builds a research dossier PDF and can save the report to Google Drive.
-
-The publishing path includes Telegram image/caption delivery to a channel. The Instagram-labelled Telegram button/email content is a manual handoff; this export does not establish direct Instagram publishing.
+## Node inventory
+- Topic selection and state: Get Next Topic; Mark Topic As Posted.
+- Research and writing: Research And Caption Agent; wikipedia_search; Post Parser; Caption Without Search Fallback; Fallback Post Parser; Final caption.
+- Image generation and delivery: Generate Post Image (Free); Send Image To Me; Send Image To Channel.
+- Preview and publishing messages: Send Caption To Me With Instagram Button; Send Caption To Channel; Email Post With Instagram Button.
+- Triggers and model support: Post Now Button; Schedule Trigger; Google Gemini Chat Model; google gemini fallback.
+- Documentation: one sticky note.
 
 ## Positive design points
-- Separates research, writing and fact-checking stages.
-- Uses structured output parsers for several model stages.
-- Includes a source-evidence gate: the `Check Verified Notes` code requires at least three sourced notes and at least one note with two or more sources before continuing.
-- Uses Wikimedia Commons metadata to construct image credit information.
-- Provides a personal preview/report path before channel publication.
-- Includes failure-notification and wait nodes.
+- Separates topic selection, research, caption creation, parsing and delivery.
+- Includes a fallback generation/parser route.
+- Provides a personal preview step before channel delivery.
+- Tracks posted topics in a Data Table.
+- Supports both scheduled and manual initiation.
 
 ## Risks and required improvements
-1. **Human editorial approval:** the evidence gate is a count-based check, not proof that sources genuinely support each claim. Add a mandatory human approval step before any public channel post.
-2. **Historical accuracy:** distinguish established facts, interpretation and disputed claims. Require source URLs and dates for each factual claim; do not let an AI-generated summary become its own evidence.
-3. **Source quality:** Wikipedia and search results can help discovery, but important claims should be checked against primary sources and reputable scholarship.
-4. **Image rights:** retain the exact Commons file page, creator, license and attribution requirements. Do not treat a generic “free license” fallback as sufficient licensing evidence.
-5. **Sensitive content:** apply a neutral, respectful editorial policy and avoid inflammatory or unsupported claims.
-6. **Publishing controls:** separate preview from publish, restrict destination channel IDs, and prevent accidental duplicate posts.
-7. **Credentials and destinations:** remap Telegram, Gmail, Cloudflare, Firecrawl/Tavily and Google Drive credentials using n8n Credentials or environment variables. Keep IDs and secrets out of public exports.
-8. **Reliability:** add retry/backoff and explicit handling for missing research, invalid model JSON, unavailable image results and PDF-generation failures.
+1. **Human editorial approval:** add an explicit approval gate before any public channel or email delivery.
+2. **Historical accuracy:** distinguish established facts, interpretation and disputed claims. Require traceable source URLs for factual statements.
+3. **Source quality:** Wikipedia is useful for discovery, but important claims should be checked against primary sources and reputable scholarship.
+4. **Image rights:** retain image source, creator, license and attribution requirements. Verify the image-generation service's terms and the origin of any reference assets.
+5. **Publishing controls:** restrict destination channel IDs, prevent duplicate posts and ensure the manual trigger cannot bypass approval.
+6. **Credentials and destinations:** use n8n Credentials and environment variables; remove tokens, private chat IDs, email addresses and destination identifiers from public exports.
+7. **Fallback behavior:** test invalid structured output, missing research, image generation failure and duplicate topic handling.
+8. **Sensitive historical material:** use neutral, respectful wording and avoid unsupported or inflammatory claims.
+9. **Email delivery:** verify recipients, formatting and approval controls before sending.
+10. **Instagram handoff:** the Instagram-labelled button is a manual handoff; this export does not establish direct Instagram publishing.
+
+## Version decision
+Use only `palestine_latest.zip → New folder/Palestine History Daily Post.json` as the authoritative latest export. The recovered backup has a 19-node Hugging Face variant with similar node/type counts but different JSON content, and an 18-node Real photos variant. Do not silently substitute either older file.
 
 ## Portfolio decision
-**Strong candidate for a reviewed portfolio case study after hardening.** It demonstrates multi-stage research, structured AI outputs, evidence checks, document generation and messaging integration. Do not publish the raw export until credentials, destination identifiers and configuration are sanitized and the workflow is imported and tested in a safe environment.
+Strong candidate for a research-and-content-publishing case study after editorial, licensing, privacy and runtime controls are validated. Do not publish the raw export until credentials and destination settings are sanitized.
 
 ## Verification boundary
-This review describes the exported structure and visible code only. It does not prove factual correctness, successful execution, current API compatibility, or production readiness.
+The latest archive metadata says `active: false`; this is only an export property. This static review does not prove successful execution, factual correctness, image licensing, or production readiness.
