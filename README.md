@@ -23,7 +23,7 @@ An independent AI agent project.
 
 ## Selected Work
 
-More projects will be added here after reviewing their source repositories, documentation, screenshots, and demos.
+Browse the [curated n8n automation portfolio](./automation/n8n/portfolio/selected-workflows.md) for selected workflows, preferred versions, and project cover artwork. Additional projects will be added after source, documentation, screenshots, and demos are reviewed.
 
 | Area | What this portfolio will showcase |
 |---|---|
@@ -35,7 +35,7 @@ More projects will be added here after reviewing their source repositories, docu
 
 ## Automation Projects
 
-Selected workflows will be published with clear documentation and safe example configuration. Credentials, API keys, tokens, private webhook URLs, and personal data will not be included.
+Selected workflows are organized in the [n8n portfolio index](./automation/n8n/portfolio/selected-workflows.md), with project covers and review links. Workflow JSON exports are released only after secrets, personal data, and environment-specific configuration are sanitized.
 
 ## About Me
 
@@ -84,3 +84,14 @@ farhan-ai-engineering-portfolio/
 ---
 
 *This portfolio is a work in progress and will be updated as projects are reviewed and documented.*
+
+
+## Local Repository Sync
+
+From Git Bash, open the local repository and run:
+
+```bash
+bash scripts/sync-portfolio.sh
+```
+
+The script checks for local uncommitted changes and uses a fast-forward-only pull. It does not reset or delete local work.
