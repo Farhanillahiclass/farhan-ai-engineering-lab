@@ -7,6 +7,8 @@
 
 # Autonomous Outreach Intelligence & Campaign Orchestrator
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=Star%20the%20portfolio" alt="Star the portfolio"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 ## Workflow architecture
 
 <p align="center"><img src="./workflow-architecture.svg" alt=" Autonomous Outreach Intelligence &amp; Campaign Orchestrator workflow architecture generated from the exported n8n JSON" width="100%"></p>
