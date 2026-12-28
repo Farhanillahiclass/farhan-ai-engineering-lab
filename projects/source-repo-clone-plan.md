@@ -80,4 +80,4 @@ From Git Bash:
 bash "/d/Farhan-Portfolio-Workspace/portfolio-repo/scripts/clone-source-repos.sh"
 ```
 
-After staging, perform the inventory and audited migration steps above. Do not claim the complete-source migration is finished until all selected files and checks have been verified.
+After staging, first run the migration preflight in dry-run mode:\n\n```bash\nbash scripts/migrate-source-repos.sh\n```\n\nReview `audit/source-migration-preflight.txt`, resolve every sensitive-file flag and destination conflict, and verify the 17 source clones. Only then run the explicit copy operation:\n\n```bash\nbash scripts/migrate-source-repos.sh --apply\n```\n\nThe script creates Git history bundles outside the portfolio and copies working trees without their nested `.git` folders. It does not delete or modify originals. Do not claim the complete-source migration is finished until all selected files, history backups, license/privacy checks and internal links have been verified.
