@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/Iris-Classification-using-KNN-Pipeline/portfolio-visuals/architecture.svg" alt="iris-knn-pipeline architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/Iris-Classification-using-KNN-Pipeline/portfolio-visuals/project-cards.svg" alt="iris-knn-pipeline capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/Iris-Classification-using-KNN-Pipeline.svg" alt="iris-knn-pipeline project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Supervised-learning notebook demonstrating an Iris classification workflow with preprocessing and a K-nearest-neighbors pipeline.</strong></p>
