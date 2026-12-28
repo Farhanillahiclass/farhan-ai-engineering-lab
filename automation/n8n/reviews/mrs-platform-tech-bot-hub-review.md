@@ -1,40 +1,60 @@
 # MRS Platform Tech — Full Bot Hub & Monitor — Static Workflow Review
 
-## Source reviewed
-- Export: `MRS Platform Tech - Full Bot Hub & Monitor.json`
-- Source archive: `Automation Workflow Library (All Projects)`
-- Nodes: **18**
-- Export snapshot: `active: true`
-- Review type: static JSON inspection only; no n8n import or execution performed.
+## Authoritative source
+- Archive: `palestine_latest.zip`
+- Export: `New folder/MRS Platform Tech — Full Bot Hub & Monitor (1).json`
+- Nodes: **21** (19 functional nodes + 2 sticky notes)
+- Export metadata: `active: false`
+- Review type: static JSON inspection; no import or execution performed as part of this archive review.
+
+The earlier 18-node review is superseded. Use this 21-node export as the current source of truth.
 
 ## Purpose and flow
-The workflow checks the MRS Platform website and LMS/internship sources on an hourly schedule, merges the fetched data, extracts/scorers items, stores lead records in an n8n Data Table and sends Telegram alerts.
 
-A separate Telegram bot path receives updates, acknowledges callback queries, routes button actions, updates a confirmed lead record, sends confirmation messages, fetches a live MRS page snapshot and builds a bot response.
+### Scheduled monitoring lane
+1. Every Hour Trigger starts the monitoring cycle.
+2. Fetch MRS Platform Site and Fetch MRS LMS & Internships retrieve two sources.
+3. Merge MRS Sources combines the results.
+4. Extract & Score MRS Lead applies the workflow's code-based extraction/scoring logic.
+5. Has MRS Leads? checks whether there are leads.
+6. Save MRS Lead to Tracker writes records to an n8n Data Table.
+7. Send MRS Alert sends a Telegram notification.
+
+### Interactive Telegram bot lane
+1. Telegram Bot Trigger receives Telegram updates.
+2. Ack Callback Query acknowledges callback interactions.
+3. Is Callback Query? separates callback events from other messages.
+4. Route Button Action handles button choices.
+5. Update Confirmed Lead and Send Confirm Message handle lead confirmation.
+6. Fetch Live MRS Page and Send Live Snapshot provide a live page snapshot.
+7. Build MRS Bot Hub Reply and Send MRS Hub Reply produce the general bot response.
+
+The latest export also includes a Gemini Lead Analyst node and two explanatory sticky notes. The static export shows the AI node in the workflow, but the presence of a node alone does not establish that every runtime path invokes it.
 
 ## Positive design points
 - Combines scheduled monitoring with an interactive Telegram bot.
-- Uses a Data Table to retain lead/tracking information.
-- Includes callback acknowledgement and conditional/switch routing for button actions.
-- Separates lead alerting from interactive bot handling.
-- The selected 18-node Bot Hub version is more complete than the overlapping 12-node Monitor & Alert Copy.
+- Separates the monitoring lane from callback/menu handling.
+- Uses Data Tables for lead tracking and confirmation state.
+- Explicitly acknowledges callback queries.
+- Provides confirmation, live snapshot and general reply routes.
 
 ## Risks and required improvements
-1. **Scoring quality:** the visible scoring code assigns fixed values based on whether the item is a live snapshot. It is not a learned or evidence-based lead score. Document it as a simple priority heuristic.
-2. **Duplicate prevention:** the visible post key is based on a fixed target URL and title, so different page changes may collapse into the same key. Define a stable content hash or source-item identifier and test update behaviour.
-3. **Lead semantics:** the code sets a placeholder-style lead email value. Do not treat it as a real contact address or send outreach to it.
-4. **Data Table configuration:** configure the correct table, schema, uniqueness rules and retention. Test concurrent executions and repeated hourly runs.
-5. **Telegram security:** restrict bot access to authorized user/chat IDs; validate callback data and ensure callback actions cannot update arbitrary records.
-6. **Website fetching:** set timeouts, response-size limits, retry/backoff and parsing fallbacks. Avoid assuming every response is valid HTML.
-7. **Privacy:** store only the minimum information needed and define retention/deletion rules for lead records and chat identifiers.
-8. **Credentials:** configure Telegram credentials and all destination/table settings through n8n Credentials or environment variables.
-9. **Monitoring:** add explicit error handling and a safe alert path for failed fetches, Data Table writes and Telegram API calls.
+1. **Scoring quality:** describe scores as a heuristic unless the code and evaluation data support stronger claims.
+2. **Duplicate prevention:** define stable source-item identifiers or content hashes and verify behavior across repeated hourly runs.
+3. **Lead semantics:** ensure placeholder contact fields are never treated as real contact details or used for outreach.
+4. **Data Table integrity:** configure schema, unique keys, retention and concurrent-write behavior.
+5. **Telegram access control:** restrict bot use to authorized user/chat IDs; validate callback data and record identifiers.
+6. **Website fetching:** configure timeouts, response-size limits, retries, backoff and parsing fallbacks.
+7. **Privacy:** minimize stored chat and lead data and document retention/deletion.
+8. **Credentials:** configure Telegram and external service credentials through n8n Credentials; keep IDs and secrets out of public exports.
+9. **Error handling:** verify explicit handling for failed HTTP requests, Data Table operations, Gemini calls and Telegram API calls.
+10. **Gemini node:** verify whether it is connected to the intended execution path and document exactly what it analyzes.
 
 ## Version decision
-Prefer **Full Bot Hub & Monitor (18 nodes)** over the overlapping **Monitor & Alert Copy (12 nodes)**. Keep the shorter export only as a historical fallback, not as a separate portfolio project.
+Use the **21-node export from palestine_latest.zip**. The previously reviewed 18-node export is historical only and must not replace this current source.
 
 ## Portfolio decision
-**Good portfolio candidate after security and data-integrity fixes.** It demonstrates scheduled monitoring, parsing, simple prioritization, persistent tracking and Telegram callback interactions. Sanitize configuration and test in a non-production environment before publishing the JSON.
+Good portfolio candidate after security, data-integrity and runtime validation. Do not publish the raw export until credentials, destination identifiers and environment-specific configuration are sanitized.
 
 ## Verification boundary
-The export snapshot's `active: true` value does not prove current runtime status. This review is based on the JSON structure and visible code only.
+The archive metadata says `active: false`; this does not describe the current state of a separately deployed n8n workflow. The user's screenshots show a published workflow canvas and green indicators on part of a callback route, but do not establish complete branch coverage or successful hourly monitoring.
