@@ -1,3 +1,5 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Phishing URL Detector isometric project banner" width="100%"></p>
+
 # 🛡️ Phishing URL Detector
 
 **Classify any URL as legitimate or phishing in milliseconds — using only the URL text.**
@@ -218,3 +220,48 @@ Built as the Track 1 capstone project of the LearnDepth Academy Machine Learning
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Phishing URL Detector architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Phishing URL Detector project modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Streamlit-25364a?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/joblib-25364a?style=for-the-badge&logo=python&logoColor=white" alt="joblib"> <img src="https://img.shields.io/badge/pytest-25364a?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+
+
+## Repository structure (verified)
+
+```text
+phishing-url-detector/
+├── src/                 # Feature extraction, training, evaluation and app
+├── tests/               # Unit and integration tests
+├── notebooks/           # Exploratory analysis
+├── models/              # Saved model and metadata
+├── reports/             # Evaluation reports and metrics
+├── requirements.txt
+├── requirements-dev.txt
+├── pytest.ini
+├── LICENSE
+└── README.md
+```
+
+
+## ⭐ Support this project
+
+[Star this repository](https://github.com/Farhanillahiclass/phishing-url-detector/stargazers) · [Share this project](https://github.com/Farhanillahiclass/phishing-url-detector) · [Report an issue](https://github.com/Farhanillahiclass/phishing-url-detector/issues)
+
+## 👋 Follow & connect
+
+- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Watch project demo](https://youtu.be/GZZocSfDivo)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

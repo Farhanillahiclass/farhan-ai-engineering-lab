@@ -1,3 +1,5 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Loan Approval Screening — Logistic Regression isometric project banner" width="100%"></p>
+
 <div align="center">
 
 # 🏦 Loan Approval Screening — Logistic Regression
@@ -140,3 +142,45 @@ jupyter notebook Loan_Approval_Screening_LogisticRegression.ipynb
 <div align="center">
 <sub>Built as part of a Logistic Regression applied-projects series (Learn Depth Academy).</sub>
 </div>
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Loan Approval Screening — Logistic Regression architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Loan Approval Screening — Logistic Regression project modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-25364a?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+
+
+## Repository structure (verified)
+
+```text
+loan-approval-logistic-regression/
+├── Loan_Approval_Screening_LogisticRegression.ipynb
+├── Loan_Approval_Screening_LogisticRegression.html
+├── Loan_Approval_Screening_Report.pdf
+├── loan_approval_dataset.csv
+├── loan_approval_dataset_augmented.csv
+├── supporting_material/       # Analysis and report charts
+├── LICENSE
+└── README.md
+```
+
+
+## ⭐ Support this project
+
+[Star this repository](https://github.com/Farhanillahiclass/loan-approval-logistic-regression/stargazers) · [Share this project](https://github.com/Farhanillahiclass/loan-approval-logistic-regression) · [Report an issue](https://github.com/Farhanillahiclass/loan-approval-logistic-regression/issues)
+
+## 👋 Follow & connect
+
+- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
