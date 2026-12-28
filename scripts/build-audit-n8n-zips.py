@@ -195,7 +195,7 @@ def main():
     print("Secret pattern scan: PASS (heuristic)")
     print("ZIP integrity: PASS")
     print("ZIP contents: PASS")
-    print("\nRESULT: ALL 17 PACKAGES PASSED")
+    print(f"\nRESULT: ALL {len(results)} PACKAGES PASSED")
 
 if __name__ == "__main__":
     try:
