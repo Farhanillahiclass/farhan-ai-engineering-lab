@@ -6,11 +6,11 @@ This evidence folder is reserved for screenshots that actually belong to the MRS
 
 | Filename | Description |
 |---|---|
-| `mrs-platform-tech-bot-hub-workflow-overview-001.png` | Full workflow canvas: hourly trigger, website and LMS fetches, merge/score, lead tracking and Telegram alert; includes callback menu routes. |
-| `mrs-platform-tech-bot-hub-callback-execution-002.png` | Closer view of callback handling, routing, confirmation, live snapshot and hub reply nodes. Green node indicators are visible on part of the callback path. |
-| `mrs-platform-tech-bot-hub-telegram-response-003.png` | Telegram conversation showing the bot menu and an MRS Platform information response. |
+| [`mrs-platform-tech-bot-hub-workflow-overview-001.webp`](./mrs-platform-tech-bot-hub-workflow-overview-001.webp) | Full workflow canvas: hourly trigger, website and LMS fetches, merge/score, lead tracking and Telegram alert; includes callback menu routes. |
+| [`mrs-platform-tech-bot-hub-callback-execution-002.webp`](./mrs-platform-tech-bot-hub-callback-execution-002.webp) | Closer view of callback handling, routing, confirmation, live snapshot and hub reply nodes. Green node indicators are visible on part of the callback path. |
+| [`mrs-platform-tech-bot-hub-telegram-response-003.webp`](./mrs-platform-tech-bot-hub-telegram-response-003.webp) | Telegram conversation showing the bot menu and an MRS Platform information response. |
 
-The image files themselves still need to be uploaded to this GitHub folder. These names are the target names, not confirmation that the binaries are already present.
+The three screenshot image files are now stored in this GitHub folder. They were resized/compressed to WebP for repository efficiency; the screenshot content itself was not edited.
 
 ## Correct workflow source
 
