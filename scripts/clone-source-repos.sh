@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
 
-# Clone approved source repositories into the sibling source-repos directory.
-# Run from anywhere: bash portfolio-repo/scripts/clone-source-repos.sh
+# Clone approved original project repositories into the sibling source-repos directory.
 # Existing clones are fast-forward updated only. No folder is deleted or reset.
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
@@ -14,10 +13,8 @@ LOG_FILE="${WORKSPACE_DIR}/audit/source-repo-sync.log"
 mkdir -p "${SOURCE_DIR}" "$(dirname -- "${LOG_FILE}")"
 touch "${LOG_FILE}"
 
-# Deliberate exclusions: protected or explicitly excluded. ILLI AI and Gyrus AI are owned independent projects and are cloned below.
+# Deliberate exclusions: forks, protected repositories, and explicitly excluded work.
 EXCLUDED=(
-  "illi-ai-assistant"
-  "gyrus-ai-agent"
   "python-ka-chilla-2024"
   "CIVID-Civilian-Impact-Verified-Incident-Dataset"
   "NOORIX-AI"
@@ -28,6 +25,7 @@ EXCLUDED=(
   "Farhanillahiclass"
 )
 
+# Original independent projects only. Forked repositories are intentionally absent.
 REPOSITORIES=(
   "python_programming"
   "chatbot"
@@ -46,7 +44,8 @@ REPOSITORIES=(
   "loan-approval-logistic-regression"
   "Python-Core-and-Advanced-Handbook"
   "phishing-url-detector"
-  "pakistani-punjabi-blindspot"
+  "illi-ai-assistant"
+  "gyrus-ai-agent"
 )
 
 is_excluded() {
@@ -73,8 +72,7 @@ for name in "${REPOSITORIES[@]}"; do
     continue
   fi
 
-  # GitHub repo names can end in a dot; Windows folders cannot. Keep the URL exact,
-  # but normalize the local folder name for Windows compatibility.
+  # GitHub repo names can end in a dot; Windows folders cannot.
   safe_name="${name%.}"
   url="https://github.com/Farhanillahiclass/${name}.git"
   target="${SOURCE_DIR}/${safe_name}"
