@@ -28,7 +28,19 @@ Binary-classification case study applying Logistic Regression to a loan-approval
 
 ## Screenshots and demo
 
-Project-specific screenshots will be embedded here after the existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
+These are source-provided analysis and evaluation plots. They illustrate the notebook's reported workflow; they do not independently verify the model's performance or fairness.
+
+| Class balance | CIBIL score distribution |
+|---|---|
+| ![Class balance](../../source/loan-approval-logistic-regression/supporting_material/01_class_balance.png) | ![CIBIL score distribution](../../source/loan-approval-logistic-regression/supporting_material/02_cibil_score_distribution.png) |
+
+| Correlation heatmap | Confusion matrix |
+|---|---|
+| ![Correlation heatmap](../../source/loan-approval-logistic-regression/supporting_material/03_correlation_heatmap.png) | ![Confusion matrix](../../source/loan-approval-logistic-regression/supporting_material/04_confusion_matrix.png) |
+
+| ROC curve | Model coefficients |
+|---|---|
+| ![ROC curve](../../source/loan-approval-logistic-regression/supporting_material/05_roc_curve.png) | ![Model coefficients](../../source/loan-approval-logistic-regression/supporting_material/06_coefficients.png) |
 
 ## Individual project download
 
