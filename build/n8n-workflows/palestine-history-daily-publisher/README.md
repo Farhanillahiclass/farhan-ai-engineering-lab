@@ -7,6 +7,8 @@
 
 # Palestine History Daily Publisher
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=Star%20the%20portfolio" alt="Star the portfolio"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 <p align="center"><a href="https://youtu.be/td_Mdv8ZgPw"><img src="https://img.youtube.com/vi/td_Mdv8ZgPw/hqdefault.jpg" alt="▶ Watch Palestine History Daily Publisher demo" width="640"></a></p>
 <p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
 
