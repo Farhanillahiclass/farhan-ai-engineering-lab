@@ -49,6 +49,7 @@ A curated portfolio of independent work across AI/ML, Python engineering, data s
 <tr>
 <td width="50%" valign="top">
 <h3>TaskFlow CLI</h3>
+<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png" alt="TaskFlow CLI preview" width="100%"></a>
 <p>Modular Python CLI and JSON persistence</p>
 <p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip">Download ZIP</a></p>
 </td>
