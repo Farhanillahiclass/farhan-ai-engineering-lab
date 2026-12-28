@@ -2,96 +2,86 @@
 
 > AI/ML Student · n8n Workflow Automation Engineer · Junior Researcher & Team Member
 
-Welcome to my AI Engineering Portfolio. This repository brings together selected projects, automation work, technical experiments, and learning milestones in one place.
-
-My work focuses on practical AI applications, AI agents, workflow automation, Python, and backend development.
+A curated portfolio of practical work across AI agents, machine learning, n8n automation, Python engineering, and backend development. This repository is the index and documentation layer; original source repositories remain authoritative unless a project is explicitly approved for migration.
 
 ## Featured Independent Projects
 
-These projects remain in their own original repositories. They are showcased here for visibility and are **not being migrated into this portfolio repository**.
+These projects remain in their own original repositories and are showcased here by reference only.
 
 ### ILLI AI
 An independent AI assistant project.
-
-- **Source repository:** [Farhanillahiclass/illi-ai-assistant](https://github.com/Farhanillahiclass/illi-ai-assistant)
-- **Package:** [illi-ai-professional on PyPI](https://pypi.org/project/illi-ai-professional/)
+- Source: [Farhanillahiclass/illi-ai-assistant](https://github.com/Farhanillahiclass/illi-ai-assistant)
+- Python package: [illi-ai-professional on PyPI](https://pypi.org/project/illi-ai-professional/)
 
 ### Gyrus AI Agent
 An independent AI agent project.
+- Source: [Farhanillahiclass/gyrus-ai-agent](https://github.com/Farhanillahiclass/gyrus-ai-agent)
 
-- **Source repository:** [Farhanillahiclass/gyrus-ai-agent](https://github.com/Farhanillahiclass/gyrus-ai-agent)
+## Portfolio Sections
 
-## Selected Work
-
-Browse the [curated n8n automation portfolio](./automation/n8n/portfolio/selected-workflows.md) for selected workflows, preferred versions, and project cover artwork. Additional projects will be added after source, documentation, screenshots, and demos are reviewed.
-
-| Area | What this portfolio will showcase |
+| Area | Index |
 |---|---|
-| AI Agents | Agent projects and practical experiments |
-| AI & Machine Learning | Models, experiments, and data projects |
-| Workflow Automation | Selected n8n workflows and automation examples |
-| Python Development | Selected Python tools and applications |
-| Backend Development | Selected backend projects and engineering work |
+| n8n Automation | [All workflow projects](./automation/n8n/projects/README.md) |
+| Curated n8n shortlist | [Selected workflows and version decisions](./automation/n8n/portfolio/selected-workflows.md) |
+| Other AI, ML, Python and software projects | [Project catalog](./projects/README.md) |
+| Workflow security and release checks | [Consolidated n8n audit](./automation/n8n/audits/consolidated-backup-release-readiness.md) |
+| Screenshots and external demos | [Evidence index](./evidence/screenshots/README.md) · [Video/social references](./evidence/external-references/README.md) |
 
-## Automation Projects
+## Project Catalog
 
-Selected workflows are organized in the [n8n portfolio index](./automation/n8n/portfolio/selected-workflows.md), with project covers and review links. Workflow JSON exports are released only after secrets, personal data, and environment-specific configuration are sanitized.
+The [project catalog](./projects/README.md) records the selected source repositories, independent projects, candidate projects awaiting review, protected repositories, and excluded work. Listing a candidate does not imply its code has been migrated or fully audited.
 
-## About Me
+## About
 
-I am learning and building in AI/ML, Python development, and automation. I enjoy turning ideas into practical projects and documenting what I learn.
+I am building practical skills in AI/ML, Python, workflow automation, and backend development. My focus is on useful systems, reliable integrations, clear documentation, and evidence-backed project work.
 
 ## Connect
 
-- **GitHub:** [Farhanillahiclass](https://github.com/Farhanillahiclass)
-- **LinkedIn:** [Muhammad Farhan](https://www.linkedin.com/in/muhammadfarhanmrs/)
-- **Portfolio / MRS Team:** [MRS Platform](https://mrsplatform.tech/team/muhammad-farhan/)
-- **YouTube:** [Farhan MRS Developer](https://www.youtube.com/@FarhanMRSDeveloper)
+- GitHub: [Farhanillahiclass](https://github.com/Farhanillahiclass)
+- LinkedIn: [Muhammad Farhan](https://www.linkedin.com/in/muhammadfarhanmrs/)
+- MRS Team: [MRS Platform](https://mrsplatform.tech/team/muhammad-farhan/)
+- YouTube: [Farhan MRS Developer](https://www.youtube.com/@FarhanMRSDeveloper)
 
 ## Repository Structure
 
-The structure below is the planned organization. Sections will be populated as projects are reviewed and selected.
-
 ```text
 farhan-ai-engineering-portfolio/
-├── projects/
-│   ├── ai-agents/
-│   ├── machine-learning/
-│   ├── python-projects/
-│   └── backend-development/
 ├── automation/
-│   ├── n8n/
-│   ├── ai-automation/
-│   └── workflows/
-├── assets/
+│   └── n8n/
+│       ├── projects/       # Per-workflow README, setup and evidence folders
+│       ├── archive/        # Duplicate, helper and empty-export decisions
+│       ├── reviews/        # Workflow-specific static reviews
+│       ├── audits/         # Consolidated source and release audits
+│       ├── security/       # Security hardening notes
+│       └── portfolio/      # Selected workflow index and covers
+├── projects/               # Cross-repository project catalog
+├── evidence/
 │   ├── screenshots/
-│   ├── diagrams/
-│   └── banners/
-├── docs/
-├── README.md
-├── CONTRIBUTING.md
-├── SECURITY.md
-└── .gitignore
+│   └── external-references/
+├── audit/
+└── scripts/
 ```
 
-## Project Integrity
+## Project Integrity & Safety
 
-- Featured independent projects stay in their original repositories.
-- Source code is only copied here when its ownership and license allow it and the project is intentionally selected.
-- Protected repositories and unrelated learning repositories will not be modified as part of this portfolio work.
-- Any workflow shared here must be checked for secrets and private data before publication.
+- ILLI AI and Gyrus AI Agent remain independent projects in their original repositories.
+- NOORIX-AI and agentic-ai-journey are protected and must not be modified, copied, renamed, archived, deleted, or have their visibility changed.
+- CIVID is excluded from this portfolio.
+- The Pakistani Punjabi Blindspot fork is retained with its source relationship.
+- Original n8n backups are not modified. Duplicate versions are documented, not destructively removed.
+- Never publish credentials, API keys, tokens, private webhook URLs, personal data, private chat IDs, or client account identifiers.
+- A static JSON review or screenshot is not proof that every workflow branch runs or is production-ready.
 
----
+## Local Sync
 
-*This portfolio is a work in progress and will be updated as projects are reviewed and documented.*
-
-
-## Local Repository Sync
-
-From Git Bash, open the local repository and run:
+From Git Bash in the repository root:
 
 ```bash
 bash scripts/sync-portfolio.sh
 ```
 
-The script checks for local uncommitted changes and uses a fast-forward-only pull. It does not reset or delete local work.
+The script checks for local changes and performs a fast-forward-only update. It does not reset or delete local work.
+
+---
+
+*Portfolio documentation is being expanded in evidence-backed stages. Each project is promoted only after its source, license, privacy, tests and demo claims are reviewed.*
