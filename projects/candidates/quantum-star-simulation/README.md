@@ -43,6 +43,10 @@ Qiskit-based educational simulation project exploring quantum-state behavior thr
 
 <sub>Source-provided visualization for educational exploration; not evidence of a validated astrophysical model.</sub>
 
+## Simulation visual
+
+<p align="center"><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/quantum_star_simulation/quantum_state_plot.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/quantum_star_simulation/quantum_state_plot.png" alt="Quantum Star Simulation state plot" width="720"></a></p>
+
 ## Individual project download
 
 Use the **Download Project ZIP** badge above to download this project's prepared ZIP bundle from the portfolio repository.
