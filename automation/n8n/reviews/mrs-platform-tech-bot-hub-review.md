@@ -58,3 +58,13 @@ Good portfolio candidate after security, data-integrity and runtime validation. 
 
 ## Verification boundary
 The archive metadata says `active: false`; this does not describe the current state of a separately deployed n8n workflow. The user's screenshots show a published workflow canvas and green indicators on part of a callback route, but do not establish complete branch coverage or successful hourly monitoring.
+
+
+## Screenshot evidence
+
+The following user-supplied screenshots are archived in the portfolio:
+- [Workflow overview](../../../evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-workflow-overview-001.webp)
+- [Callback route view](../../../evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-callback-execution-002.webp)
+- [Telegram bot response](../../../evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-telegram-response-003.webp)
+
+The screenshots support the visible workflow structure, part of the callback route and an example Telegram response. They do not prove that every route or the hourly monitoring lane executed successfully.
