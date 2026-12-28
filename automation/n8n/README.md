@@ -55,3 +55,13 @@ This directory documents selected projects from the user's n8n backup archives. 
 - The RSS V6 execution screenshot records execution #133 as Succeeded in 18.665 seconds on 28 Dec 2026. This is evidence for that execution only, not all branches or security controls.
 - The WhatsApp Next Apply variant is excluded from publication due to a credential-like token in its URL; rotate it if genuine.
 - Video and LinkedIn URLs supplied with the MRS screenshots belong to different projects. Their individual project titles are not reliably identifiable from the URL-only references available here; they remain unassigned until verified.
+
+
+## Curated portfolio selection
+
+The duplicate-aware shortlist is maintained here:
+
+- [Selected n8n portfolio workflows](./portfolio/selected-workflows.md)
+- [Generated RSS Lead Monitor V6 cover](./portfolio/covers/rss-lead-monitor-v6.webp)
+
+The list separates main portfolio projects from secondary examples and records the preferred source version for duplicates. Raw JSON exports are published only after credential, personal-data, webhook, URL-fetching, and configuration review. The list is not a runtime certification.
