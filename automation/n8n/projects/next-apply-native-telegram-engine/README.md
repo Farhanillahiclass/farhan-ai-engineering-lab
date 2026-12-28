@@ -59,7 +59,7 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-`Schedule Trigger` · `Manual Trigger` · `RSS Feed Read` · `HTTP Request` · `Merge` · `Code` · `Split In Batches` · `Telegram` · `Wait`
+<img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/Manual-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Manual Trigger"> <img src="https://img.shields.io/badge/RSS-Feed-Read-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="RSS Feed Read"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Merge-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Merge"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/Split-In-Batches-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Split In Batches"> <img src="https://img.shields.io/badge/Telegram-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/Wait-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Wait">
 
 ## ⭐ Support & follow
 
