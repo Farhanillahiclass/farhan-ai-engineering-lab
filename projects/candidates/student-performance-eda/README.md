@@ -28,7 +28,17 @@ Notebook-based data analysis project exploring student-performance data, feature
 
 ## Screenshots and demo
 
-Project-specific screenshots will be embedded after existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
+The following charts are included with the project's exploratory-analysis notebook.
+
+| Raw feature boxplots | Feature distributions |
+|---|---|
+| ![Raw feature boxplots](../../source/student-performance-eda-feature-engineering/charts/01_boxplots_raw.png) | ![Feature distributions](../../source/student-performance-eda-feature-engineering/charts/02_distributions.png) |
+
+| Features versus target | Correlation heatmap |
+|---|---|
+| ![Features versus target](../../source/student-performance-eda-feature-engineering/charts/03_feature_vs_target.png) | ![Correlation heatmap](../../source/student-performance-eda-feature-engineering/charts/04_correlation_heatmap.png) |
+
+![Cleaned feature boxplots](../../source/student-performance-eda-feature-engineering/charts/05_boxplots_cleaned.png)
 
 ## Individual project download
 
