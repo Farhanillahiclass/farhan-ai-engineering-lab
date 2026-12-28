@@ -1,32 +1,90 @@
 # WhatsApp Automation MVP
 
-Flask-based WhatsApp Cloud API webhook application with user login, keyword reply rules, and a dashboard. The README also references an earlier Streamlit chatbot.
+<p align="center"><strong>Python webhook application for WhatsApp Cloud API automation, with login, keyword-based reply rules and a web dashboard. The source tree also contains a separate Streamlit chatbot entry point.</strong></p>
 
-**Original source:** [Farhanillahiclass/chatbot](https://github.com/Farhanillahiclass/chatbot)
+<p align="center">
+<a href="https://github.com/Farhanillahiclass/chatbot/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://github.com/Farhanillahiclass/chatbot"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
+</p>
 
-## Source review notes
+<p align="center">
+<img src="https://img.shields.io/badge/Category-Webhook%20%26%20dashboard%20application-0F766E?style=flat-square" alt="Webhook & dashboard application">
+<img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
+</p>
 
-The README documents environment-based configuration. Before featuring, inspect webhook signature verification, authentication/session settings, rate limiting, data storage, and secret handling. Keep API tokens and phone identifiers out of screenshots.
+## Overview
 
-## Portfolio status
+Python webhook application for WhatsApp Cloud API automation, with login, keyword-based reply rules and a web dashboard. The source tree also contains a separate Streamlit chatbot entry point.
 
-- Original source repository remains authoritative.
-- No source code has been copied into this portfolio.
-- No independent runtime test is claimed.
-- This page records a static README-level review and the next verification steps.
+**Project type:** Webhook & dashboard application  
+**Technology:** Python · Flask · WhatsApp Cloud API · Streamlit  
+**Canonical source:** [chatbot](https://github.com/Farhanillahiclass/chatbot)
 
-## Setup
+## Key features
 
-Clone the original repository into the local `source-repos/` workspace and follow its own setup guide. Verify dependencies, data/model files and environment configuration before running. Never commit credentials, personal identifiers, browser sessions or private datasets.
+- Webhook-oriented WhatsApp Cloud API integration.
+- Login and dashboard components.
+- Configurable keyword-based reply rules.
+- Separate Streamlit application entry point.
 
-## Completion checklist
+## Screenshots and demo
 
-- [ ] Inspect full source tree and implementation.
-- [ ] Verify license and dataset/model provenance.
-- [ ] Review privacy and security configuration.
-- [ ] Run safe local tests or reproduce notebook results.
-- [ ] Capture clean screenshots using synthetic/demo data.
-- [ ] Attach verified video/demo references.
-- [ ] Update results only after independent verification.
+Project-specific screenshots will be embedded here after the existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
 
-This is a portfolio tracking page, not a claim of production readiness.
+## Individual project download
+
+Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
+
+- [Download this project only — ZIP](https://github.com/Farhanillahiclass/chatbot/archive/refs/heads/main.zip)
+- [Browse source repository](https://github.com/Farhanillahiclass/chatbot)
+- [Read the original project documentation](https://github.com/Farhanillahiclass/chatbot#readme)
+
+## Windows setup and run guide
+
+1. Download and extract this project's ZIP.
+2. Install a compatible Python version if required.
+3. Open the extracted project folder.
+4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
+5. If the bundle includes **run.bat**, double-click it to launch the project.
+6. If you downloaded the original-source ZIP above and it does not contain the portfolio launcher files, follow the original repository README and project-specific instructions.
+
+> A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
+
+### Manual Python environment (when needed)
+
+Open PowerShell in the extracted project folder:
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+~~~
+
+Some projects use notebooks, model files, external applications or additional system dependencies. Follow the project-specific notes above and the original README. Do not install all projects into one shared environment.
+
+## Run and test notes
+
+Use setup.bat to prepare the environment, then run.bat. Read the source README and choose the intended Flask webhook or Streamlit entry point. Public webhooks require a reachable HTTPS endpoint and provider configuration.
+
+Test status is reported only when a test suite is actually configured and executed. A missing test suite is **Not configured**, not a passing result. No new runtime test is claimed by this portfolio page.
+
+## Limitations and responsible use
+
+Verify webhook signature validation, authentication/session security, rate limiting and secret handling before exposure. Never publish access tokens, phone IDs or private webhook URLs. Test only with accounts and data you control.
+
+## License and attribution
+
+Check the **LICENSE** file in the downloaded source repository before reuse or redistribution. A missing license does not automatically grant permission. Dataset, model-weight and third-party asset terms may differ from the source-code license.
+
+## Project status
+
+- [x] Individual source repository and ZIP download link identified.
+- [x] Project-specific overview and usage guidance documented.
+- [ ] Verified screenshots published in this portfolio.
+- [ ] Clean-environment runtime verification recorded.
+- [ ] Reported metrics independently reproduced, where applicable.
+
+---
+
+[Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
