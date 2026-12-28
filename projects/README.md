@@ -1,13 +1,13 @@
 # Project Portfolio Index
 
-A curated catalog of Muhammad Farhan's AI, machine-learning, Python, backend and automation work. Every case study links to its original source repository; the source remains authoritative.
+A curated catalog of Muhammad Farhan's original AI, machine-learning, Python, backend and automation work, plus clearly attributed contributions. Each independent project has a case study linked to its original source repository; source repositories remain authoritative.
 
 ## Independent featured projects
 
 | Project | Original source | Portfolio treatment |
 |---|---|---|
-| ILLI AI | [GitHub](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI](https://pypi.org/project/illi-ai-professional/) | Independent owned project · [Portfolio case study](./candidates/illi-ai/README.md) |
-| Gyrus AI Agent | [GitHub](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Independent owned project · [Portfolio case study](./candidates/gyrus-ai-agent/README.md) |
+| ILLI AI | [GitHub](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI](https://pypi.org/project/illi-ai-professional/) | Independent project · [Portfolio case study](./candidates/illi-ai/README.md) |
+| Gyrus AI Agent | [GitHub](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Independent project · [Portfolio case study](./candidates/gyrus-ai-agent/README.md) |
 
 ## Automation and AI applications
 
@@ -18,7 +18,7 @@ A curated catalog of Muhammad Farhan's AI, machine-learning, Python, backend and
 | AI Sales Outreach Agent — Make | [GitHub](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make) | [Case study](./candidates/ai-sales-outreach-make/README.md) |
 | PyGuide AI | [simple_ai_chatbot](https://github.com/Farhanillahiclass/simple_ai_chatbot) | [Case study](./candidates/pyguide-ai/README.md) |
 | Education Opportunities Alert Bot | [GitHub](https://github.com/Farhanillahiclass/edu-opportunities-alert-bot) | [Case study](./candidates/edu-opportunities-alert-bot/README.md) |
-| FlowForge-AI | [GitHub](https://github.com/Farhanillahiclass/FlowForge-AI) | Deferred; not part of current clone/review batch |
+| FlowForge-AI | [GitHub](https://github.com/Farhanillahiclass/FlowForge-AI) | Deferred; not part of current review batch |
 
 ## Python and software engineering
 
@@ -41,24 +41,32 @@ A curated catalog of Muhammad Farhan's AI, machine-learning, Python, backend and
 | Quantum Star Simulation | [GitHub](https://github.com/Farhanillahiclass/quantum_star_simulation) | [Tracking page](./candidates/quantum-star-simulation/README.md) |
 | Bacterial Growth & Diffusion Simulator | [GitHub](https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator) | [Tracking page](./candidates/bacterial-growth-diffusion-simulator/README.md) |
 
-## Computer vision, security and retained research
+## Computer vision and security
 
 | Project | Original source | Case study |
 |---|---|---|
 | Smart Vision Assistant Pro | [GitHub](https://github.com/Farhanillahiclass/smart-vision-assistant-pro) | [Case study](./candidates/smart-vision-assistant-pro/README.md) |
 | Phishing URL Detector | [GitHub](https://github.com/Farhanillahiclass/phishing-url-detector) | [Tracking page](./candidates/phishing-url-detector/README.md) |
-| Pakistani Punjabi Blindspot | [GitHub](https://github.com/Farhanillahiclass/pakistani-punjabi-blindspot) | Retained fork; preserve source attribution and fork relationship |
 
-## Protected repositories
+## Contribution and collaboration
 
-- [NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI) — protected; do not copy, edit, rename, archive, delete or change visibility.
-- [Agentic AI Journey](https://github.com/Farhanillahiclass/agentic-ai-journey) — protected course repository; do not modify.
-- CIVID dataset is not part of this portfolio.
+| Project | Source | Portfolio treatment |
+|---|---|---|
+| NOORIX-AI | [GitHub](https://github.com/Farhanillahiclass/NOORIX-AI) | Contribution only; [contribution record](./candidates/noorix-ai/README.md) |
+
+## Excluded and protected work
+
+- Forked repositories are not part of this portfolio and must not receive project cards, case studies, or clone entries.
+- [Agentic AI Journey](https://github.com/Farhanillahiclass/agentic-ai-journey) is a protected course repository; keep it separate and unchanged.
+- Python Ka Chilla and CIVID dataset repository are excluded.
+- FlowForge-AI and AutoLoom-AI are deferred until explicitly re-approved.
 
 ## Local source repository workspace
 
-All approved independent project source clones (including ILLI AI and Gyrus AI Agent) are kept separately in the sibling `source-repos/` directory. See the [clone plan](./source-repo-clone-plan.md) and run [the safe clone/sync script](../scripts/clone-source-repos.sh) from Git Bash.
+Approved independent project source clones are kept separately in the sibling `source-repos/` directory. Forks, protected repositories, and explicitly excluded projects are not cloned. See the [clone plan](./source-repo-clone-plan.md) and run [the safe clone/sync script](../scripts/clone-source-repos.sh) from Git Bash.
 
-## Review policy
+## Review and documentation policy
 
-A catalog entry does not mean a project is production-ready or runtime-tested. Promotion requires source inspection, license and ownership checks, privacy/security review, test execution or notebook reproduction, and clear evidence. Numeric results are labeled as source-reported until independently reproduced.
+Each selected project's case study should cover its purpose, actual implementation, architecture, dependencies, installation, usage, screenshots/demo links, testing evidence, license status, security considerations and contribution guidance. Reuse existing screenshots from the original repository where possible; do not create duplicate screenshots without a reason.
+
+A catalog entry does not mean a project is production-ready or independently re-tested by this portfolio review. The user confirms that their independent projects were tested before upload; portfolio audit notes distinguish that confirmation from any tests actually rerun during this review. Numeric results remain source-reported until independently reproduced.
