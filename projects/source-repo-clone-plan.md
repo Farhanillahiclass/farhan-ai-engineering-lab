@@ -1,10 +1,10 @@
 # Source Repository Clone Plan
 
-This portfolio uses a sibling `source-repos/` directory for full local clones. The clones preserve each repository's own Git history and remain separate from the portfolio repository.
+This portfolio uses a sibling `source-repos/` directory for full local clones. Clones preserve each original repository's Git history and remain separate from the portfolio repository.
 
-## Clone candidates
+## Approved independent project clones
 
-The automated script targets these 18 repositories:
+The automated script targets the following original projects:
 
 - `python_programming`
 - `chatbot`
@@ -23,18 +23,18 @@ The automated script targets these 18 repositories:
 - `loan-approval-logistic-regression`
 - `Python-Core-and-Advanced-Handbook`
 - `phishing-url-detector`
-- `pakistani-punjabi-blindspot` (retain fork attribution)
+- `illi-ai-assistant`
+- `gyrus-ai-agent`
 
-## Included independent flagship projects
+## Contribution-only project
 
-- `illi-ai-assistant` — user's independent project; clone and document without modifying its original repository.
-- `gyrus-ai-agent` — user's independent project; clone and document without modifying its original repository.
+- `NOORIX-AI` is not presented as a wholly independent project. The portfolio may document only the user's actual contribution, with details added after checking the relevant contribution history and scope. It is not part of the independent-project clone batch.
 
 ## Deliberate exclusions
 
-- `illi-ai-assistant` and `gyrus-ai-agent` — independent showcase links only; never clone or copy into this workspace.
-- `NOORIX-AI` and `agentic-ai-journey` — protected repositories.
-- `CIVID-Civilian-Impact-Verified-Incident-Dataset` — excluded.
+- All forked repositories — no portfolio cards, case studies, or source clones.
+- `agentic-ai-journey` — protected course repository.
+- `python-ka-chilla-2024` and `CIVID-Civilian-Impact-Verified-Incident-Dataset` — excluded.
 - `FlowForge-AI` and `AutoLoom-AI` — deferred from this clone/review batch.
 - Portfolio repository itself and profile repository are not source projects.
 
@@ -43,7 +43,7 @@ The automated script targets these 18 repositories:
 - Existing Git clones are fetched and fast-forwarded only.
 - Local divergence or uncommitted changes can cause an update to stop; the script does not reset or stash.
 - Existing non-Git folders are skipped for manual inspection.
-- No source repo is deleted, renamed, archived, made public/private, or copied into the portfolio.
+- No source repository is deleted, renamed, archived, made public/private, or copied into the portfolio.
 - The script writes a log to `audit/source-repo-sync.log`.
 
 ## Run
