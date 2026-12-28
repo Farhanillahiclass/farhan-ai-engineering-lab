@@ -3,6 +3,12 @@
 <p align="center"><a href="https://youtu.be/lsFmZfiaqXo"><img src="https://img.youtube.com/vi/lsFmZfiaqXo/hqdefault.jpg" alt="▶ Watch AI Lead Research & Outreach demo" width="640"></a></p>
 <p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="Task 2 - AI Lead Research &amp; Personalized Outreach workflow architecture generated from the exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; this is not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>
@@ -63,3 +69,22 @@ Reconnect the required accounts after importing.
 
 Review the workflow before using it. This package does not include
 private credentials or guarantee successful execution.
+
+
+## n8n platform & integration logos
+
+<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Sheets-27364b?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Anthropic-Claude-27364b?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Gmail-27364b?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+
+These logos identify the automation platform and external services represented in the exported workflow. The workflow JSON remains the source of truth for the actual node configuration.
+
+## Core n8n nodes
+
+`Schedule Trigger` · `Manual Trigger` · `Code` · `HTTP Request` · `Google Sheets` · `Split In Batches` · `LLM Chain` · `Anthropic Chat Model` · `Structured Output Parser` · `Gmail` · `Filter` · `IF` · `Gmail Trigger`
+
+## ⭐ Support & follow
+
+- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
+- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)

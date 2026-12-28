@@ -7,6 +7,12 @@
 
 # B2B Lead Enrichment Engine
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="B2B Lead Enrichment Engine (Async Scraper + Ollama + Jira + WAHA) workflow architecture generated from the exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; this is not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>
@@ -44,3 +50,22 @@ Static review is not runtime certification.
 
 Configure credentials securely in your n8n instance.
 <!-- N8N-ZIP-DOWNLOADS-END -->
+
+
+## n8n platform & integration logos
+
+<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Jira-27364b?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Ollama-27364b?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/WhatsApp-27364b?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+
+These logos identify the automation platform and external services represented in the exported workflow. The workflow JSON remains the source of truth for the actual node configuration.
+
+## Core n8n nodes
+
+`Form Trigger` · `HTTP Request` · `Wait` · `IF` · `Extract From File` · `Code` · `Jira`
+
+## ⭐ Support & follow
+
+- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
+- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
