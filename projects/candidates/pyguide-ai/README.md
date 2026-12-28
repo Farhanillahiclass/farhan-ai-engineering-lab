@@ -1,35 +1,90 @@
 # PyGuide AI — Python Learning Assistant
 
-An educational Python assistant with a Streamlit web interface and a command-line interface. It uses a local topic knowledge base to return beginner-friendly explanations, examples and code snippets.
+<p align="center"><strong>Python learning assistant with Streamlit and command-line interfaces, using a local topic knowledge base to return beginner-friendly explanations, examples and code snippets.</strong></p>
 
-**Original source:** [Farhanillahiclass/simple_ai_chatbot](https://github.com/Farhanillahiclass/simple_ai_chatbot)
+<p align="center">
+<a href="https://github.com/Farhanillahiclass/simple_ai_chatbot/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://github.com/Farhanillahiclass/simple_ai_chatbot"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
+</p>
 
-## What it demonstrates
+<p align="center">
+<img src="https://img.shields.io/badge/Category-Knowledge-base%20learning%20assistant-0F766E?style=flat-square" alt="Knowledge-base learning assistant">
+<img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
+</p>
 
-- A structured local knowledge base for Python topics.
-- Topic and keyword matching, including fuzzy matching as described by the source README.
-- Two interfaces: Streamlit and terminal CLI.
-- Practical explanations and runnable snippets for core Python topics.
+## Overview
 
-## Important accuracy note
+Python learning assistant with Streamlit and command-line interfaces, using a local topic knowledge base to return beginner-friendly explanations, examples and code snippets.
 
-The source README describes topic matching against stored learning content. Until the implementation is inspected, this portfolio describes it as a **knowledge-base learning assistant**, not as a generative AI model or LLM-powered chatbot.
+**Project type:** Knowledge-base learning assistant  
+**Technology:** Python · Streamlit · JSON · CLI  
+**Canonical source:** [simple_ai_chatbot](https://github.com/Farhanillahiclass/simple_ai_chatbot)
 
-## Setup
+## Key features
 
-The original repository's README directs users to its `project_01/` application folder, a Python virtual environment, dependency installation from `requirements.txt`, and either Streamlit or CLI startup. Follow the current source README because the repository may change.
+- Local Python topic knowledge base.
+- Topic/keyword matching to find relevant content.
+- Web and terminal interfaces.
+- Beginner-focused explanations and example snippets.
 
-## Review checklist
+## Screenshots and demo
 
-- [ ] Inspect the actual knowledge-base files and confirm topic coverage.
-- [ ] Check that matching behavior agrees with the README.
-- [ ] Verify dependency versions and local startup.
-- [ ] Review code snippets for correctness and attribution.
-- [ ] Capture screenshots without personal chat content.
+Project-specific screenshots will be embedded after existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
 
-## Portfolio status
+## Individual project download
 
-- Original repository remains authoritative.
-- Source code has not been copied into this portfolio.
-- No runtime test is claimed.
-- The project is awaiting implementation-level review and a clean demo capture.
+Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
+
+- [Download this project only — ZIP](https://github.com/Farhanillahiclass/simple_ai_chatbot/archive/refs/heads/main.zip)
+- [Browse source repository](https://github.com/Farhanillahiclass/simple_ai_chatbot)
+- [Read the original project documentation](https://github.com/Farhanillahiclass/simple_ai_chatbot#readme)
+
+## Windows setup and run guide
+
+1. Download and extract this project's ZIP.
+2. Install a compatible Python version if required.
+3. Open the extracted project folder.
+4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
+5. If the bundle includes **run.bat**, double-click it to launch the project.
+6. If the original-source ZIP does not contain portfolio launcher files, follow the original repository README and project-specific instructions.
+
+> A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
+
+### Manual Python environment
+
+Open PowerShell in the extracted project folder:
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+~~~
+
+Some projects use notebooks, model files, external applications or additional system dependencies. Follow project-specific notes and the original README. Do not install all projects into one shared environment.
+
+## Run and test notes
+
+Use setup.bat to create the environment, then run.bat to start the configured Streamlit app. main.py is also present for CLI use; follow the original README for the correct command.
+
+A missing test suite is **Not configured**, not a passing result. No new runtime test is claimed by this portfolio page.
+
+## Limitations and responsible use
+
+Describe this as a knowledge-base/topic-matching assistant unless the implementation demonstrates a generative LLM. Review supplied snippets for correctness and attribution.
+
+## License and attribution
+
+Check the **LICENSE** file in the downloaded source repository before reuse or redistribution. A missing license does not automatically grant permission. Dataset, model-weight and third-party asset terms may differ from the source-code license.
+
+## Project status
+
+- [x] Individual source repository and ZIP download link identified.
+- [x] Project-specific overview and usage guidance documented.
+- [ ] Verified screenshots published in this portfolio.
+- [ ] Clean-environment runtime verification recorded.
+- [ ] Reported metrics independently reproduced, where applicable.
+
+---
+
+[Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
