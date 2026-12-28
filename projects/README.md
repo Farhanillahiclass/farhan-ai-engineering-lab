@@ -6,8 +6,8 @@ A curated catalog of Muhammad Farhan's AI, machine-learning, Python, backend and
 
 | Project | Original source | Portfolio treatment |
 |---|---|---|
-| ILLI AI | [GitHub](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI](https://pypi.org/project/illi-ai-professional/) | Showcase by reference only; do not clone or copy |
-| Gyrus AI Agent | [GitHub](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Showcase by reference only; do not clone or copy |
+| ILLI AI | [GitHub](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI](https://pypi.org/project/illi-ai-professional/) | Independent owned project · [Portfolio case study](./candidates/illi-ai/README.md) |
+| Gyrus AI Agent | [GitHub](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Independent owned project · [Portfolio case study](./candidates/gyrus-ai-agent/README.md) |
 
 ## Automation and AI applications
 
@@ -57,7 +57,7 @@ A curated catalog of Muhammad Farhan's AI, machine-learning, Python, backend and
 
 ## Local source repository workspace
 
-Approved project source clones are kept separately in the sibling `source-repos/` directory. See the [clone plan](./source-repo-clone-plan.md) and run [the safe clone/sync script](../scripts/clone-source-repos.sh) from Git Bash.
+All approved independent project source clones (including ILLI AI and Gyrus AI Agent) are kept separately in the sibling `source-repos/` directory. See the [clone plan](./source-repo-clone-plan.md) and run [the safe clone/sync script](../scripts/clone-source-repos.sh) from Git Bash.
 
 ## Review policy
 
