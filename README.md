@@ -24,6 +24,7 @@ An independent AI agent project.
 | n8n Automation | [All workflow projects](./automation/n8n/projects/README.md) |
 | Curated n8n shortlist | [Selected workflows and version decisions](./automation/n8n/portfolio/selected-workflows.md) |
 | Other AI, ML, Python and software projects | [Project catalog](./projects/README.md) |
+| Local source clones | [Clone plan](./projects/source-repo-clone-plan.md) · [Clone/sync script](./scripts/clone-source-repos.sh) |
 | Workflow security and release checks | [Consolidated n8n audit](./automation/n8n/audits/consolidated-backup-release-readiness.md) |
 | Screenshots and external demos | [Evidence index](./evidence/screenshots/README.md) · [Video/social references](./evidence/external-references/README.md) |
 
@@ -54,7 +55,8 @@ farhan-ai-engineering-portfolio/
 │       ├── audits/         # Consolidated source and release audits
 │       ├── security/       # Security hardening notes
 │       └── portfolio/      # Selected workflow index and covers
-├── projects/               # Cross-repository project catalog
+├── projects/               # Cross-repository project catalog and case studies
+│   └── candidates/          # Individual project README files
 ├── evidence/
 │   ├── screenshots/
 │   └── external-references/
@@ -72,15 +74,21 @@ farhan-ai-engineering-portfolio/
 - Never publish credentials, API keys, tokens, private webhook URLs, personal data, private chat IDs, or client account identifiers.
 - A static JSON review or screenshot is not proof that every workflow branch runs or is production-ready.
 
-## Local Sync
+## Local Sync and Source Clones
 
-From Git Bash in the repository root:
+Update the portfolio repository safely from Git Bash:
 
 ```bash
-bash scripts/sync-portfolio.sh
+git pull --ff-only origin main
 ```
 
-The script checks for local changes and performs a fast-forward-only update. It does not reset or delete local work.
+Clone/update the approved original project repositories into the sibling `source-repos/` folder:
+
+```bash
+bash scripts/clone-source-repos.sh
+```
+
+The clone script preserves each original Git history, skips protected and excluded repositories, fast-forward updates existing clones only, and never resets or deletes local work. See the [clone plan](./projects/source-repo-clone-plan.md) before running it.
 
 ---
 
