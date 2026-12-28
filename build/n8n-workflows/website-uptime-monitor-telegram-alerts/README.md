@@ -62,7 +62,7 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-`Manual Trigger` · `HTTP Request` · `Data Table` · `IF` · `Schedule Trigger` · `Code` · `Telegram`
+<img src="https://img.shields.io/badge/Manual-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Manual Trigger"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Data-Table-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Data Table"> <img src="https://img.shields.io/badge/IF-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="IF"> <img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/Telegram-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Telegram">
 
 ## ⭐ Support & follow
 
