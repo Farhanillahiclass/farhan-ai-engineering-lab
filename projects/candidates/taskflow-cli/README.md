@@ -38,19 +38,17 @@ Modular, menu-driven Python task manager with separate domain, business-logic, p
 - Filtering, sorting and summary views.
 - JSON persistence and unit tests.
 
-## Screenshots and demo
+## Screenshots
 
-These terminal captures show the CLI flow and test output supplied with the source project.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png" alt="TaskFlow CLI screenshot 1" width="100%"></a><p align="center"><sub>Menu and add task</sub></p></td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/02_view_and_sort.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/02_view_and_sort.png" alt="TaskFlow CLI screenshot 2" width="100%"></a><p align="center"><sub>View and sort tasks</sub></p></td></tr><tr>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/03_summary_report.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/03_summary_report.png" alt="TaskFlow CLI screenshot 3" width="100%"></a><p align="center"><sub>Summary report</sub></p></td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/04_unit_tests.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/04_unit_tests.png" alt="TaskFlow CLI screenshot 4" width="100%"></a><p align="center"><sub>Unit tests</sub></p></td></tr><tr>
+</tr>
+</table>
 
-| Main menu and add task | View and sort tasks |
-|---|---|
-| ![Menu and add task](../../source/taskflow-cli/screenshots/01_menu_and_add_task.png) | ![View and sort tasks](../../source/taskflow-cli/screenshots/02_view_and_sort.png) |
-
-| Summary report | Unit-test terminal capture |
-|---|---|
-| ![Summary report](../../source/taskflow-cli/screenshots/03_summary_report.png) | ![Unit tests](../../source/taskflow-cli/screenshots/04_unit_tests%20-%20Copy.png) |
-
-<sub>The test image is a supplied screenshot; it is not a fresh test run performed during this portfolio update.</sub>
 
 ## Individual project download
 
