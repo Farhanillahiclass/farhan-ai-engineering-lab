@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Exoplanet-Detection-DeepLearning.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
-<a href="https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning."><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
+<a href="https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 <h3>Project snapshot</h3>
 <p>TensorFlow/Keras 1D convolutional neural network learning project for classifying time-series light-curve data associated with exoplanet detection.</p>
 <p><strong>Type:</strong> Deep learning notebook  <br><strong>Technology:</strong> Python · TensorFlow / Keras · Jupyter · Kepler light curves  </p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Exoplanet-Detection-DeepLearning.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.">Source repository</a></p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Exoplanet-Detection-DeepLearning.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning">Source repository</a></p>
 </td></tr>
 </table>
 <!-- PORTFOLIO-CARD-END -->
@@ -29,7 +29,7 @@ TensorFlow/Keras 1D convolutional neural network learning project for classifyin
 
 **Project type:** Deep learning notebook  
 **Technology:** Python · TensorFlow / Keras · Jupyter · Kepler light curves  
-**Canonical source:** [Exoplanet-Detection-DeepLearning.](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.)
+**Canonical source:** [Exoplanet-Detection-DeepLearning.](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning)
 
 ## Key features
 
@@ -46,8 +46,8 @@ Project-specific screenshots will be embedded here after the existing captures a
 Use the **Download Project ZIP** badge above to download this project's prepared ZIP bundle from the portfolio repository.
 
 - [Download this project only — ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Exoplanet-Detection-DeepLearning.zip)
-- [Browse source repository](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.)
-- [Read the original project documentation](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.#readme)
+- [Browse source repository](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning)
+- [Read the original project documentation](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning#readme)
 
 ## Windows setup and run guide
 

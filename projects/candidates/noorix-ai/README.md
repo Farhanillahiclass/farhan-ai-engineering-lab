@@ -1,5 +1,14 @@
 # NOORIX-AI — Contribution Record
 
+<!-- CONTRIBUTION-CARD-START -->
+<table><tr><td>
+<h3>Contribution snapshot</h3>
+<p>NOORIX-AI is documented only as a contribution/collaboration. This page does not claim sole ownership or full independent authorship.</p>
+<p><a href="https://github.com/Farhanillahiclass/NOORIX-AI">Open original repository</a> · <a href="https://github.com/Farhanillahiclass/NOORIX-AI/commits/main">Review public commit history</a></p>
+</td></tr></table>
+<!-- CONTRIBUTION-CARD-END -->
+
+
 **Project repository:** [Farhanillahiclass/NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI)
 
 ## Portfolio attribution
