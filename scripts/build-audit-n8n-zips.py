@@ -12,8 +12,6 @@ SOURCE = ROOT / "automation/n8n/projects"
 BUILD = ROOT / "build/n8n-workflows"
 OUTPUT = ROOT / "downloads/n8n-workflows"
 
-EXPECTED_COUNT = 17
-EXPECTED_FILES = {"workflow.json", "README.md"}
 
 SECRET_PATTERNS = [
     re.compile(r"Bearer\s+(?!REPLACE_WITH)[A-Za-z0-9._~+/=-]{12,}", re.I),
@@ -113,8 +111,8 @@ def main():
     source_dirs = sorted(p for p in SOURCE.iterdir() if p.is_dir())
     build_dirs = sorted(p for p in BUILD.iterdir() if p.is_dir())
 
-    if len(source_dirs) != EXPECTED_COUNT:
-        fail(f"Expected {EXPECTED_COUNT} source folders; found {len(source_dirs)}")
+    if not source_dirs:
+        fail("No workflow source folders found.")
 
     if {p.name for p in source_dirs} != {p.name for p in build_dirs}:
         fail("Source/build folder sets do not match")
@@ -183,8 +181,10 @@ def main():
         print(f"PASS: {slug} | {node_count} nodes")
 
     actual_zips = list(OUTPUT.glob("*.zip"))
-    if len(actual_zips) != EXPECTED_COUNT:
-        fail(f"Expected {EXPECTED_COUNT} ZIPs; found {len(actual_zips)}")
+    expected_zip_names = {f"{p.name}.zip" for p in source_dirs}
+    actual_zip_names = {p.name for p in actual_zips}
+    if actual_zip_names != expected_zip_names:
+        fail(f"ZIP set does not match workflow source set. Expected {sorted(expected_zip_names)}, found {sorted(actual_zip_names)}")
 
     print("\n===== FINAL PACKAGE REPORT =====")
     for slug, nodes, size, digest in results:
