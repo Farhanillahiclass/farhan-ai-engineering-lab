@@ -7,6 +7,7 @@ The project area separates portfolio navigation, canonical case studies, source 
 | Path | Purpose | Policy |
 |---|---|---|
 | `README.md` | Main project catalogue and visual cards | Public navigation entry point |
+| `TECHNOLOGY-CARDS.md` | Technology logo cards for 17 independent projects and showcase-only records | Documentation index only |
 | `case-studies/` | Canonical documentation pages for individual project bundles and selected showcases | Update project descriptions and portfolio presentation here |
 | `source/` | 17 approved independent project source bundles | Preserve source files and attribution; do not mix showcase-only repositories here |
 | `independent/` | Showcase-only documentation for ILLI AI and Gyrus AI Agent | Link to canonical repositories; do not copy their source here |

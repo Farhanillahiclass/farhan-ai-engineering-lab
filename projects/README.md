@@ -1,5 +1,10 @@
 # Project Portfolio
 
+## Technology cards for all projects
+
+Browse the [17-project technology and visual card index](./TECHNOLOGY-CARDS.md), including project-specific language and framework logos.
+
+
 <p align="center"><strong>AI · Machine Learning · Python Engineering · Data Science · Scientific Computing · Automation</strong></p>
 
 A curated catalogue of 17 independent project bundles. Each card links to its case study and a separate ZIP download. Open one project at a time; you do not need to download the full portfolio repository.
