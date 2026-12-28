@@ -25,7 +25,7 @@ EXCLUDED=(
   "Farhanillahiclass"
 )
 
-# Original independent projects only. Forked repositories are intentionally absent.
+# Original projects approved for complete-source migration only. Forks and showcase-only repos are absent.
 REPOSITORIES=(
   "python_programming"
   "chatbot"
@@ -44,8 +44,6 @@ REPOSITORIES=(
   "loan-approval-logistic-regression"
   "Python-Core-and-Advanced-Handbook"
   "phishing-url-detector"
-  "illi-ai-assistant"
-  "gyrus-ai-agent"
 )
 
 is_excluded() {
