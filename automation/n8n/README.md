@@ -6,6 +6,7 @@ This directory contains the curated n8n workflow portfolio, per-workflow documen
 
 - [All n8n projects and workflow folders](./projects/README.md)
 - [Curated workflow selection and duplicate decisions](./portfolio/selected-workflows.md)
+- [Sanitized JSON release bundle and static checks](./JSON-RELEASE-BUNDLE.md)
 - [Consolidated backup release-readiness audit](./audits/consolidated-backup-release-readiness.md)
 - [Workflow review reports](./reviews/)
 - [RSS Lead Monitor V6 hardening guide](./security/rss-lead-monitor-v6-hardening.md)
