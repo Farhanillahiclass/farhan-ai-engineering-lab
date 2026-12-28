@@ -98,7 +98,7 @@ Stage/fetch approved source repositories for review:
 bash scripts/clone-source-repos.sh
 ```
 
-The staging script preserves each original Git history, skips protected and excluded repositories, fast-forward updates existing clones only, and never resets or deletes local work. It does not itself migrate files into `projects/source/`; migration is a separate audited step. See the [complete-source migration plan](./projects/source-repo-clone-plan.md).
+The staging script preserves source Git history and never resets or deletes local work. It stages only the 17 approved migration projects; ILLI AI and Gyrus AI Agent are excluded because they remain showcase-only. After staging, use the [migration script](./scripts/migrate-source-repos.sh) in dry-run mode, review the report, then explicitly apply the copy. See the [complete-source migration plan](./projects/source-repo-clone-plan.md).
 
 ---
 
