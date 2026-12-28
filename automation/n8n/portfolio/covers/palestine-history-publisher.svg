@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset="1" stop-color="#101d38"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#fbbf24" stop-opacity=".34"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/><circle cx="930" cy="280" r="310" fill="url(#glow)"/>
+<g fill="none" stroke="#fbbf24" stroke-width="4" opacity=".78"><rect x="700" y="150" width="250" height="180" rx="18"/><path d="M730 205h190M730 250h130M730 295h160"/><path d="M820 330v90h155"/><circle cx="975" cy="420" r="28"/><path d="M700 470h270M740 505h190"/></g>
+<g fill="#fbbf24"><circle cx="820" cy="150" r="14"/><circle cx="975" cy="420" r="12"/></g>
+<text x="76" y="110" fill="#fbbf24" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">N8N AUTOMATION PORTFOLIO</text>
+<text x="76" y="300" fill="#f8fafc" font-family="Arial,sans-serif" font-size="54" font-weight="700">Palestine History Publisher</text>
+<text x="78" y="365" fill="#b9c7d9" font-family="Arial,sans-serif" font-size="29">Research, review & publishing</text>
+<text x="78" y="550" fill="#6e829d" font-family="Arial,sans-serif" font-size="20">FARHAN • AI ENGINEERING</text>
+<path d="M76 405h390" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+</svg>
