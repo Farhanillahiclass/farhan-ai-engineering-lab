@@ -23,3 +23,11 @@ Website availability checks, state-change detection, Telegram alerts and daily s
 Replace monitored URLs and chat destinations with your own test configuration.
 
 Static review is not runtime certification.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download website-uptime-monitor-telegram-alerts.zip](../../../../downloads/n8n-workflows/website-uptime-monitor-telegram-alerts.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

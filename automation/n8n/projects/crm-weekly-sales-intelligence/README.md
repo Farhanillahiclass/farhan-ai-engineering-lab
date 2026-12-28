@@ -12,7 +12,7 @@ CRM pipeline reporting, stage summaries, forecast-oriented metrics and scheduled
 ## Workflow details
 - Source snapshot: reviewed n8n backup archive
 - Node count: 20
-- Release status: documentation package created; importable JSON is withheld until the sanitized export is verified and its configuration is documented.
+- Release status: Release status: sanitized workflow JSON and ZIP package are available for review. Configure your own credentials before testing.
 
 ## What this project demonstrates
 - Workflow orchestration and integration design
@@ -37,3 +37,11 @@ Selected archive export. Remove CRM identifiers and use synthetic records in dem
 
 ## Validation
 Static archive review only. This page does not claim that the workflow was successfully imported, fully executed, or production-ready.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download crm-weekly-sales-intelligence.zip](../../../../downloads/n8n-workflows/crm-weekly-sales-intelligence.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

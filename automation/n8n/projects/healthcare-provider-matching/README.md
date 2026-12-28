@@ -12,7 +12,7 @@ Provider-directory matching and ranked result preparation.
 ## Workflow details
 - Source snapshot: reviewed n8n backup archive
 - Node count: 16
-- Release status: documentation package created; importable JSON is withheld until the sanitized export is verified and its configuration is documented.
+- Release status: Release status: sanitized workflow JSON and ZIP package are available for review. Configure your own credentials before testing.
 
 ## What this project demonstrates
 - Workflow orchestration and integration design
@@ -37,3 +37,11 @@ Secondary demo only. Not a clinical decision tool; use synthetic records.
 
 ## Validation
 Static archive review only. This page does not claim that the workflow was successfully imported, fully executed, or production-ready.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download healthcare-provider-matching.zip](../../../../downloads/n8n-workflows/healthcare-provider-matching.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

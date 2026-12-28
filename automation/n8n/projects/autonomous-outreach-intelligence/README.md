@@ -12,7 +12,7 @@ Prospect discovery, research, personalized outreach preparation, approval and fo
 ## Workflow details
 - Source snapshot: reviewed n8n backup archive
 - Node count: 40
-- Release status: documentation package created; importable JSON is withheld until the sanitized export is verified and its configuration is documented.
+- Release status: Release status: sanitized workflow JSON and ZIP package are available for review. Configure your own credentials before testing.
 
 ## What this project demonstrates
 - Workflow orchestration and integration design
@@ -37,3 +37,11 @@ High-complexity candidate. Consent, suppression, send limits and privacy review 
 
 ## Validation
 Static archive review only. This page does not claim that the workflow was successfully imported, fully executed, or production-ready.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download autonomous-outreach-intelligence.zip](../../../../downloads/n8n-workflows/autonomous-outreach-intelligence.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

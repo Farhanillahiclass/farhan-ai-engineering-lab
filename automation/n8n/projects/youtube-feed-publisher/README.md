@@ -20,3 +20,16 @@ Use a separate n8n test workspace, reconnect credentials inside n8n, replace pri
 Secondary candidate; confirm channel permissions and media rights.
 
 Static review is not runtime certification.
+
+## Package security note
+
+Authorization headers were replaced with placeholders.
+Configure your own credentials securely in n8n before testing.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download youtube-feed-publisher.zip](../../../../downloads/n8n-workflows/youtube-feed-publisher.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

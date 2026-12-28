@@ -1,0 +1,656 @@
+{
+  "name": "B2B Lead Enrichment Engine (Async Scraper + Ollama + Jira + WAHA)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 1. INPUT & ASYNC SCRAPER\n- User enters Niche & Location in Form.\n- Sends POST request to local Google Maps Scraper (`:8080`).\n- Returns a background `job_id` instead of instant data.",
+        "height": 240,
+        "width": 520,
+        "color": 4
+      },
+      "id": "552b6d30-4ac1-49fd-98b4-0d6be9c2936e",
+      "name": "Sticky Note - Stage 1",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        5920,
+        2448
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 2. ASYNC POLLING LOOP\n- Waits 15s for scraping to finish.\n- Checks `GET /api/v1/jobs/{id}`.\n- Loops back until status == `ok`, then downloads scraped leads.",
+        "height": 240,
+        "width": 660,
+        "color": 5
+      },
+      "id": "7b289726-378c-401f-9ff3-1c7473703d72",
+      "name": "Sticky Note - Stage 2",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        6464,
+        2448
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 3. DATA HYGIENE & OSINT\n- Filters out businesses with no website.\n- Cleans domain name.\n- Searches SearXNG (`:8081`) for LinkedIn Founder/CEO names.",
+        "height": 240,
+        "width": 740,
+        "color": 6
+      },
+      "id": "fcf52c28-7dcd-4756-8a3f-f19c1a10ece0",
+      "name": "Sticky Note - Stage 3",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        7152,
+        2448
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 4. EMAIL FIND & SMTP CHECK\n- Email Sleuth (`:8787`) predicts corporate email.\n- Reacher (`:8082`) runs live SMTP check.\n- Only `safe` emails pass forward.",
+        "height": 240,
+        "width": 660,
+        "color": 3
+      },
+      "id": "5bc0b24f-bb33-4a15-8392-d0e57d63f4ee",
+      "name": "Sticky Note - Stage 4",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        7904,
+        2448
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## 5. LOCAL AI & CRM DISPATCH\n- Local Ollama writes personalized 2-line icebreaker (JSON).\n- Creates Jira Sales Ticket + sends WhatsApp alert via WAHA (`:3000`).",
+        "height": 240,
+        "width": 720,
+        "color": 2
+      },
+      "id": "8f4c61e1-3824-4f54-a056-7b9b06cf9095",
+      "name": "Sticky Note - Stage 5",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        8592,
+        2448
+      ]
+    },
+    {
+      "parameters": {
+        "path": "46eac3ec-d3fb-403a-b4e4-8b4532b159b0",
+        "formTitle": "B2B Lead Scraper & Enrichment",
+        "formDescription": "Enter target business niche and location to scrape, verify, and sync leads.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Niche",
+              "placeholder": "e.g., AI Automation",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Location",
+              "placeholder": "e.g., Multan, Pakistan",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "323c837d-d33f-4a5e-944b-9c9a14286626",
+      "name": "Lead Search Form",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.1,
+      "position": [
+        5968,
+        2720
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8080/api/v1/jobs",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"name\": \"{{ $json.Niche }} in {{ $json.Location }}\",\n  \"keywords\": [\"{{ $json.Niche }} {{ $json.Location }}\"],\n  \"lang\": \"en\",\n  \"depth\": 1,\n  \"zoom\": 15,\n  \"fast_mode\": true,\n  \"extract_email\": true,\n  \"max_time\": 120,\n  \"lat\": \"30.1575\",\n  \"lon\": \"71.5249\",\n  \"radius\": 10000\n}",
+        "options": {}
+      },
+      "id": "4734d1a2-750e-4a8c-9e50-e3f2c28097e5",
+      "name": "1. Start Maps Job (:8080)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        6208,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 15
+      },
+      "id": "f02380aa-74f7-4444-a327-7501616d8936",
+      "name": "Wait 15s for Scraper",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        6512,
+        2720
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "url": "=http://host.docker.internal:8080/api/v1/jobs/{{ $('1. Start Maps Job (:8080)').item.json.id }}",
+        "options": {}
+      },
+      "id": "1675e6fd-25dd-4cb4-8dcf-4a9e755be955",
+      "name": "Check Job Status",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        6704,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "id": "cond-job-done",
+              "leftValue": "=={{ $json.Status }}",
+              "rightValue": "ok",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "81acf10d-28dc-4606-be26-7cf5db2c3048",
+      "name": "Is Job Done?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        6912,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "url": "=http://host.docker.internal:8080/api/v1/jobs/{{ $('1. Start Maps Job (:8080)').item.json.id }}/download",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "id": "cc304f8a-ae83-45b8-8e83-d7f37b6e1117",
+      "name": "Download Scraped CSV",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        7168,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "fromFile"
+      },
+      "id": "c8800c64-67b9-4d05-a566-6219ca12f178",
+      "name": "Parse CSV Leads",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [
+        7360,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": false,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "id": "cond-website-exists",
+              "leftValue": "={{ $json.website }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "36c1dd91-a03e-44bd-9d47-19d58a56b138",
+      "name": "Filter Valid Websites",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        7568,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\nreturn items.map(item => {\n  let rawUrl = item.json.website || '';\n  let domain = rawUrl.replace(/^https?:\\/\\//, '').replace(/^www\\./, '').split('/')[0].trim();\n  return {\n    json: {\n      ...item.json,\n      clean_domain: domain\n    }\n  };\n});"
+      },
+      "id": "82a99979-b5b1-47a1-b88a-993d69cc6840",
+      "name": "Extract Clean Domain",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        7744,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "url": "http://host.docker.internal:8081/search",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "q",
+              "value": "=site:linkedin.com/in/ \"Founder\" OR \"CEO\" OR \"Owner\" \"{{ $json.title }}\""
+            },
+            {
+              "name": "format",
+              "value": "json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "641bdac6-8902-4e61-8fda-a1cd6adecd3c",
+      "name": "2. Find Decision Maker (SearXNG :8081)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        7952,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\nreturn items.map(item => {\n  const leadData = $('Extract Clean Domain').item.json;\n  const results = item.json.results || [];\n  let fullName = \"Founder\";\n  let firstName = \"\";\n  let lastName = \"\";\n  let linkedinUrl = \"\";\n\n  if (results.length > 0) {\n    linkedinUrl = results[0].url || \"\";\n    const titleParts = (results[0].title || \"\").split(\"-\");\n    if (titleParts[0]) {\n      fullName = titleParts[0].trim();\n      const nameTokens = fullName.split(\" \");\n      firstName = nameTokens[0] || \"\";\n      lastName = nameTokens.slice(1).join(\" \") || \"\";\n    }\n  }\n\n  return {\n    json: {\n      company_name: leadData.title || \"Unknown Company\",\n      domain: leadData.clean_domain,\n      phone: leadData.phone || \"\",\n      address: leadData.address || \"\",\n      scraped_email: leadData.emails || \"\",\n      decision_maker: fullName,\n      first_name: firstName,\n      last_name: lastName,\n      linkedin_url: linkedinUrl\n    }\n  };\n});"
+      },
+      "id": "3ece3a6b-7608-4d03-b1e4-f9892e5567c7",
+      "name": "Parse Decision Maker Name",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        8128,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8787/find-email",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"first_name\": \"{{ $json.first_name }}\",\n  \"last_name\": \"{{ $json.last_name }}\",\n  \"domain\": \"{{ $json.domain }}\"\n}",
+        "options": {}
+      },
+      "id": "9b94cf73-2606-43e1-a8a7-cac751f49e2f",
+      "name": "3. Find Email (Email Sleuth :8787)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        8304,
+        2720
+      ],
+      "continueOnFail": true
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8082/v0/check_email",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"to_email\": \"{{ $json.email || $('Parse Decision Maker Name').item.json.scraped_email.split(',')[0] || ('info@' + $('Parse Decision Maker Name').item.json.domain) }}\"\n}",
+        "options": {}
+      },
+      "id": "7ed01b0b-5752-4581-983e-b57829c9cc91",
+      "name": "4. Verify SMTP (Reacher :8082)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        8480,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": false,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "id": "cond-email-safe",
+              "leftValue": "={{ $json.is_reachable }}",
+              "rightValue": "safe",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "7ad95e95-221e-4986-b931-6567ea9e8095",
+      "name": "Filter Verified Emails Only",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        8672,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:11434/api/chat",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"model\": \"llama3.2\",\n  \"stream\": false,\n  \"format\": \"json\",\n  \"messages\": [\n    {\n      \"role\": \"system\",\n      \"content\": \"You are a B2B sales copywriter. Return ONLY valid JSON with keys: subject, icebreaker.\"\n    },\n    {\n      \"role\": \"user\",\n      \"content\": \"Write a short 2-sentence cold email icebreaker for {{ $('Parse Decision Maker Name').item.json.decision_maker }} at {{ $('Parse Decision Maker Name').item.json.company_name }} ({{ $('Parse Decision Maker Name').item.json.domain }}).\"\n    }\n  ]\n}",
+        "options": {}
+      },
+      "id": "2355cc09-d7d8-4e12-9a77-d11c11b34966",
+      "name": "5. Generate Icebreaker (Local Ollama)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        8864,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\nreturn items.map(item => {\n  let rawContent = item.json.message?.content || '{}';\n  let parsed = { subject: 'Quick question', icebreaker: 'Impressed by your work.' };\n  try {\n    parsed = JSON.parse(rawContent);\n  } catch (e) {}\n  return {\n    json: {\n      subject: parsed.subject || 'Quick question',\n      icebreaker: parsed.icebreaker || rawContent\n    }\n  };\n});"
+      },
+      "id": "1b961991-cdac-4224-873c-2d9fa848f26b",
+      "name": "Parse Ollama JSON",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        9040,
+        2720
+      ]
+    },
+    {
+      "parameters": {
+        "project": {
+          "__rl": true,
+          "value": "10001",
+          "mode": "list",
+          "cachedResultName": "Automation Developers"
+        },
+        "issueType": {
+          "__rl": true,
+          "value": "Task",
+          "mode": "name"
+        },
+        "summary": "=New Verified Lead: {{ $('Parse Decision Maker Name').item.json.company_name }} ({{ $('Parse Decision Maker Name').item.json.decision_maker }})",
+        "additionalFields": {
+          "description": "=Company: {{ $('Parse Decision Maker Name').item.json.company_name }}\nDomain: {{ $('Parse Decision Maker Name').item.json.domain }}\nDecision Maker: {{ $('Parse Decision Maker Name').item.json.decision_maker }}\nLinkedIn: {{ $('Parse Decision Maker Name').item.json.linkedin_url }}\nVerified Email: {{ $('4. Verify SMTP (Reacher :8082)').item.json.input }}\nPhone: {{ $('Parse Decision Maker Name').item.json.phone }}\n\nAI Subject: {{ $json.subject }}\nAI Icebreaker: {{ $json.icebreaker }}"
+        }
+      },
+      "id": "8acb6949-3a92-4bdb-844e-0c2148121f82",
+      "name": "6. Create Jira Sales Task",
+      "type": "n8n-nodes-base.jira",
+      "typeVersion": 1,
+      "position": [
+        9264,
+        2624
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:3000/api/sendText",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"session\": \"default\",\n  \"chatId\": \"contact@example.com\",\n  \"text\": \"✅ *New Verified B2B Lead*\\n*Company:* {{ $('Parse Decision Maker Name').item.json.company_name }}\\n*Contact:* {{ $('Parse Decision Maker Name').item.json.decision_maker }}\\n*Email:* {{ $('4. Verify SMTP (Reacher :8082)').item.json.input }} (Verified)\\n*Jira Ticket:* Created\"\n}",
+        "options": {}
+      },
+      "id": "7ea8f8a7-0531-44e7-a11b-5884a1a89c70",
+      "name": "7. Send WhatsApp Alert (WAHA :3000)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        9264,
+        2832
+      ]
+    }
+  ],
+  "connections": {
+    "Lead Search Form": {
+      "main": [
+        [
+          {
+            "node": "1. Start Maps Job (:8080)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Start Maps Job (:8080)": {
+      "main": [
+        [
+          {
+            "node": "Wait 15s for Scraper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait 15s for Scraper": {
+      "main": [
+        [
+          {
+            "node": "Check Job Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Job Status": {
+      "main": [
+        [
+          {
+            "node": "Is Job Done?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Is Job Done?": {
+      "main": [
+        [
+          {
+            "node": "Download Scraped CSV",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Wait 15s for Scraper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Scraped CSV": {
+      "main": [
+        [
+          {
+            "node": "Parse CSV Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse CSV Leads": {
+      "main": [
+        [
+          {
+            "node": "Filter Valid Websites",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Valid Websites": {
+      "main": [
+        [
+          {
+            "node": "Extract Clean Domain",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Clean Domain": {
+      "main": [
+        [
+          {
+            "node": "2. Find Decision Maker (SearXNG :8081)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2. Find Decision Maker (SearXNG :8081)": {
+      "main": [
+        [
+          {
+            "node": "Parse Decision Maker Name",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Decision Maker Name": {
+      "main": [
+        [
+          {
+            "node": "3. Find Email (Email Sleuth :8787)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "3. Find Email (Email Sleuth :8787)": {
+      "main": [
+        [
+          {
+            "node": "4. Verify SMTP (Reacher :8082)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "4. Verify SMTP (Reacher :8082)": {
+      "main": [
+        [
+          {
+            "node": "Filter Verified Emails Only",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Verified Emails Only": {
+      "main": [
+        [
+          {
+            "node": "5. Generate Icebreaker (Local Ollama)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "5. Generate Icebreaker (Local Ollama)": {
+      "main": [
+        [
+          {
+            "node": "Parse Ollama JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Ollama JSON": {
+      "main": [
+        [
+          {
+            "node": "6. Create Jira Sales Task",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "7. Send WhatsApp Alert (WAHA :3000)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "active": false
+}

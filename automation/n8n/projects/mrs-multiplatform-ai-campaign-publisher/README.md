@@ -23,3 +23,11 @@ Campaign configuration, AI-assisted platform-specific copy and publishing branch
 Reconnect platform credentials and review platform publishing rules.
 
 Static review is not runtime certification.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download mrs-multiplatform-ai-campaign-publisher.zip](../../../../downloads/n8n-workflows/mrs-multiplatform-ai-campaign-publisher.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

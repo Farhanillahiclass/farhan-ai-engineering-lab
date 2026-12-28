@@ -12,7 +12,7 @@ Hourly RSS monitoring, lead filtering/scoring, tracker storage, Telegram confirm
 ## Workflow details
 - Source snapshot: reviewed n8n backup archive
 - Node count: 86
-- Release status: documentation package created; importable JSON is withheld until the sanitized export is verified and its configuration is documented.
+Release status: sanitized workflow JSON and ZIP package are available for review. Configure your own credentials and the admin-controlled AUTOMATION_WEBHOOK_URL before testing.
 
 ## What this project demonstrates
 - Workflow orchestration and integration design
@@ -37,3 +37,19 @@ Selected latest 86-node export from palestine_latest.zip. Dedicated security har
 
 ## Validation
 Static archive review only. This page does not claim that the workflow was successfully imported, fully executed, or production-ready.
+
+## Package security note
+
+Configure `SYSTEM_WEBHOOK_TOKEN` and the trusted, admin-controlled
+`AUTOMATION_WEBHOOK_URL` n8n variable before testing.
+
+Persistent idempotency protection is not implemented. Additional testing
+is required before production use.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download rss-lead-monitor-telegram-bot-hub.zip](../../../../downloads/n8n-workflows/rss-lead-monitor-telegram-bot-hub.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

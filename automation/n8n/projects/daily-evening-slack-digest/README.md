@@ -20,3 +20,11 @@ Use a separate n8n test workspace, reconnect credentials inside n8n, replace pri
 Main digest selected; helper and error handler remain supporting workflows.
 
 Static review is not runtime certification.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download daily-evening-slack-digest.zip](../../../../downloads/n8n-workflows/daily-evening-slack-digest.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

@@ -23,3 +23,11 @@ Company and decision-maker enrichment with supporting scraping/research services
 Review provider terms, self-hosted dependencies and contact-data safeguards.
 
 Static review is not runtime certification.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download b2b-lead-enrichment-engine.zip](../../../../downloads/n8n-workflows/b2b-lead-enrichment-engine.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

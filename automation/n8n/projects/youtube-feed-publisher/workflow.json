@@ -54,7 +54,7 @@
           "parameters": [
             {
               "name": "Authorization",
-              "value": "Bearer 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"
+              "value": "Bearer REPLACE_WITH_YOUR_AUTH_TOKEN"
             }
           ]
         },
@@ -125,7 +125,7 @@
           "parameters": [
             {
               "name": "Authorization",
-              "value": "Bearer YOUR_THIRD_PARTY_API_KEY"
+              "value": "Bearer REPLACE_WITH_YOUR_AUTH_TOKEN"
             }
           ]
         },

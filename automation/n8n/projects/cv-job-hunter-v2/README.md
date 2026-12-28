@@ -11,7 +11,7 @@ CV/profile processing, remote job aggregation, matching, tracking and notificati
 
 - **Source:** reviewed n8n backup archive
 - **Nodes:** 30
-- **Release:** documentation package; public import JSON is withheld pending final sanitized-export verification.
+Release: workflow JSON and ZIP package are available for review. This portfolio export uses Ollama; configure your own model connection and credentials before testing.
 
 ## Setup
 1. Use a separate n8n test workspace.
@@ -23,3 +23,11 @@ CV/profile processing, remote job aggregation, matching, tracking and notificati
 Keep CV/profile data private and use synthetic test records.
 
 Static review is not runtime certification. No production-readiness claim is made.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download cv-job-hunter-v2.zip](../../../../downloads/n8n-workflows/cv-job-hunter-v2.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

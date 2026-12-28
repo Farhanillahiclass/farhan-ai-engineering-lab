@@ -1,0 +1,536 @@
+{
+  "name": "Next Apply - Native Telegram Engine",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 3 * * *"
+            },
+            {
+              "field": "cronExpression",
+              "expression": "45 7 * * *"
+            },
+            {
+              "field": "cronExpression",
+              "expression": "0 16 * * *"
+            }
+          ]
+        }
+      },
+      "id": "820353f0-1522-43bd-bf69-ea61ed02317c",
+      "name": "Schedule Trigger (3x Daily)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        7360,
+        6544
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "2f20e13a-a4c3-4eeb-97ad-ba4375a3d9c7",
+      "name": "Manual Test",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        7360,
+        6736
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://fullyscholarships.com/feed/",
+        "options": {}
+      },
+      "id": "499cd596-85e6-4040-a1d3-8960054a6b60",
+      "name": "RSS: FullyScholarships",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1.1,
+      "position": [
+        7632,
+        5904
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://opportunitydesk.org/feed/",
+        "options": {}
+      },
+      "id": "03f2f612-e8ba-464e-ba57-9b733ef78531",
+      "name": "RSS: OpportunityDesk",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1.1,
+      "position": [
+        7632,
+        6064
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://www.opportunitiescircle.com/feed/",
+        "options": {}
+      },
+      "id": "d939fb32-a777-422f-b607-0da1e85e0aea",
+      "name": "RSS: OpportunitiesCircle",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1.1,
+      "position": [
+        7632,
+        6224
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "options": {}
+      },
+      "id": "afc421d4-b935-4ed6-8915-766f75382b0a",
+      "name": "RSS: WeWorkRemotely",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1.1,
+      "position": [
+        7632,
+        6384
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://news.google.com/rss/search?q=AI+internship+apply+2026&hl=en-US&gl=US&ceid=US:en",
+        "options": {}
+      },
+      "id": "ec8c6441-df44-46f6-82b9-b31e77606529",
+      "name": "RSS: Google News (AI internship)",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1.1,
+      "position": [
+        7632,
+        6544
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://news.google.com/rss/search?q=free+AI+course+certificate&hl=en-US&gl=US&ceid=US:en",
+        "options": {}
+      },
+      "id": "3f1cbc84-8dfc-4204-895d-57a0f4b64bb4",
+      "name": "RSS: Google News (free AI course)",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1.1,
+      "position": [
+        7632,
+        6704
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://remoteok.com/api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "d3e4df19-b2a9-4f5a-84d8-3da7b4c53ac7",
+      "name": "HTTP: RemoteOK Jobs",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        7632,
+        6864
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "mode": "chooseBranch"
+      },
+      "id": "8e3ef53b-412e-4c69-a134-4a78f63c8c34",
+      "name": "Merge All Feeds",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 2.1,
+      "position": [
+        7872,
+        6432
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const AI_KEYWORDS = [\"ai\", \"machine learning\", \"ml\", \"python\", \"data science\", \"deep learning\", \"nlp\", \"llm\", \"generative ai\", \"scholarship\", \"internship\", \"remote\"];\nconst HASHTAGS = {\n  \"🎓 Scholarship / Fellowship\": \"#Scholarship #GlobalOpportunity #NextApply\",\n  \"💼 AI & Tech Career\": \"#AIJobs #RemoteWork #TechCareers #NextApply\",\n  \"📰 Tech & Opportunity News\": \"#News #Opportunities #NextApply\"\n};\n\nfunction cleanText(raw) {\n  if (!raw) return \"\";\n  let text = String(raw).replace(/<[^>]*>/g, \"\").replace(/&amp;/g, \"&\").replace(/&nbsp;/g, \" \").replace(/[*_`[\\]()]/g, \"\").replace(/\\s+/g, \" \").trim();\n  return text.length > 250 ? text.slice(0, 250) + \"…\" : text;\n}\n\nfunction calculateScore(title, snippet) {\n  const combined = (title + \" \" + snippet).toLowerCase();\n  let score = 75;\n  for (const kw of AI_KEYWORDS) { if (combined.includes(kw)) score += 4; }\n  return Math.min(score, 99);\n}\n\nconst allItems = [];\nfor (const item of $input.all()) {\n  const j = item.json;\n  if (j.position && j.company) {\n    allItems.push({\n      category: \"💼 AI & Tech Career\",\n      title: `${j.position} at ${j.company}`.replace(/[*_`[\\]()]/g, \"\"),\n      link: j.url || `https://remoteok.com/remote-jobs/${j.id}`,\n      score: calculateScore(j.position, j.description || \"\"),\n      details: cleanText(j.description) || `Location: ${j.location || \"Global Remote\"}`,\n      badge: \"🔥 HIGH MATCH\"\n    });\n    continue;\n  }\n  const title = (j.title || \"\").replace(/[*_`[\\]()]/g, \"\").trim();\n  const link = j.link || j.guid || \"\";\n  if (!title || !link) continue;\n  const details = cleanText(j.contentSnippet || j.content || j.summary);\n  const score = calculateScore(title, details);\n  const category = link.includes(\"news.google.com\") ? \"📰 Tech & Opportunity News\" : link.includes(\"weworkremotely.com\") ? \"💼 AI & Tech Career\" : \"🎓 Scholarship / Fellowship\";\n  allItems.push({ category, title, link, score, details: details || \"Official guidelines available at link.\", badge: score > 85 ? \"⭐ FEATURED\" : \"🎯 VERIFIED\" });\n}\n\nconst seen = new Set();\nconst unique = allItems.filter((it) => !seen.has(it.link) && seen.add(it.link));\n\nconst staticData = $getWorkflowStaticData(\"global\");\nif (!staticData.sentLinks) staticData.sentLinks = [];\nif (!staticData.totalSentCount) staticData.totalSentCount = 0;\nconst sentSet = new Set(staticData.sentLinks);\n\nlet newItems = unique.filter((it) => !sentSet.has(it.link)).slice(0, 5);\n\nif (newItems.length === 0 && unique.length > 0) {\n  newItems = unique.slice(0, 2);\n}\n\nfor (const it of newItems) {\n  if (!sentSet.has(it.link)) staticData.sentLinks.push(it.link);\n  it.hashtags = HASHTAGS[it.category] || \"#NextApply\";\n  staticData.totalSentCount += 1;\n  it.opportunityNumber = staticData.totalSentCount;\n}\nstaticData.lastBatchCount = newItems.length;\nif (staticData.sentLinks.length > 500) staticData.sentLinks = staticData.sentLinks.slice(-500);\n\nreturn newItems.map((it) => ({ json: it }));"
+      },
+      "id": "f6d35a9d-54c8-4520-a9bd-7e8d9e67d5f5",
+      "name": "Format + Score + Dedupe Logic",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        8112,
+        6432
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "dd709df0-ce9f-495f-ba74-15c028a3179c",
+      "name": "Loop Items",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        8352,
+        6432
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $json;\nconst lines = [\n  `${item.category}  |  ${item.badge}`,\n  `━━━━━━━━━━━━━━━━━━━━━━`,\n  `📌 *${item.title}*`,\n  \"\",\n  `📝 ${item.details}`,\n  \"\",\n  `📊 *Match Score:* ${item.score}%`,\n  `🏷️ ${item.hashtags}`,\n  \"\",\n  `🌐 *Next Apply Engine* | Opportunity #${item.opportunityNumber}`\n];\nreturn [{ json: { message: lines.join(\"\\n\"), applyUrl: item.link } }];"
+      },
+      "id": "f2850aac-dc84-4155-9ef9-b98832e8aedf",
+      "name": "Build Executive Post",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        8592,
+        6384
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "={{ $json.message }}",
+        "additionalFields": {
+          "parse_mode": "Markdown"
+        }
+      },
+      "id": "f83fa249-ed5c-44ca-afc6-92e82f4dd591",
+      "name": "Send Post via Native Telegram",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        8832,
+        6384
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "amount": 3
+      },
+      "id": "2179af30-6f70-440b-b266-a8b745f3d164",
+      "name": "Wait (Rate Limit Guard)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        9072,
+        6384
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "jsCode": "const staticData = $getWorkflowStaticData(\"global\");\nconst batchCount = staticData.lastBatchCount || 0;\nconst totalCount = staticData.totalSentCount || 0;\nif (batchCount === 0) return [];\n\nconst message = [\n  `⚡ *NEXT APPLY BATCH UPDATE COMPLETE*`,\n  `━━━━━━━━━━━━━━━━━━━━━━`,\n  `✅ Successfully processed & posted *${batchCount} verified opportunities*.`,\n  `📈 Total Opportunities Streamed: *${totalCount}*`,\n  \"\",\n  `👥 Share with colleagues, students, and job seekers!`\n].join(\"\\n\");\n\nreturn [{ json: { message } }];"
+      },
+      "id": "4fe0cd2b-5b71-487a-acf3-c574b74e8beb",
+      "name": "Build Batch Summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        8592,
+        6592
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "={{ $json.message }}",
+        "additionalFields": {
+          "parse_mode": "Markdown"
+        }
+      },
+      "id": "562d936c-87fe-4d63-9aa7-6e0964bad14e",
+      "name": "Send Summary via Native Telegram",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        8832,
+        6592
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    }
+  ],
+  "connections": {
+    "Schedule Trigger (3x Daily)": {
+      "main": [
+        [
+          {
+            "node": "RSS: FullyScholarships",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: OpportunityDesk",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: OpportunitiesCircle",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: WeWorkRemotely",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: Google News (AI internship)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: Google News (free AI course)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "HTTP: RemoteOK Jobs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Manual Test": {
+      "main": [
+        [
+          {
+            "node": "RSS: FullyScholarships",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: OpportunityDesk",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: OpportunitiesCircle",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: WeWorkRemotely",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: Google News (AI internship)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RSS: Google News (free AI course)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "HTTP: RemoteOK Jobs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "RSS: FullyScholarships": {
+      "main": [
+        [
+          {
+            "node": "Merge All Feeds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "RSS: OpportunityDesk": {
+      "main": [
+        [
+          {
+            "node": "Merge All Feeds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "RSS: OpportunitiesCircle": {
+      "main": [
+        [
+          {
+            "node": "Merge All Feeds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "RSS: WeWorkRemotely": {
+      "main": [
+        [
+          {
+            "node": "Merge All Feeds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "RSS: Google News (AI internship)": {
+      "main": [
+        [
+          {
+            "node": "Merge All Feeds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "RSS: Google News (free AI course)": {
+      "main": [
+        [
+          {
+            "node": "Merge All Feeds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP: RemoteOK Jobs": {
+      "main": [
+        [
+          {
+            "node": "Merge All Feeds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge All Feeds": {
+      "main": [
+        [
+          {
+            "node": "Format + Score + Dedupe Logic",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format + Score + Dedupe Logic": {
+      "main": [
+        [
+          {
+            "node": "Loop Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Items": {
+      "main": [
+        [
+          {
+            "node": "Build Batch Summary",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Build Executive Post",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Executive Post": {
+      "main": [
+        [
+          {
+            "node": "Send Post via Native Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Post via Native Telegram": {
+      "main": [
+        [
+          {
+            "node": "Wait (Rate Limit Guard)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait (Rate Limit Guard)": {
+      "main": [
+        [
+          {
+            "node": "Loop Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Batch Summary": {
+      "main": [
+        [
+          {
+            "node": "Send Summary via Native Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "active": false
+}

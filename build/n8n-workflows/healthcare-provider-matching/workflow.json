@@ -1,0 +1,430 @@
+{
+  "name": "Healthcare Provider Matching & Ranking Engine",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "healthcare-provider-match",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "53ff4376-9cfa-4355-a362-8767122f43e6",
+      "name": "Patient Intake Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.3,
+      "position": [
+        0,
+        48
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body || $input.first().json || {};\nconst intake = {\n  procedure: String(body.procedure || 'general_consultation').toLowerCase(),\n  country: String(body.country || 'ANY').toUpperCase(),\n  maxBudget: Number(body.budget || 10000),\n  urgency: String(body.urgency || 'medium').toLowerCase(),\n  language: String(body.language || 'en').toLowerCase(),\n  travelWilling: Boolean(body.travelPreference ?? true)\n};\n\nconst providers = Array.isArray(body.providers) && body.providers.length > 0\n  ? body.providers\n  : [\n      { id: 'prv-101', name: 'Apex Care Clinic', country: 'TR', active: true, licensed: true, procedures: ['dental_implant', 'general_consultation'], estimatedCost: 4200, languages: ['en', 'ar'], waitDays: 5, rating: 4.9 },\n      { id: 'prv-102', name: 'MedBridge Hospital', country: 'AE', active: true, licensed: true, procedures: ['cardiology', 'general_consultation'], estimatedCost: 8500, languages: ['en', 'ur'], waitDays: 12, rating: 4.7 },\n      { id: 'prv-103', name: 'Unlicensed Demo Center', country: 'PK', active: false, licensed: false, procedures: ['dental_implant'], estimatedCost: 1500, languages: ['ur', 'en'], waitDays: 1, rating: 3.1 }\n    ];\n\nconst valid = [];\nconst rejected = [];\n\nfor (const p of providers) {\n  if (!p.active || !p.licensed) {\n    rejected.push({ id: p.id, name: p.name, reason: 'inactive_or_unlicensed' });\n    continue;\n  }\n  const cost = Number(p.estimatedCost || 0);\n  const countryMatch = intake.country === 'ANY' || String(p.country || '').toUpperCase() === intake.country;\n  if (!intake.travelWilling && !countryMatch) {\n    rejected.push({ id: p.id, name: p.name, reason: 'travel_not_preferred' });\n    continue;\n  }\n  const budgetScore = cost <= intake.maxBudget ? 30 : Math.max(0, 30 - ((cost - intake.maxBudget) / Math.max(intake.maxBudget, 1)) * 30);\n  const procMatch = Array.isArray(p.procedures) && p.procedures.includes(intake.procedure) ? 30 : 10;\n  const langMatch = Array.isArray(p.languages) && p.languages.includes(intake.language) ? 20 : 5;\n  const speedScore = intake.urgency === 'high' ? Math.max(0, 20 - Number(p.waitDays || 14)) : 15;\n  const totalScore = Math.round((budgetScore + procMatch + langMatch + speedScore + Number(p.rating || 4) * 2) * 10) / 10;\n\n  valid.push({\n    ...p,\n    matchScore: totalScore,\n    scoreBreakdown: { budgetScore: Math.round(budgetScore), procMatch, langMatch, speedScore, ratingBonus: Number(p.rating || 4) * 2 }\n  });\n}\n\nvalid.sort((a, b) => b.matchScore - a.matchScore);\n\nreturn [{\n  json: {\n    intake,\n    matchedCount: valid.length,\n    rejectedCount: rejected.length,\n    rankedProviders: valid,\n    rejectedProviders: rejected,\n    auditLoggedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "5156b141-83aa-4676-af96-a6be165ba32e",
+      "name": "Filter & Score Providers",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.matchedCount }}",
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              },
+              "rightValue": 0
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "cf5f526c-633b-4fbc-822f-23fc0789bb1c",
+      "name": "Has Valid Providers?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "modelId": "=models/gemini-3.5-flash-lite",
+        "messages": {
+          "values": [
+            {
+              "content": "=Summarize match reasoning and audit notes for this healthcare ranking JSON (keep concise, cite provider IDs and scores): {{ JSON.stringify($json) }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {}
+      },
+      "id": "b03e5f19-eafe-4c20-82d0-0299265fbf18",
+      "name": "Gemini Match Reasoning",
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        896,
+        48
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://httpbin.org/post",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "2a4c4d0a-7e3c-4bf7-b25e-ad6c328ff700",
+      "name": "Push to Dashboard/CRM",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        1440,
+        48
+      ],
+      "retryOnFail": true,
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const base = $input.first().json;\nreturn [{\n  json: {\n    status: 'no_eligible_providers',\n    intake: base.intake,\n    rejectedProviders: base.rejectedProviders,\n    loggedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "632e810f-04b4-4909-bb77-6f699b058762",
+      "name": "Log Zero Matches",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        256
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Stage 1: Triggers, Intake & Scoring\n- Starts via Webhook or Manual Trigger\n- Normalizes payload & checks defaults\n- Filters inactive/unlicensed clinics & scores matches",
+        "height": 175,
+        "width": 380
+      },
+      "id": "note-healthcare-overview",
+      "name": "Sticky Note - Intake & Scoring",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Stage 2: Reasoning, Alerts & Telemetry\n- Zero matches -> Log Zero Matches\n- Matches -> Gemini reasoning, SLA & CRM push\n- Error branch -> CRM failure alert & summary",
+        "height": 175,
+        "width": 420
+      },
+      "id": "note-healthcare-ai-crm",
+      "name": "Sticky Note - AI Reasoning & CRM",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        960,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const base = $('Filter & Score Providers').first().json;\nconst aiText = $input.first().json.content || $input.first().json.text || '';\nconst top = base.rankedProviders[0] || null;\nconst budget = Number(base.intake?.maxBudget || 0);\nconst topCost = Number(top?.estimatedCost || 0);\nconst budgetDelta = budget > 0 ? budget - topCost : 0;\nconst slaTier = base.intake?.urgency === 'high' ? 'P1_URGENT_2H' : base.intake?.urgency === 'low' ? 'P3_STANDARD_24H' : 'P2_PRIORITY_6H';\nreturn [{\n  json: {\n    status: 'matched',\n    slaTier,\n    budgetDelta,\n    intake: base.intake,\n    topProvider: top,\n    rankedProviders: base.rankedProviders,\n    rejectedProviders: base.rejectedProviders,\n    aiReasoning: aiText,\n    driveFolder: 'https://drive.google.com/drive/folders/1EE5Reh-toIymqd_dAHYoeBkNOhUPH2yK',\n    loggedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "enrich-audit-package",
+      "name": "Enrich Match & SLA Audit",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        48
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "=Match Ready ({{ $json.slaTier }}): {{ $json.topProvider.name }} [Score: {{ $json.topProvider.matchScore }}] | Budget Delta: {{ $json.budgetDelta }}",
+        "additionalFields": {}
+      },
+      "id": "telegram-match-alert",
+      "name": "Send Telegram Match Alert",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1680,
+        48
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "jsCode": "const pkg = $('Enrich Match & SLA Audit').first().json;\nconst res = $input.first().json;\nreturn [{\n  json: {\n    workflow: 'Healthcare Provider Matching & Ranking Engine',\n    dispatchStatus: res ? 'sent' : 'pending',\n    slaTier: pkg.slaTier,\n    topProviderId: pkg.topProvider?.id || null,\n    matchedCount: pkg.rankedProviders?.length || 0,\n    rejectedCount: pkg.rejectedProviders?.length || 0,\n    auditedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "crm-audit-summary",
+      "name": "Log CRM Dispatch Audit",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1920,
+        48
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "manual-intake-trigger",
+      "name": "Manual Intake Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        256
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const raw = $input.first().json || {};\nconst payload = raw.body && typeof raw.body === 'object' ? raw.body : raw;\nconst intake = {\n  patientName: payload.patientName || payload.name || 'Anonymous Patient',\n  procedure: String(payload.procedure || 'dental_implant').toLowerCase(),\n  country: String(payload.country || 'ANY').toUpperCase(),\n  maxBudget: Number(payload.budget ?? payload.maxBudget ?? 10000),\n  urgency: String(payload.urgency || 'medium').toLowerCase(),\n  language: String(payload.language || 'en').toLowerCase(),\n  travelWilling: Boolean(payload.travelPreference ?? payload.travelWilling ?? true)\n};\nreturn [{\n  json: {\n    intakeId: `chk-${Date.now()}`,\n    source: raw.body ? 'webhook' : 'manual_trigger',\n    intake,\n    providers: Array.isArray(payload.providers) ? payload.providers : [],\n    receivedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "normalize-patient-intake",
+      "name": "Normalize & Validate Intake",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const pkg = $('Enrich Match & SLA Audit').first().json;\nconst err = $input.first().json || {};\nreturn [{\n  json: {\n    workflow: 'Healthcare Provider Matching & Ranking Engine',\n    status: 'crm_dispatch_failed',\n    slaTier: pkg.slaTier,\n    topProviderId: pkg.topProvider?.id || null,\n    errorMessage: err.message || err.error || 'CRM push failed',\n    failedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "handle-crm-error",
+      "name": "Handle CRM Error",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1696,
+        304
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "YOUR_TELEGRAM_CHAT_ID",
+        "text": "=🚨 CRM Dispatch Failed ({{ $json.slaTier }}): {{ $json.errorMessage }}",
+        "additionalFields": {}
+      },
+      "id": "telegram-crm-error",
+      "name": "Notify CRM Error",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1920,
+        192
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT"
+    },
+    {
+      "parameters": {
+        "jsCode": "const src = $input.first().json || {};\nreturn [{\n  json: {\n    workflow: 'Healthcare Provider Matching & Ranking Engine',\n    status: src.status || src.dispatchStatus || 'completed',\n    slaTier: src.slaTier || null,\n    topProviderId: src.topProviderId || null,\n    matchedCount: src.matchedCount ?? 0,\n    rejectedCount: src.rejectedCount ?? 0,\n    errorMessage: src.errorMessage || null,\n    completedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "match-telemetry-summary",
+      "name": "Build Match Telemetry Summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2160,
+        144
+      ]
+    }
+  ],
+  "connections": {
+    "Filter & Score Providers": {
+      "main": [
+        [
+          {
+            "node": "Has Valid Providers?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Valid Providers?": {
+      "main": [
+        [
+          {
+            "node": "Gemini Match Reasoning",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Log Zero Matches",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Match Reasoning": {
+      "main": [
+        [
+          {
+            "node": "Enrich Match & SLA Audit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enrich Match & SLA Audit": {
+      "main": [
+        [
+          {
+            "node": "Push to Dashboard/CRM",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Push to Dashboard/CRM": {
+      "main": [
+        [
+          {
+            "node": "Send Telegram Match Alert",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Handle CRM Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Telegram Match Alert": {
+      "main": [
+        [
+          {
+            "node": "Log CRM Dispatch Audit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Patient Intake Webhook": {
+      "main": [
+        [
+          {
+            "node": "Normalize & Validate Intake",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Manual Intake Trigger": {
+      "main": [
+        [
+          {
+            "node": "Normalize & Validate Intake",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize & Validate Intake": {
+      "main": [
+        [
+          {
+            "node": "Filter & Score Providers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Handle CRM Error": {
+      "main": [
+        [
+          {
+            "node": "Notify CRM Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log CRM Dispatch Audit": {
+      "main": [
+        [
+          {
+            "node": "Build Match Telemetry Summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Notify CRM Error": {
+      "main": [
+        [
+          {
+            "node": "Build Match Telemetry Summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Zero Matches": {
+      "main": [
+        [
+          {
+            "node": "Build Match Telemetry Summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp"
+  },
+  "nodeGroups": []
+}

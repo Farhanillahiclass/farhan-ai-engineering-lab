@@ -11,7 +11,7 @@ MRS-related lead discovery, student research, outreach preparation and activity 
 
 - **Source:** reviewed n8n backup archive
 - **Nodes:** 25
-- **Release:** documentation package; public import JSON is withheld pending final sanitized-export verification.
+- Release: sanitized workflow JSON and ZIP package are available for review. Configure your own credentials before testing.
 
 ## Setup
 1. Use a separate n8n test workspace.
@@ -23,3 +23,11 @@ MRS-related lead discovery, student research, outreach preparation and activity 
 Selected over overlapping 22-node student outreach draft. Consent and contact safeguards required.
 
 Static review is not runtime certification. No production-readiness claim is made.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download mrs-live-student-lead-generation.zip](../../../../downloads/n8n-workflows/mrs-live-student-lead-generation.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

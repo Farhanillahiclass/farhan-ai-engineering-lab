@@ -12,7 +12,7 @@ Historical research and content drafting, media/caption preparation and review/p
 ## Workflow details
 - Source snapshot: reviewed n8n backup archive
 - Node count: 19
-- Release status: documentation package created; importable JSON is withheld until the sanitized export is verified and its configuration is documented.
+Release status: the 19-node workflow JSON and ZIP package are available for review. Configure your own credentials and review all publishing destinations before testing.
 
 ## What this project demonstrates
 - Workflow orchestration and integration design
@@ -37,3 +37,11 @@ Selected latest 19-node Palestine export. Human fact-check and image licensing r
 
 ## Validation
 Static archive review only. This page does not claim that the workflow was successfully imported, fully executed, or production-ready.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download palestine-history-daily-publisher.zip](../../../../downloads/n8n-workflows/palestine-history-daily-publisher.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

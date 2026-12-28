@@ -12,7 +12,7 @@ Directory content discovery, AI copy drafting, guardrails, human approval routin
 ## Workflow details
 - Source snapshot: reviewed n8n backup archive
 - Node count: 22
-- Release status: documentation package created; importable JSON is withheld until the sanitized export is verified and its configuration is documented.
+- Release status: Release status: sanitized workflow JSON and ZIP package are available for review. Configure your own credentials before testing.
 
 ## What this project demonstrates
 - Workflow orchestration and integration design
@@ -37,3 +37,11 @@ Selected latest archive export. Publishing credentials and destinations must be 
 
 ## Validation
 Static archive review only. This page does not claim that the workflow was successfully imported, fully executed, or production-ready.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download ai-content-publishing-approval.zip](../../../../downloads/n8n-workflows/ai-content-publishing-approval.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

@@ -20,3 +20,11 @@ Use a separate n8n test workspace, reconnect credentials inside n8n, replace pri
 Native Telegram is preferred over the overlapping WhatsApp variant. Scores are heuristic relevance signals, not probabilities.
 
 Static review is not runtime certification.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download next-apply-native-telegram-engine.zip](../../../../downloads/n8n-workflows/next-apply-native-telegram-engine.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

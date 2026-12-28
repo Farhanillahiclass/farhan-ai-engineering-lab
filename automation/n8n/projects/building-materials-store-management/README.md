@@ -11,7 +11,7 @@ Inventory, orders, stock updates, restock handling, invoices, notifications and 
 
 - **Source:** reviewed n8n backup archive
 - **Nodes:** 42
-- **Release:** documentation package; public import JSON is withheld pending final sanitized-export verification.
+- Release: sanitized workflow JSON and ZIP package are available for review. Configure your own credentials before testing.
 
 ## Setup
 1. Use a separate n8n test workspace.
@@ -23,3 +23,11 @@ Inventory, orders, stock updates, restock handling, invoices, notifications and 
 Main workflow selected; 2-node material sub-workflow is supporting only.
 
 Static review is not runtime certification. No production-readiness claim is made.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download building-materials-store-management.zip](../../../../downloads/n8n-workflows/building-materials-store-management.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->

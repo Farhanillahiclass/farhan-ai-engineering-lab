@@ -1,0 +1,564 @@
+{
+  "name": "CRM Weekly Sales Intelligence & Digest",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 7 * * 1"
+            }
+          ]
+        }
+      },
+      "id": "a566277d-ef15-4e85-872a-b0afe5b619c5",
+      "name": "Monday 7 AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.hubapi.com/crm/v3/objects/deals",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "limit",
+              "value": "100"
+            },
+            {
+              "name": "properties",
+              "value": "dealname,amount,dealstage,closedate,hubspot_owner_id"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "399480eb-beff-40ec-8841-be653f0583a3",
+      "name": "Fetch HubSpot Deals",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        224,
+        144
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 1500,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const crmPayload = $('Fetch HubSpot Deals').first()?.json || {};\nconst rawDeals = Array.isArray(crmPayload.results)\n  ? crmPayload.results\n  : Array.isArray(crmPayload.deals)\n    ? crmPayload.deals\n    : [];\n\nconst HOLIDAY_WATCH = ['2026-12-24', '2026-12-25', '2027-01-01'];\nconst REVIEWER_EMAIL = 'contact@example.com';\nconst PRICING_RULE = {\n  firstFreeSeats: 25,\n  subsequentPricePerSeatPkr: 2000\n};\n\nconst seen = new Set();\nconst validDeals = [];\nconst exceptions = [];\nconst atRisk = [];\n\nfor (const item of rawDeals) {\n  const id = String(item.id || item.deal_id || '');\n  const props = item.properties || item;\n  const name = props.dealname || 'Unnamed Deal';\n  const rawAmount = props.amount;\n  const hasAmount = rawAmount !== undefined && rawAmount !== null && String(rawAmount).trim() !== '';\n  const amount = hasAmount ? Number(rawAmount) : NaN;\n  const isFreeSeatTier = Boolean(props.is_free_seat || props.tier === 'free_seat' || (hasAmount && amount === 0));\n  const freeSeatsLeft = props.free_seats_left !== undefined ? Number(props.free_seats_left) : null;\n  const stage = String(props.dealstage || '');\n  const closeDate = props.closedate || '';\n  const owner = props.hubspot_owner_id || '';\n\n  if (!id || seen.has(id)) {\n    exceptions.push({ id: id || 'missing', name, reason: 'duplicate_or_missing_id', source: 'hubspot' });\n    continue;\n  }\n  seen.add(id);\n\n  const missingFields = [];\n  if (!props.dealname) missingFields.push('dealname');\n  if (!hasAmount || !Number.isFinite(amount) || amount < 0) missingFields.push('amount');\n  if (!stage) missingFields.push('dealstage');\n  if (!closeDate) missingFields.push('closedate');\n  if (!owner) missingFields.push('owner');\n\n  const holidayFlags = HOLIDAY_WATCH.filter(d => String(closeDate).startsWith(d));\n  const isClosedLost = stage.includes('closed_lost');\n\n  if (missingFields.length > 0 || isClosedLost || holidayFlags.length > 0) {\n    exceptions.push({\n      id,\n      name,\n      missingFields,\n      isClosedLost,\n      holidayFlags,\n      reviewOnlyAction: holidayFlags.length > 0\n        ? 'Confirm buyer availability around holiday watch; do not auto-reschedule.'\n        : 'Review missing/flagged fields before CRM sync.',\n      reviewer: REVIEWER_EMAIL,\n      currentStage: stage || null,\n      source: 'hubspot:v3:deals:' + id\n    });\n  }\n\n  if (isClosedLost || holidayFlags.length > 0 || (Number.isFinite(amount) && amount >= 25000 && stage.includes('stalled'))) {\n    atRisk.push({\n      id,\n      name,\n      amount: Number.isFinite(amount) ? amount : 0,\n      isFreeSeatTier,\n      freeSeatsLeft,\n      stage,\n      holidayFlags,\n      source: 'hubspot:v3:deals:' + id\n    });\n  }\n\n  validDeals.push({\n    id,\n    name,\n    amount: Number.isFinite(amount) ? amount : 0,\n    isFreeSeatTier,\n    freeSeatsLeft,\n    stage,\n    source: 'hubspot:v3:deals:' + id\n  });\n}\n\nconst totalPipelineValue = validDeals.reduce((sum, d) => sum + d.amount, 0);\nconst atRiskValue = atRisk.reduce((sum, d) => sum + d.amount, 0);\n\nreturn [{\n  json: {\n    generatedAt: new Date().toISOString(),\n    mode: 'review_only',\n    reviewer: REVIEWER_EMAIL,\n    pricingRule: PRICING_RULE,\n    holidayWatch: HOLIDAY_WATCH,\n    sourceCount: rawDeals.length,\n    cleanDealCount: validDeals.length,\n    exceptionCount: exceptions.length,\n    atRiskCount: atRisk.length,\n    totalPipelineValue,\n    atRiskValue,\n    atRisk,\n    exceptions,\n    sourceReferences: validDeals.map(d => d.source)\n  }\n}];\n"
+      },
+      "id": "14075a30-0886-4195-8fb1-b212a2332cfe",
+      "name": "Deduplicate & Audit Pipeline",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        448,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "id": "check-source-count",
+              "leftValue": "={{ $json.sourceCount }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "b6e44e13-623b-40f7-8529-a584326a16b7",
+      "name": "Has Pipeline Records?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        912,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "contact@example.com",
+        "subject": "={{ \"Weekly AI Sales Report — \" + $now.toFormat(\"yyyy-LL-dd\") }}",
+        "message": "={{ (() => { const audit = $(\"Deduplicate & Audit Pipeline\").first()?.json || {}; const g = $json || {}; const rawText = g.content?.parts?.[0]?.text ?? g.candidates?.[0]?.content?.parts?.[0]?.text ?? g.output_text ?? (typeof g === \"string\" ? g : JSON.stringify(g, null, 2)); const cleanHtml = String(rawText).replace(/&/g,\"&amp;\").replace(/</g,\"&lt;\").replace(/>/g,\"&gt;\").replace(/^###\\s+(.*)$/gm,\"<h3>$1</h3>\").replace(/^##\\s+(.*)$/gm,\"<h2>$1</h2>\").replace(/\\*\\*(.*?)\\*\\*/g,\"<strong>$1</strong>\").replace(/\\n/g,\"<br>\"); return \"<h2>Weekly AI Sales Report</h2><p><strong>Clean Deals:</strong> \" + (audit.cleanDealCount ?? 0) + \" | <strong>At Risk:</strong> \" + (audit.atRiskCount ?? 0) + \" | <strong>Exceptions:</strong> \" + (audit.exceptionCount ?? 0) + \"</p><div>\" + cleanHtml + \"</div>\"; })() }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "5491c5bb-7fc8-4130-afaa-6bcfa09f6bd3",
+      "name": "Send Monday Sales Report",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1488,
+        160
+      ],
+      "webhookId": "REGENERATE_WEBHOOK_ID_ON_IMPORT",
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 1500,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "\nreturn [{\n  json: {\n    status: 'skipped_empty_pipeline',\n    checkedAt: new Date().toISOString(),\n    message: 'No HubSpot deals returned; no report email sent.'\n  }\n}];\n"
+      },
+      "id": "b12dc535-c0e2-4d6b-919f-4e7766556553",
+      "name": "Log Empty Pipeline Run",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        912,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "models/gemini-3-flash-preview",
+          "cachedResultName": "Gemini 3 Flash Preview",
+          "cachedResultUrl": ""
+        },
+        "messages": {
+          "values": [
+            {
+              "content": "={{ \"Summarize this B2B sales pipeline audit into executive bullets, deals at risk, and next actions. Preserve every record source reference exactly: \" + JSON.stringify($(\"Deduplicate & Audit Pipeline\").first().json) }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "id": "66041759-a652-41fb-870b-0cbdd83611a1",
+      "name": "Gemini Pipeline Summary",
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        1168,
+        144
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 1500,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "content": "### 1. Pipeline Ingestion & Audit\\n- Runs Mondays at 7 AM\\n- Fetches HubSpot deals with retries\\n- Deduplicates, audits & grades risk",
+        "height": 260,
+        "width": 840,
+        "color": 4
+      },
+      "id": "6a11673b-84bf-49ec-9783-3a3059ef2bbe",
+      "name": "Sticky Note — Overview & Gemini AI",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -32,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### 2. AI Summary & Delivery\\n- Checks non-empty record count\\n- Summarizes via Gemini 3 Flash\\n- Sends HTML digest or logs skip",
+        "height": 420,
+        "width": 740,
+        "color": 5
+      },
+      "id": "1b8f0ce2-c04c-499e-ba7c-483f1c14104f",
+      "name": "Sticky Note — Audit & Reporting",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        848,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map(({ json }) => {\n  const total = Number(json.totalPipelineValue ?? 0);\n  const atRisk = Number(json.atRiskValue ?? 0);\n  const atRiskRatioPct = Number(((atRisk / Math.max(total, 1)) * 100).toFixed(1));\n  const healthGrade = atRiskRatioPct >= 35 ? 'red' : atRiskRatioPct >= 15 ? 'amber' : 'green';\n  return {\n    json: {\n      ...json,\n      atRiskRatioPct,\n      healthGrade\n    }\n  };\n});"
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000001",
+      "name": "Compute Stage Mix & Forecast",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        688,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "auditAction",
+              "name": "auditAction",
+              "type": "string",
+              "value": "no_email_dispatched"
+            }
+          ],
+          "includeOtherFields": true
+        },
+        "options": {}
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000002",
+      "name": "Tag Empty-Run Telemetry",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1168,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.frankfurter.app/latest",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "base",
+              "value": "USD"
+            },
+            {
+              "name": "symbols",
+              "value": "PKR,EUR"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000003",
+      "name": "Fetch Public Holidays & FX (Free API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        448,
+        560
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const fx = $input.first()?.json || {};\nreturn [{\n  json: {\n    fxDate: fx.date || new Date().toISOString().slice(0, 10),\n    usdToPkr: fx.rates?.PKR ?? null,\n    usdToEur: fx.rates?.EUR ?? null,\n    publicDigestNote: 'Executive report excludes raw deal IDs/emails when shared externally.'\n  }\n}];"
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000004",
+      "name": "Attach FX & Public Digest Guard",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        688,
+        560
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map(({ json }) => ({\n  json: {\n    status: json.status || 'skipped_empty_pipeline',\n    checkedAt: json.checkedAt || new Date().toISOString(),\n    publicStatusBanner: 'Pipeline digest healthy — no external email dispatched.',\n    auditAction: json.auditAction || 'no_email_dispatched'\n  }\n}));"
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000005",
+      "name": "Build Public Health Feed JSON",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1408,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### 3. Free Public FX & Status Feed\\n- Pulls live FX rates via Frankfurter (no key)\\n- Adds public-safe digest notes\\n- Emits clean JSON banner for empty runs",
+        "height": 240,
+        "width": 660,
+        "color": 7
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000006",
+      "name": "Sticky Note — Free FX & Public Feed",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        416,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+        "options": {
+          "response": {
+            "response": {
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000007",
+      "name": "Fetch Public Holidays (Nager.Date)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        448,
+        848
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const fx = $('Attach FX & Public Digest Guard').first()?.json || {};\nconst holidays = $input.first()?.json;\nconst list = Array.isArray(holidays) ? holidays : [];\nconst today = new Date().toISOString().slice(0, 10);\nconst nextHoliday = list.find(h => h.date >= today) || null;\nreturn [{\n  json: {\n    fxDate: fx.fxDate || today,\n    usdToPkr: fx.usdToPkr ?? null,\n    nextUsHoliday: nextHoliday?.localName || 'None remaining in 2026',\n    nextUsHolidayDate: nextHoliday?.date || null,\n    deliverables: [\n      'Deduplicated CRM audit',\n      'At-risk revenue scoring',\n      'Gemini executive brief',\n      'Empty-run telemetry guard'\n    ]\n  }\n}];"
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000008",
+      "name": "Build Upwork Pipeline Proof JSON",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        688,
+        848
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### 4. US Holidays & Client Proof Feed\\n- Free Nager.Date holiday lookup (no key)\\n- Flags close-date shifts around holidays\\n- Outputs Upwork-ready pipeline proof JSON",
+        "height": 240,
+        "width": 660,
+        "color": 3
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000009",
+      "name": "Sticky Note — Holiday & Upwork Proof",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        416,
+        768
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map(({ json }) => ({\n  json: {\n    portal: 'MRS Platform (app-na2)',\n    project: 'MRS Growth, Voice & Pipeline Hub',\n    mode: 'review_only',\n    reviewer: 'contact@example.com',\n    hubspotObject: 'deals',\n    healthGrade: json.healthGrade || 'green',\n    atRiskRatioPct: json.atRiskRatioPct ?? 0,\n    holidayWatch: ['2026-12-24', '2026-12-25', '2027-01-01'],\n    pricingRule: { firstFreeSeats: 25, subsequentPricePerSeatPkr: 2000 },\n    syncTarget: 'weekly_sales_digest_note'\n  }\n}));\n"
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000010",
+      "name": "Build HubSpot Deal Digest Payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1648,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### 5. HubSpot CRM Digest Sync\\n- Maps pipeline audit to MRS Platform deals payload\\n- Works cleanly with Breeze Project context\\n- Keeps raw PII out of external logs",
+        "height": 240,
+        "width": 420,
+        "color": 2
+      },
+      "id": "e3a2b3c4-3333-4aaa-8bbb-000000000011",
+      "name": "Sticky Note — HubSpot Deal Sync",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1584,
+        48
+      ]
+    }
+  ],
+  "connections": {
+    "Monday 7 AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "Fetch HubSpot Deals",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch HubSpot Deals": {
+      "main": [
+        [
+          {
+            "node": "Deduplicate & Audit Pipeline",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Fetch Public Holidays & FX (Free API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Deduplicate & Audit Pipeline": {
+      "main": [
+        [
+          {
+            "node": "Compute Stage Mix & Forecast",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Pipeline Records?": {
+      "main": [
+        [
+          {
+            "node": "Gemini Pipeline Summary",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Log Empty Pipeline Run",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Pipeline Summary": {
+      "main": [
+        [
+          {
+            "node": "Send Monday Sales Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Compute Stage Mix & Forecast": {
+      "main": [
+        [
+          {
+            "node": "Has Pipeline Records?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log Empty Pipeline Run": {
+      "main": [
+        [
+          {
+            "node": "Tag Empty-Run Telemetry",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Public Holidays & FX (Free API)": {
+      "main": [
+        [
+          {
+            "node": "Attach FX & Public Digest Guard",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tag Empty-Run Telemetry": {
+      "main": [
+        [
+          {
+            "node": "Build Public Health Feed JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Attach FX & Public Digest Guard": {
+      "main": [
+        [
+          {
+            "node": "Fetch Public Holidays (Nager.Date)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Public Holidays (Nager.Date)": {
+      "main": [
+        [
+          {
+            "node": "Build Upwork Pipeline Proof JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Monday Sales Report": {
+      "main": [
+        [
+          {
+            "node": "Build HubSpot Deal Digest Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true,
+    "saveDataErrorExecution": "all",
+    "saveDataSuccessExecution": "all"
+  },
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp"
+  },
+  "nodeGroups": []
+}
