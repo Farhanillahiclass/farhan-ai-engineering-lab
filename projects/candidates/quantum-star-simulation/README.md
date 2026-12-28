@@ -1,34 +1,89 @@
 # Quantum State Simulation of Stellar Particles
 
-A Qiskit-based educational simulation project exploring quantum-state behavior and producing visual outputs for further analysis.
+<p align="center"><strong>Qiskit-based educational simulation project exploring quantum-state behavior through circuits, simulation code and notebook experiments.</strong></p>
 
-**Original source:** [Farhanillahiclass/quantum_star_simulation](https://github.com/Farhanillahiclass/quantum_star_simulation)
+<p align="center">
+<a href="https://github.com/Farhanillahiclass/quantum_star_simulation/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://github.com/Farhanillahiclass/quantum_star_simulation"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
+</p>
 
-## Project summary
+<p align="center">
+<img src="https://img.shields.io/badge/Category-Quantum%20computing%20simulation-0F766E?style=flat-square" alt="Quantum computing simulation">
+<img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
+</p>
 
-A Qiskit-based educational simulation project exploring quantum-state behavior and producing visual outputs for further analysis.
+## Overview
 
-## Review findings and cautions
+Qiskit-based educational simulation project exploring quantum-state behavior through circuits, simulation code and notebook experiments.
 
-The source README makes ambitious physical claims about stellar cores and black-hole horizons but provides little methodological detail. Keep the portfolio description explicitly educational/simulation-based; inspect circuits, simulator assumptions and whether any output supports the astrophysical claims before using them.
+**Project type:** Quantum computing simulation  
+**Technology:** Python · Qiskit · Jupyter  
+**Canonical source:** [quantum_star_simulation](https://github.com/Farhanillahiclass/quantum_star_simulation)
 
-## Setup
+## Key features
 
-Clone the original repository into `source-repos/quantum_star_simulation` using the workspace clone script. Follow the source repository's current setup instructions. Review dependency versions, datasets, model files and licenses before execution.
+- Quantum simulation source modules.
+- Notebook-based experiment and exploration.
+- Educational computational outputs for analysis.
 
-## Portfolio status
+## Screenshots and demo
 
-- Source repository remains authoritative.
-- No project source code has been copied into this portfolio.
-- No runtime verification is claimed in this page.
-- Reported metrics and scientific claims remain unverified until independently reproduced.
+Project-specific screenshots will be embedded after existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
 
-## Completion checklist
+## Individual project download
 
-- [ ] Inspect source tree and key implementation files.
-- [ ] Verify license, data provenance and attribution.
-- [ ] Review security, privacy and responsible-use limitations.
-- [ ] Run tests or reproduce notebook results locally.
-- [ ] Capture clean screenshots and add verified demo references.
-- [ ] Replace this checklist with confirmed evidence and limitations.
+Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
 
+- [Download this project only — ZIP](https://github.com/Farhanillahiclass/quantum_star_simulation/archive/refs/heads/main.zip)
+- [Browse source repository](https://github.com/Farhanillahiclass/quantum_star_simulation)
+- [Read the original project documentation](https://github.com/Farhanillahiclass/quantum_star_simulation#readme)
+
+## Windows setup and run guide
+
+1. Download and extract this project's ZIP.
+2. Install a compatible Python version if required.
+3. Open the extracted project folder.
+4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
+5. If the bundle includes **run.bat**, double-click it to launch the project.
+6. If the original-source ZIP does not contain portfolio launcher files, follow the original repository README and project-specific instructions.
+
+> A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
+
+### Manual Python environment
+
+Open PowerShell in the extracted project folder:
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+~~~
+
+Some projects use notebooks, model files, external applications or additional system dependencies. Follow project-specific notes and the original README. Do not install all projects into one shared environment.
+
+## Run and test notes
+
+Use setup.bat to install dependencies into its own environment, then run.bat to open the notebook workflow. Start with notebooks/01_quantum_simulation.ipynb.
+
+A missing test suite is **Not configured**, not a passing result. No new runtime test is claimed by this portfolio page.
+
+## Limitations and responsible use
+
+Treat this as an educational simulation. The portfolio does not validate astrophysical claims about stellar cores or black-hole horizons; such interpretations require a justified physical model and evidence.
+
+## License and attribution
+
+Check the **LICENSE** file in the downloaded source repository before reuse or redistribution. A missing license does not automatically grant permission. Dataset, model-weight and third-party asset terms may differ from the source-code license.
+
+## Project status
+
+- [x] Individual source repository and ZIP download link identified.
+- [x] Project-specific overview and usage guidance documented.
+- [ ] Verified screenshots published in this portfolio.
+- [ ] Clean-environment runtime verification recorded.
+- [ ] Reported metrics independently reproduced, where applicable.
+
+---
+
+[Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
