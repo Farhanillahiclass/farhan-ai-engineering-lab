@@ -2,6 +2,8 @@
 
 # 🎓 Edu Opportunities Alert Bot
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/edu-opportunities-alert-bot/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/edu-opportunities-alert-bot?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 <p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Feedparser-25364a?style=for-the-badge&logo=feedparser&logoColor=white" alt="Feedparser"> <img src="https://img.shields.io/badge/PyWhatKit-25364a?style=for-the-badge&logo=python&logoColor=white" alt="PyWhatKit"> <img src="https://img.shields.io/badge/RSS-25364a?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"></p>
 
 Ek Python automation bot jo **scholarships, free online courses, aur

@@ -2,6 +2,8 @@
 
 # 🌸 Iris Flower Classification using KNN Pipeline
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Latest-orange.svg)](https://scikit-learn.org/)

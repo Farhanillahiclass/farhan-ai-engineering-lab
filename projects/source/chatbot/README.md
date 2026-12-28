@@ -2,6 +2,8 @@
 
 # WhatsApp Automation MVP
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/chatbot/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/chatbot?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 <p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Flask-25364a?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/SQLAlchemy-25364a?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/WhatsApp-Cloud-API-25364a?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Cloud API"> <img src="https://img.shields.io/badge/Streamlit-25364a?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/OpenAI-SDK-25364a?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI SDK"> <img src="https://img.shields.io/badge/Requests-25364a?style=for-the-badge&logo=requests&logoColor=white" alt="Requests"></p>
 
 A simple web application that auto-replies to incoming WhatsApp messages based on keyword rules, powered by the **official WhatsApp Cloud API**.

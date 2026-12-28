@@ -2,6 +2,8 @@
 
 # 🤖 Autonomous AI Sales Outreach & Lead Qualification Agent
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/AI-Sales-Outreach-Agent-Make?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 <p align="center"><img src="https://img.shields.io/badge/Make.com-25364a?style=for-the-badge&logo=make&logoColor=white" alt="Make.com"> <img src="https://img.shields.io/badge/Gmail-25364a?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/AI-Agent-25364a?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent"> <img src="https://img.shields.io/badge/Slack-25364a?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/JSON-25364a?style=for-the-badge&logo=json&logoColor=white" alt="JSON"></p>
 
 Welcome to my portfolio! I am **Muhammad Farhan**, an **AI Automation Engineer** dedicated to building production-ready, high-efficiency workflow automations that bridge the gap between AI reasoning and business operations.

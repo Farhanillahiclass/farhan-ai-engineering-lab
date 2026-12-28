@@ -2,6 +2,8 @@
 
 # 🌌 Exoplanet Detection using Deep Learning (1D-CNN)
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning./stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/Exoplanet-Detection-DeepLearning.?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.0%2B-orange?style=for-the-badge&logo=tensorflow)](https://www.tensorflow.org/)
 [![Kaggle](https://img.shields.io/badge/Dataset-Kaggle-blue?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/)

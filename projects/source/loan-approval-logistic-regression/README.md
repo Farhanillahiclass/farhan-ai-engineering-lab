@@ -4,6 +4,8 @@
 
 # 🏦 Loan Approval Screening — Logistic Regression
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/loan-approval-logistic-regression/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/loan-approval-logistic-regression?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 **A Fintech Credit-Risk Classification Project**
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
