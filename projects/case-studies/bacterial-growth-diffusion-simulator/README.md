@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/bacterial-growth-diffusion-simulator/portfolio-visuals/architecture.svg" alt="bacterial-growth-diffusion-simulator architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/bacterial-growth-diffusion-simulator/portfolio-visuals/project-cards.svg" alt="bacterial-growth-diffusion-simulator capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/bacterial-growth-diffusion-simulator.svg" alt="bacterial-growth-diffusion-simulator project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Python scientific-computing project modelling logistic bacterial growth and Gaussian diffusion, with numerical outputs and plots.</strong></p>
