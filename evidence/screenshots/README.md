@@ -1,42 +1,30 @@
 # Portfolio Screenshot Evidence
 
-This is the central intake and archive location for screenshots supporting portfolio projects and workflow reviews.
+Central archive for screenshots supporting portfolio projects and workflow reviews.
 
 ## How to submit screenshots
 
-1. Upload screenshots into the relevant project folder, or attach them in the ChatGPT conversation.
-2. Tell ChatGPT the project/workflow if you know it.
-3. Screenshots will be analyzed, assigned descriptive filenames, and documented under the correct project.
-4. Keep the original until the organized copy has been verified.
+1. Upload screenshots into the relevant project folder or attach them in the ChatGPT conversation.
+2. State the project/workflow if known.
+3. Screenshots are analyzed, assigned descriptive filenames and placed under the matching project.
+4. Preserve original screenshots until the organized copy has been verified.
 
-## Folder structure
+## Current screenshot folders
 
-```text
-evidence/screenshots/
-├── README.md
-├── n8n/
-│   └── mrs-platform-tech-bot-hub/
-│       └── README.md
-└── other-projects/
-```
-
-Additional workflow folders should be created when their first confirmed evidence is ready.
+- [MRS Platform Tech — Full Bot Hub & Monitor](./n8n/mrs-platform-tech-bot-hub/README.md) — three actual screenshot files uploaded and verified.
+- [External video and LinkedIn references](../external-references/README.md) — eight YouTube URLs and one LinkedIn URL kept unassigned because their actual projects/titles are not yet verified.
 
 ## Filename convention
 
-Use descriptive, lowercase, hyphen-separated names. Keep the actual file extension:
+Use descriptive, lowercase, hyphen-separated names, retaining the real file extension:
 
-`project-workflow-stage-result-###.png`
+`project-workflow-stage-result-###.webp`
 
 ## Evidence handling rules
 
 - Preserve original screenshot content; do not fabricate or alter execution results.
-- Redact credentials, API keys, tokens, private chat IDs, personal contact details, and confidential data before public upload.
+- Screenshots were resized/compressed for repository efficiency; no result/status text was added or changed.
+- Redact credentials, API keys, tokens, private chat IDs, personal contact details and confidential data before public upload.
 - Distinguish workflow canvas screenshots from actual execution-history screenshots.
-- Record what the screenshot proves and what remains untested.
-- Do not claim that a workflow is runtime-tested or production-ready based only on its canvas.
-
-## Current evidence indexes
-
-- [MRS Platform Tech — Full Bot Hub & Monitor](./n8n/mrs-platform-tech-bot-hub/README.md) — three supplied screenshots are classified here. The screenshot binaries still need to be uploaded.
-- YouTube and LinkedIn links supplied alongside those screenshots refer to different projects. They are not mapped to MRS Bot Hub and must be classified separately.
+- Record what each screenshot proves and what remains untested.
+- Do not claim a workflow is runtime-tested or production-ready based only on its canvas.
