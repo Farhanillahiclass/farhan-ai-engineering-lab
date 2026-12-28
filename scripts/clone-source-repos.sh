@@ -15,6 +15,7 @@ touch "${LOG_FILE}"
 
 # Deliberate exclusions: forks, protected repositories, and explicitly excluded work.
 EXCLUDED=(
+  "pakistani-punjabi-blindspot"
   "python-ka-chilla-2024"
   "CIVID-Civilian-Impact-Verified-Incident-Dataset"
   "NOORIX-AI"
