@@ -17,6 +17,18 @@ The workflow exports are **not published yet**. Each candidate must pass the pri
 | 7 | Daily Evening Digest Slack | Compact scheduled jobs and AI-news digest | Configure credentials and test |
 | 8 | Hotel Groups Enrichment | Specialist role/contact enrichment workflow | Remove client-specific references and configure |
 
+
+## Individual static reviews
+
+- [RSS Lead Monitor V6 hardening guide](security/rss-lead-monitor-v6-hardening.md)
+- [AI Lead Research & Personalized Outreach](reviews/task-2-ai-lead-research-outreach-review.md)
+- [CV Job Hunter V2](reviews/cv-job-hunter-v2-review.md)
+- [Palestine History Daily Post](reviews/palestine-history-daily-post-review.md)
+- [Next Apply — Native Telegram Engine](reviews/next-apply-native-telegram-review.md)
+- [MRS Platform Tech — Full Bot Hub & Monitor](reviews/mrs-platform-tech-bot-hub-review.md)
+- [Daily Evening Digest Slack](reviews/daily-evening-digest-slack-review.md)
+- [Hotel Groups Enrichment](reviews/hotel-groups-enrichment-review.md)
+
 ## Required release checks
 
 - Replace credentials with n8n credential references or documented environment variables.
