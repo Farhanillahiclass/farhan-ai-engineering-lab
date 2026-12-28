@@ -3,7 +3,7 @@
 <p align="center"><strong>Streamlit application and machine-learning pipeline classifying URL strings using engineered lexical/structural features and a KNN classifier.</strong></p>
 
 <p align="center">
-<a href="https://github.com/Farhanillahiclass/phishing-url-detector/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
 <a href="https://github.com/Farhanillahiclass/phishing-url-detector"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
 </p>
 
@@ -33,9 +33,9 @@ Project-specific screenshots will be embedded here after the existing captures a
 
 ## Individual project download
 
-Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
+Use the **Download Project ZIP** badge above to download this project's prepared ZIP bundle from the portfolio repository.
 
-- [Download this project only — ZIP](https://github.com/Farhanillahiclass/phishing-url-detector/archive/refs/heads/main.zip)
+- [Download this project only — ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip)
 - [Browse source repository](https://github.com/Farhanillahiclass/phishing-url-detector)
 - [Read the original project documentation](https://github.com/Farhanillahiclass/phishing-url-detector#readme)
 
@@ -46,7 +46,7 @@ Use the **Download Project ZIP** badge above to download only this project's ori
 3. Open the extracted project folder.
 4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
 5. If the bundle includes **run.bat**, double-click it to launch the project.
-6. If you downloaded the original-source ZIP above and it does not contain the portfolio launcher files, follow the original repository README and project-specific instructions.
+6. After extraction, use the included Windows launcher files when present; otherwise follow the project-specific setup and run instructions below.
 
 > A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
 
@@ -79,7 +79,7 @@ Check the **LICENSE** file in the downloaded source repository before reuse or r
 
 ## Project status
 
-- [x] Individual source repository and ZIP download link identified.
+- [x] Portfolio project ZIP bundle link configured.
 - [x] Project-specific overview and usage guidance documented.
 - [ ] Verified screenshots published in this portfolio.
 - [ ] Clean-environment runtime verification recorded.
