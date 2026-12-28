@@ -23,34 +23,17 @@ import os
 import re
 import feedparser
 import pywhatkit as kit
+from dotenv import load_dotenv
 
-# ---------------------- CONFIG (apne hisaab se change karein) ----------------------
+load_dotenv()
 
-# WhatsApp GROUP ka ID. Group ke invite link se nikalta hai:
-#   Invite link: https://chat.whatsapp.com/AbCdEfGhIjKlMnOp
-#   GROUP_ID yahan hoga: "AbCdEfGhIjKlMnOp"  (link ka aakhri part)
-GROUP_ID = "IHRUWJbSVQDBbSGiAKn6oN"
-
-# Agar single contact ko bhejna ho GROUP ki jagah, to yeh set karein
-# aur GROUP_ID = None kar dein
-PHONE_NUMBER = None   # e.g. "+92XXXXXXXXXX"
-
-SEND_AFTER_MINUTES = 2      # abhi se kitni der baad message bhejna hai
-MAX_ITEMS_PER_DAY = 6       # roz max kitne naye items bhejne hain
-
-# RSS feeds jo fetch karne hain (WordPress sites ka /feed/ standard hota hai)
-RSS_SOURCES = [
-    "https://fullyscholarships.com/feed/",
-]
-
-# Google News search queries (RSS ki tarah hi kaam karta hai)
-GOOGLE_NEWS_QUERIES = [
-    "free AI course certificate",
-    "fully funded scholarship apply deadline",
-]
-
-HISTORY_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sent_history.json")
-# -------------------------------------------------------------------------------------
+# ---------------------- CONFIG (environment variables) ----------------------
+# Configure exactly one destination in your local .env file.
+GROUP_ID = os.getenv("WHATSAPP_GROUP_ID")
+PHONE_NUMBER = os.getenv("WHATSAPP_PHONE_NUMBER")
+SEND_AFTER_MINUTES = int(os.getenv("SEND_AFTER_MINUTES", "2"))
+MAX_ITEMS_PER_DAY = int(os.getenv("MAX_ITEMS_PER_DAY", "6"))
+# -----------------------------------------------------------------------------
 
 
 def load_history():
@@ -127,6 +110,8 @@ def send_message(message):
     send_time = now + datetime.timedelta(minutes=SEND_AFTER_MINUTES)
     hour, minute = send_time.hour, send_time.minute
 
+    if bool(GROUP_ID) == bool(PHONE_NUMBER):
+        raise RuntimeError("Set exactly one destination: WHATSAPP_GROUP_ID or WHATSAPP_PHONE_NUMBER.")
     if GROUP_ID:
         kit.sendwhatmsg_to_group(GROUP_ID, message, hour, minute, wait_time=20)
     else:

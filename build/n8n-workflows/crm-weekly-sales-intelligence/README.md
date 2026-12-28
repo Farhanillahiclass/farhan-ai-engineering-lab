@@ -76,7 +76,7 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-`Schedule Trigger` · `HTTP Request` · `Code` · `IF` · `Gmail` · `Google Gemini` · `Set`
+<img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/IF-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="IF"> <img src="https://img.shields.io/badge/Gmail-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/Google-Gemini-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Google Gemini"> <img src="https://img.shields.io/badge/Set-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Set">
 
 ## ⭐ Support & follow
 

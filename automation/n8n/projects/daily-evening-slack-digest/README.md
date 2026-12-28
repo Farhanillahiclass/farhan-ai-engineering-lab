@@ -62,7 +62,7 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-`Schedule Trigger` · `HTTP Request` · `Merge` · `Code` · `Slack`
+<img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Merge-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Merge"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/Slack-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Slack">
 
 ## ⭐ Support & follow
 

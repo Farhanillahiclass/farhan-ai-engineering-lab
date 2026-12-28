@@ -62,7 +62,7 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-`Error Trigger` · `Code` · `Gmail` · `Google Sheets` · `Webhook` · `Execute Workflow` · `IF` · `HTTP Request` · `Form` · `Execute Workflow Trigger` · `Form Trigger`
+<img src="https://img.shields.io/badge/Error-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Error Trigger"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/Gmail-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/Google-Sheets-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Google Sheets"> <img src="https://img.shields.io/badge/Webhook-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Webhook"> <img src="https://img.shields.io/badge/Execute-Workflow-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Execute Workflow"> <img src="https://img.shields.io/badge/IF-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="IF"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Form-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Form"> <img src="https://img.shields.io/badge/Execute-Workflow-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Execute Workflow Trigger"> <img src="https://img.shields.io/badge/Form-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Form Trigger">
 
 ## ⭐ Support & follow
 
