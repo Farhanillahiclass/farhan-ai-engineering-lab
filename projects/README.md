@@ -65,6 +65,10 @@ A curated catalog of Muhammad Farhan's original AI, machine-learning, Python, ba
 
 Approved independent project source clones are kept separately in the sibling `source-repos/` directory. Forks, protected repositories, and explicitly excluded projects are not cloned. See the [clone plan](./source-repo-clone-plan.md) and run [the safe clone/sync script](../scripts/clone-source-repos.sh) from Git Bash.
 
+## Repository governance audit
+
+See the [ownership, license and policy audit](../audit/project-repository-governance-audit.md) for the read-only metadata check across the 19 approved independent source repositories.
+
 ## Review and documentation policy
 
 Each selected project's case study should cover its purpose, actual implementation, architecture, dependencies, installation, usage, screenshots/demo links, testing evidence, license status, security considerations and contribution guidance. Reuse existing screenshots from the original repository where possible; do not create duplicate screenshots without a reason.
