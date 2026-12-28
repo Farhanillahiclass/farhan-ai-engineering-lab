@@ -42,30 +42,18 @@ Use the **Download Project ZIP** badge above to download this project's prepared
 ## Windows setup and run guide
 
 1. Download and extract this project's ZIP.
-2. Install a compatible Python version if required.
-3. Open the extracted project folder.
-4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
-5. If the bundle includes **run.bat**, double-click it to launch the project.
-6. After extraction, use the included Windows launcher files when present; otherwise follow the project-specific setup and run instructions below.
+2. Open the extracted **AI-Sales-Outreach-Agent-Make** folder.
+3. Double-click **OPEN_BLUEPRINT.bat** to open Make.com, or open the [Make.com shared scenario template](https://eu1.make.com/public/shared-scenario/Yc4hBGX2pB4/sales-outreach-agent).
+4. Import or clone the blueprint in your own Make.com workspace.
+5. Reconnect your own accounts and inspect every module before testing.
 
-> A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
-
-### Manual Python environment (when needed)
-
-Open PowerShell in the extracted project folder:
-
-~~~powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-~~~
+This is a Make.com blueprint, not a local Python application. It does not need Python, a virtual environment, `setup.bat`, or `run.bat`. The ZIP includes `OPEN_BLUEPRINT.bat` as a convenience link launcher.
 
 Some projects use notebooks, model files, external applications or additional system dependencies. Follow the project-specific notes above and the original README. Do not install all projects into one shared environment.
 
 ## Run and test notes
 
-Import the blueprint into Make.com, inspect every module, reconnect your own services, map fields and test with synthetic lead data. This is a Make.com blueprint, not an n8n workflow.
+Import the blueprint into Make.com, inspect every module, reconnect your own services, map fields and test with synthetic lead data. This is a Make.com blueprint, not a Python app or an n8n workflow. The included Windows launcher only opens the Make.com website; it does not import, configure, or activate the scenario.
 
 Test status is reported only when a test suite is actually configured and executed. A missing test suite is **Not configured**, not a passing result. No new runtime test is claimed by this portfolio page.
 
