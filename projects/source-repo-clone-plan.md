@@ -11,7 +11,7 @@ The automated script targets these 18 repositories:
 - `AI-Sales-Outreach-Agent-Make`
 - `Galaxy-Classification-SDSS-ML`
 - `quantum_star_simulation`
-- `Exoplanet-Detection-DeepLearning.`
+- `Exoplanet-Detection-DeepLearning.` (local folder is normalized without the trailing dot for Windows compatibility)
 - `simple_ai_chatbot`
 - `tech-stack-recommender`
 - `Iris-Classification-using-KNN-Pipeline`
