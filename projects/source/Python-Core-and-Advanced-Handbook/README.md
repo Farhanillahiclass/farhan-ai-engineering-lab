@@ -1,3 +1,5 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Python Core &amp; Advanced Handbook isometric project banner" width="100%"></p>
+
 <div align="center">
 
 # Python Core and Advanced Handbook
@@ -174,3 +176,25 @@ Contributions that improve clarity, correctness, accessibility, or reproducibili
 ## License
 
 This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Python Core &amp; Advanced Handbook learning architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Python Core &amp; Advanced Handbook learning modules" width="100%"></p>
+
+
+## ⭐ Support this project
+
+[Star this repository](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook/stargazers) · [Share this project](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook) · [Open an issue](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook/issues)
+
+## 👋 Follow & connect
+
+- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
