@@ -48,7 +48,7 @@ A curated engineering portfolio spanning AI/ML, Python development, data science
 <td width="50%" valign="top">
 <h3>Showcase &amp; Contributions</h3>
 <p>Independent projects kept in their original repositories, plus clearly attributed collaboration work.</p>
-<p><a href="./projects/README.md#showcase-only-independent-projects">Showcase-only projects</a> · <a href="./projects/candidates/noorix-ai/README.md">NOORIX-AI contribution</a></p>
+<p><a href="./projects/README.md#showcase-only-independent-projects">Showcase-only projects</a> · <a href="./projects/case-studies/noorix-ai/README.md">NOORIX-AI contribution</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Evidence &amp; Security Reviews</h3>
@@ -102,7 +102,7 @@ A curated engineering portfolio spanning AI/ML, Python development, data science
 
 Browse the [n8n workflow library](./automation/n8n/projects/README.md). Each selected workflow is documented separately with its own JSON download and setup instructions. To import a workflow, download its JSON and open the official [n8n Cloud registration/workspace page](https://app.n8n.cloud/register). Credentials must be connected in your own workspace; downloaded workflows are not automatically activated.
 
-The [AI Sales Outreach Agent](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make) is a Make.com blueprint, not an n8n workflow. Download it from its [individual project page](./projects/candidates/ai-sales-outreach-make/README.md) and import it in Make.com.
+The [AI Sales Outreach Agent](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make) is a Make.com blueprint, not an n8n workflow. Download it from its [individual project page](./projects/case-studies/ai-sales-outreach-make/README.md) and import it in Make.com.
 
 ## Showcase-only projects
 
@@ -158,7 +158,7 @@ These independent projects remain in their original repositories and are linked 
 
 ## Contribution and collaboration
 
-[NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI) is represented only as a contribution/collaboration, not as a wholly independent project. See the [contribution record](./projects/candidates/noorix-ai/README.md).
+[NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI) is represented only as a contribution/collaboration, not as a wholly independent project. See the [contribution record](./projects/case-studies/noorix-ai/README.md).
 
 ## How to download and run one project
 
