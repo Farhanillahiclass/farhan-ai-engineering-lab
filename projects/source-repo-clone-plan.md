@@ -27,7 +27,6 @@ The automated script targets these 18 repositories:
 
 ## Deliberate exclusions
 
-- `python-ka-chilla-2024` — explicitly excluded.
 - `illi-ai-assistant` and `gyrus-ai-agent` — independent showcase links only; never clone or copy into this workspace.
 - `NOORIX-AI` and `agentic-ai-journey` — protected repositories.
 - `CIVID-Civilian-Impact-Verified-Incident-Dataset` — excluded.
