@@ -1,5 +1,7 @@
 # Project License Register
 
+The root [LICENSE](../../LICENSE) applies only to portfolio-authored presentation material. It does not license every source bundle or workflow export. Each project snapshot retains its own upstream license and notices.
+
 There is no blanket license for every file in this portfolio. Each project snapshot retains its own upstream license and notices.
 
 | Project bundle | License file in snapshot | Reuse guidance |
