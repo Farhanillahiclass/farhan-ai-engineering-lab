@@ -1,3 +1,5 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="TaskFlow CLI — Task Management Console isometric project banner" width="100%"></p>
+
 # TaskFlow CLI — Enterprise Task Management Console
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
@@ -153,7 +155,7 @@ Visual records of the operational CLI and unit test execution:
 ![Summary Report](./screenshots/03_summary_report.png)
 
 ### 4. Automated Unit Testing Suite
-![Unit Tests](./screenshots/04_unit_tests.png)
+![Unit Tests](./screenshots/04_unit_tests%20-%20Copy.png)
 
 
 ## Limitations
@@ -178,3 +180,46 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 **Author:** Muhammad Farhan  
 **LinkedIn:** [https://www.linkedin.com/in/muhammadfarhanmrs](https://www.linkedin.com/in/muhammadfarhanmrs)  
 **Repository:** [https://github.com/Farhanillahiclass/taskflow-cli](https://github.com/Farhanillahiclass/taskflow-cli)
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="TaskFlow CLI — Task Management Console architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="TaskFlow CLI — Task Management Console modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JSON-25364a?style=for-the-badge&logo=json&logoColor=white" alt="JSON"> <img src="https://img.shields.io/badge/unittest-25364a?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
+
+
+## Repository structure (verified)
+
+```text
+taskflow-cli/
+├── src/taskflow/          # Domain model, manager, storage and exceptions
+├── tests/                 # unittest suite
+├── data/tasks.json        # Local task data
+├── screenshots/           # CLI and test evidence
+├── run.py                 # Application launcher
+├── requirements.txt
+├── report.md
+├── LICENSE
+└── README.md
+```
+
+
+## ⭐ Support this project
+
+[Star this repository](https://github.com/Farhanillahiclass/taskflow-cli/stargazers) · [Share this project](https://github.com/Farhanillahiclass/taskflow-cli) · [Open an issue](https://github.com/Farhanillahiclass/taskflow-cli/issues)
+
+## 👋 Follow & connect
+
+- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
