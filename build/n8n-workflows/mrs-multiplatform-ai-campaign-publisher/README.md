@@ -7,6 +7,12 @@
 
 # MRS Multi-Platform AI Campaign Publisher
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="MRS Official - 2. Multi-Platform AI Advertisement Publisher workflow architecture generated from exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>
@@ -44,3 +50,22 @@ Static review is not runtime certification.
 
 Configure credentials securely in your n8n instance.
 <!-- N8N-ZIP-DOWNLOADS-END -->
+
+
+## n8n platform & integration logos
+
+<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Sheets-27364b?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/WhatsApp-27364b?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Instagram-27364b?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Facebook-27364b?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/LinkedIn-27364b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/YouTube-27364b?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+
+These logos identify the automation platform and external services represented in the exported workflow. The workflow JSON remains the source of truth for the actual node configuration.
+
+## Core n8n nodes
+
+`Execute Workflow Trigger` · `Schedule Trigger` · `Google Sheets` · `Code` · `HTTP Request` · `IF` · `Merge`
+
+## ⭐ Support & follow
+
+- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
+- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
