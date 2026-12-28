@@ -1,5 +1,8 @@
 # Python Core & Advanced Handbook
 
+<p align="center"><img src="../../assets/covers/Python-Core-and-Advanced-Handbook.svg" alt="python-core-advanced-handbook project visual" width="100%"></p>
+
+
 <p align="center"><strong>A chapter-organized Python learning handbook combining explanations, scripts, practice notebooks and exercises from core foundations through advanced topics.</strong></p>
 
 <p align="center">

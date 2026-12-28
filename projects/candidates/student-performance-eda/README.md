@@ -1,5 +1,8 @@
 # Student Performance — EDA & Feature Engineering
 
+<p align="center"><img src="../../assets/covers/student-performance-eda-feature-engineering.svg" alt="student-performance-eda project visual" width="100%"></p>
+
+
 <p align="center"><strong>Notebook-based data analysis project exploring student-performance data, feature engineering and pass/fail classification preparation.</strong></p>
 
 <p align="center">

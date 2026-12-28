@@ -1,18 +1,33 @@
 # Muhammad Farhan — AI Engineering Portfolio
 
-<p align="center">
-  <strong>AI/ML Student · n8n Workflow Automation Engineer · Junior Researcher & Team Member</strong>
-</p>
+<p align="center"><img src="./assets/portfolio-hero.svg" alt="Muhammad Farhan AI Engineering Portfolio banner" width="100%"></p>
 
-<p align="center">
-  <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/badge/GitHub-Farhanillahiclass-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
-  <a href="https://www.linkedin.com/in/muhammadfarhanmrs/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-  <a href="https://www.youtube.com/@FarhanMRSDeveloper"><img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube" alt="YouTube"></a>
-</p>
+<p align="center"><strong>AI/ML Student · n8n Workflow Automation Engineer · Junior Researcher &amp; Team Member</strong></p>
 
-A curated portfolio of independent work across AI/ML, Python engineering, data science, computer vision, scientific computing and workflow automation.
+<p align="center"><a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/badge/GitHub-Farhanillahiclass-181717?style=for-the-badge&logo=github" alt="GitHub"></a> <a href="https://www.linkedin.com/in/muhammadfarhanmrs/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a> <a href="https://www.youtube.com/@FarhanMRSDeveloper"><img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube" alt="YouTube"></a></p>
 
-**Choose a project, open its case study, and download only that project's ZIP.** The portfolio does not require you to download or run the entire repository to try an individual project.
+A curated engineering portfolio spanning AI/ML, Python development, data science, computer vision, scientific computing and workflow automation. Each independent project has its own case study and individual download; each selected n8n workflow has a dedicated guide, JSON export, ZIP package and generated architecture map.
+
+<details><summary><strong>Portfolio at a glance</strong></summary>
+
+- **17** independent project bundles with individual downloads.
+- **17** n8n workflow exports with generated architecture visuals.
+- **Showcase-only:** ILLI AI and Gyrus AI Agent remain in their original repositories.
+- **Contribution record:** NOORIX-AI is attributed as collaboration, not sole ownership.
+- **Excluded:** forked repositories and explicitly excluded projects are not presented as original portfolio work.
+
+</details>
+
+## Quick navigation
+
+| Portfolio area | What you will find |
+|---|---|
+| [Independent projects](./projects/README.md) | Visual project cards, case studies and individual ZIPs |
+| [n8n workflow library](./automation/n8n/projects/README.md) | 17 workflow cards, architecture maps, JSON and ZIP packages |
+| [Project downloads](./downloads/projects/README.md) | Individual project archives |
+| [n8n downloads](./downloads/n8n-workflows/README.md) | Individual workflow archives |
+| [Evidence library](./evidence/screenshots/README.md) | Available screenshots and evidence notes |
+| [Security and release reviews](./automation/n8n/audits/consolidated-backup-release-readiness.md) | Static review notes and known limitations |
 
 ## Explore the portfolio
 

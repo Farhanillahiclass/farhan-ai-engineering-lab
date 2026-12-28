@@ -1,5 +1,8 @@
 # Iris Classification — KNN Pipeline
 
+<p align="center"><img src="../../assets/covers/Iris-Classification-using-KNN-Pipeline.svg" alt="iris-knn-pipeline project visual" width="100%"></p>
+
+
 <p align="center"><strong>Supervised-learning notebook demonstrating an Iris classification workflow with preprocessing and a K-nearest-neighbors pipeline.</strong></p>
 
 <p align="center">

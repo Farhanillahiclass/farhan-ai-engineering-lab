@@ -1,5 +1,8 @@
 # Phishing URL Detector
 
+<p align="center"><img src="../../assets/covers/phishing-url-detector.svg" alt="phishing-url-detector project visual" width="100%"></p>
+
+
 <p align="center"><strong>Streamlit application and machine-learning pipeline classifying URL strings using engineered lexical/structural features and a KNN classifier.</strong></p>
 
 <p align="center">

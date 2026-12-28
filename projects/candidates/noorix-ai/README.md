@@ -1,5 +1,8 @@
 # NOORIX-AI — Contribution Record
 
+<p align="center"><img src="../../assets/covers/noorix-ai.svg" alt="NOORIX-AI visual" width="100%"></p>
+
+
 **Project repository:** [Farhanillahiclass/NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI)
 
 ## Portfolio attribution

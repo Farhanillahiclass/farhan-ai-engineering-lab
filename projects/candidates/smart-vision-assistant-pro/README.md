@@ -1,5 +1,8 @@
 # Smart Vision Assistant Pro
 
+<p align="center"><img src="../../assets/covers/smart-vision-assistant-pro.svg" alt="smart-vision-assistant-pro project visual" width="100%"></p>
+
+
 <p align="center"><strong>Notebook-based computer-vision project combining OCR and object-detection approaches to explore visual information extraction.</strong></p>
 
 <p align="center">

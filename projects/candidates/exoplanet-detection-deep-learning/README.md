@@ -1,5 +1,8 @@
 # Exoplanet Detection — 1D CNN
 
+<p align="center"><img src="../../assets/covers/Exoplanet-Detection-DeepLearning.svg" alt="exoplanet-detection-deep-learning project visual" width="100%"></p>
+
+
 <p align="center"><strong>TensorFlow/Keras 1D convolutional neural network learning project for classifying time-series light-curve data associated with exoplanet detection.</strong></p>
 
 <p align="center">

@@ -1,5 +1,8 @@
 # AI Sales Outreach Agent — Make.com
 
+<p align="center"><img src="../../assets/covers/AI-Sales-Outreach-Agent-Make.svg" alt="ai-sales-outreach-make project visual" width="100%"></p>
+
+
 <p align="center"><strong>Make.com automation blueprint for inbound lead processing, company research, lead prioritization, proposed calendar slots, human-reviewed personalized email drafts and Slack notifications.</strong></p>
 
 <p align="center">

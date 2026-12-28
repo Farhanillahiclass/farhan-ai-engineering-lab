@@ -3,6 +3,12 @@
 <p align="center"><a href="https://youtu.be/lsFmZfiaqXo"><img src="https://img.youtube.com/vi/lsFmZfiaqXo/hqdefault.jpg" alt="▶ Watch AI Lead Research & Outreach demo" width="640"></a></p>
 <p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="Task 2 - AI Lead Research &amp; Personalized Outreach workflow architecture generated from the exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; this is not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>

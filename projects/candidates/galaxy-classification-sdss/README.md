@@ -1,5 +1,8 @@
 # Galaxy & Astronomical Object Classification — SDSS
 
+<p align="center"><img src="../../assets/covers/Galaxy-Classification-SDSS-ML.svg" alt="galaxy-classification-sdss project visual" width="100%"></p>
+
+
 <p align="center"><strong>Machine-learning notebook using SDSS DR16 astronomical features to classify objects such as galaxies, stars and quasars.</strong></p>
 
 <p align="center">

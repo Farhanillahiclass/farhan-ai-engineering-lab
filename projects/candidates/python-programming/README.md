@@ -1,5 +1,8 @@
 # Python Programming
 
+<p align="center"><img src="../../assets/covers/python_programming.svg" alt="python-programming project visual" width="100%"></p>
+
+
 <p align="center"><strong>Python learning and practice repository containing notebooks for foundational and intermediate programming exercises.</strong></p>
 
 <p align="center">

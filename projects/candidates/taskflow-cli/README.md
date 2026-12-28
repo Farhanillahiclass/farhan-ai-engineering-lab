@@ -1,5 +1,8 @@
 # TaskFlow CLI
 
+<p align="center"><img src="../../assets/covers/taskflow-cli.svg" alt="taskflow-cli project visual" width="100%"></p>
+
+
 <p align="center"><strong>Modular, menu-driven Python task manager with separate domain, business-logic, persistence and command-line layers.</strong></p>
 
 <p align="center">

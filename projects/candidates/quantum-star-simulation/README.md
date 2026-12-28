@@ -1,5 +1,8 @@
 # Quantum State Simulation of Stellar Particles
 
+<p align="center"><img src="../../assets/covers/quantum_star_simulation.svg" alt="quantum-star-simulation project visual" width="100%"></p>
+
+
 <p align="center"><strong>Qiskit-based educational simulation project exploring quantum-state behavior through circuits, simulation code and notebook experiments.</strong></p>
 
 <p align="center">

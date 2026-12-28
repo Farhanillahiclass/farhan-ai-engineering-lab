@@ -7,6 +7,12 @@
 
 # AI Content Publishing & Approval Workflow
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="AI Content Publishing Workflow for Directory &amp; Social workflow architecture generated from the exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; this is not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>

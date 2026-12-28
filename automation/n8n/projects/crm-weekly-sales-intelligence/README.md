@@ -7,6 +7,12 @@
 
 # CRM Weekly Sales Intelligence & Digest
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="CRM Weekly Sales Intelligence &amp; Digest workflow architecture generated from exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>

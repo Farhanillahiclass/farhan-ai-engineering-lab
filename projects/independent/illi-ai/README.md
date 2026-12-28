@@ -1,5 +1,8 @@
 # ILLI AI
 
+<p align="center"><img src="../../assets/covers/illi-ai.svg" alt="ILLI AI visual" width="100%"></p>
+
+
 Independent AI assistant project.
 
 - Original repository: https://github.com/Farhanillahiclass/illi-ai-assistant
