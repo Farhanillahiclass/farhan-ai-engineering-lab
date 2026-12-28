@@ -1,77 +1,64 @@
 # Project Portfolio Index
 
-This portfolio is a curated directory of work and project case studies. Source repositories remain authoritative. Existing repositories are not copied or modified unless a separate, explicit migration plan is approved.
+A curated catalog of Muhammad Farhan's AI, machine-learning, Python, backend and automation work. Every case study links to its original source repository; the source remains authoritative.
 
 ## Independent featured projects
 
 | Project | Original source | Portfolio treatment |
 |---|---|---|
-| ILLI AI | [GitHub](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI](https://pypi.org/project/illi-ai-professional/) | Featured by reference only; remains independent |
-| Gyrus AI Agent | [GitHub](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Featured by reference only; remains independent |
+| ILLI AI | [GitHub](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI](https://pypi.org/project/illi-ai-professional/) | Showcase by reference only; do not clone or copy |
+| Gyrus AI Agent | [GitHub](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Showcase by reference only; do not clone or copy |
 
-## Automation
+## Automation and AI applications
 
-- [n8n workflow portfolio](../automation/n8n/projects/README.md) — dedicated folders for selected workflows, archive decisions, and release requirements.
-- [FlowForge-AI](https://github.com/Farhanillahiclass/FlowForge-AI) — source repository remains unchanged; further selection requires workflow-by-workflow validation.
-- [AI Sales Outreach Agent (Make)](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make) — candidate case study; blueprint and account configuration review pending.
-- [Edu Opportunities Alert Bot](https://github.com/Farhanillahiclass/edu-opportunities-alert-bot) — candidate; privacy, session handling and service terms review pending.
-
-## Python and software engineering candidates
-
-| Project | Original repository | Review status |
+| Project | Original source | Case study |
 |---|---|---|
-| Tech Stack Recommender | [GitHub](https://github.com/Farhanillahiclass/tech-stack-recommender) | Strong initial candidate; source/tests and license verification pending |
-| TaskFlow CLI | [GitHub](https://github.com/Farhanillahiclass/taskflow-cli) | Strong initial candidate; local test and sample-data review pending |
-| Python Programming | [GitHub](https://github.com/Farhanillahiclass/python_programming) | Learning repository; contents review pending |
-| Python Ka Chilla 2024 | [GitHub](https://github.com/Farhanillahiclass/python-ka-chilla-2024) | Fork/source ownership and license verification pending |
-| Python Core & Advanced Handbook | [GitHub](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook) | Learning resource; ownership and content review pending |
+| n8n workflow collection | [Portfolio workflow index](../automation/n8n/projects/README.md) | Dedicated workflow folders and release checks |
+| WhatsApp Automation MVP | [chatbot](https://github.com/Farhanillahiclass/chatbot) | [Case study](./candidates/whatsapp-automation-mvp/README.md) |
+| AI Sales Outreach Agent — Make | [GitHub](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make) | [Case study](./candidates/ai-sales-outreach-make/README.md) |
+| PyGuide AI | [simple_ai_chatbot](https://github.com/Farhanillahiclass/simple_ai_chatbot) | [Case study](./candidates/pyguide-ai/README.md) |
+| Education Opportunities Alert Bot | [GitHub](https://github.com/Farhanillahiclass/edu-opportunities-alert-bot) | [Case study](./candidates/edu-opportunities-alert-bot/README.md) |
+| FlowForge-AI | [GitHub](https://github.com/Farhanillahiclass/FlowForge-AI) | Deferred; not part of current clone/review batch |
 
-## AI, machine learning and data projects
+## Python and software engineering
 
-| Project | Original repository | Review status |
+| Project | Original source | Case study |
 |---|---|---|
-| Student Performance EDA & Feature Engineering | [GitHub](https://github.com/Farhanillahiclass/student-performance-eda-feature-engineering) | Notebook, dataset provenance and report review pending |
-| Loan Approval — Logistic Regression | [GitHub](https://github.com/Farhanillahiclass/loan-approval-logistic-regression) | Dataset, model evaluation and fairness limitations review pending |
-| Iris Classification — KNN Pipeline | [GitHub](https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline) | Pipeline and reproducibility review pending |
-| Galaxy Classification — SDSS ML | [GitHub](https://github.com/Farhanillahiclass/Galaxy-Classification-SDSS-ML) | Dataset provenance, model and evaluation review pending |
-| Exoplanet Detection — Deep Learning | [GitHub](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.) | Source, dataset and scientific evaluation review pending |
-| Quantum Star Simulation | [GitHub](https://github.com/Farhanillahiclass/quantum_star_simulation) | Source and scientific claims review pending |
-| Bacterial Growth Diffusion Simulator | [GitHub](https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator) | Source and numerical validation pending |
-| Tech Stack Recommender | [GitHub](https://github.com/Farhanillahiclass/tech-stack-recommender) | Also listed under Python/software engineering |
+| TaskFlow CLI | [GitHub](https://github.com/Farhanillahiclass/taskflow-cli) | [Source review](./candidates/taskflow-cli/README.md) |
+| Tech Stack Recommender | [GitHub](https://github.com/Farhanillahiclass/tech-stack-recommender) | [Source review](./candidates/tech-stack-recommender/README.md) |
+| Python Programming | [GitHub](https://github.com/Farhanillahiclass/python_programming) | [Tracking page](./candidates/python-programming/README.md) |
+| Python Core & Advanced Handbook | [GitHub](https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook) | [Tracking page](./candidates/python-core-advanced-handbook/README.md) |
 
-## Other candidates and retained repositories
+## Machine learning, data science and scientific computing
 
-- [Smart Vision Assistant Pro](https://github.com/Farhanillahiclass/smart-vision-assistant-pro) — candidate; compare scope with protected NOORIX-AI before featuring.
-- [Phishing URL Detector](https://github.com/Farhanillahiclass/phishing-url-detector) — candidate; review safe framing, data and model evaluation.
-- [Pakistani Punjabi Blindspot](https://github.com/Farhanillahiclass/pakistani-punjabi-blindspot) — retained fork; preserve original fork relationship and attribution.
-- [AutoLoom-AI](https://github.com/Farhanillahiclass/AutoLoom-AI) — private candidate; do not expose private materials in this public portfolio.
-- [Farhanillahiclass profile README](https://github.com/Farhanillahiclass/Farhanillahiclass) — separate profile repository; maintain separately.
+| Project | Original source | Case study |
+|---|---|---|
+| Student Performance EDA | [GitHub](https://github.com/Farhanillahiclass/student-performance-eda-feature-engineering) | [Case study](./candidates/student-performance-eda/README.md) |
+| Loan Approval — Logistic Regression | [GitHub](https://github.com/Farhanillahiclass/loan-approval-logistic-regression) | [Tracking page](./candidates/loan-approval-logistic-regression/README.md) |
+| Iris Classification — KNN | [GitHub](https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline) | [Case study](./candidates/iris-knn-pipeline/README.md) |
+| Galaxy Classification — SDSS | [GitHub](https://github.com/Farhanillahiclass/Galaxy-Classification-SDSS-ML) | [Case study](./candidates/galaxy-classification-sdss/README.md) |
+| Exoplanet Detection — 1D CNN | [GitHub](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.) | [Case study](./candidates/exoplanet-detection-deep-learning/README.md) |
+| Quantum Star Simulation | [GitHub](https://github.com/Farhanillahiclass/quantum_star_simulation) | [Tracking page](./candidates/quantum-star-simulation/README.md) |
+| Bacterial Growth & Diffusion Simulator | [GitHub](https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator) | [Tracking page](./candidates/bacterial-growth-diffusion-simulator/README.md) |
 
-## Protected and excluded projects
+## Computer vision, security and retained research
 
-- [NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI) — protected; reference only. Do not copy, edit, rename, archive, delete or change visibility.
-- [Agentic AI Journey](https://github.com/Farhanillahiclass/agentic-ai-journey) — protected course repository; reference only and do not modify.
-- [CIVID dataset](https://github.com/Farhanillahiclass/CIVID-Civilian-Impact-Verified-Incident-Dataset) — explicitly excluded from this portfolio.
+| Project | Original source | Case study |
+|---|---|---|
+| Smart Vision Assistant Pro | [GitHub](https://github.com/Farhanillahiclass/smart-vision-assistant-pro) | [Case study](./candidates/smart-vision-assistant-pro/README.md) |
+| Phishing URL Detector | [GitHub](https://github.com/Farhanillahiclass/phishing-url-detector) | [Tracking page](./candidates/phishing-url-detector/README.md) |
+| Pakistani Punjabi Blindspot | [GitHub](https://github.com/Farhanillahiclass/pakistani-punjabi-blindspot) | Retained fork; preserve source attribution and fork relationship |
+
+## Protected repositories
+
+- [NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI) — protected; do not copy, edit, rename, archive, delete or change visibility.
+- [Agentic AI Journey](https://github.com/Farhanillahiclass/agentic-ai-journey) — protected course repository; do not modify.
+- CIVID dataset is not part of this portfolio.
+
+## Local source repository workspace
+
+Approved project source clones are kept separately in the sibling `source-repos/` directory. See the [clone plan](./source-repo-clone-plan.md) and run [the safe clone/sync script](../scripts/clone-source-repos.sh) from Git Bash.
 
 ## Review policy
 
-A repository appearing here does not mean it has passed source-code review or has been migrated. Each candidate needs source inspection, license and ownership checks, test execution where appropriate, privacy/security review, and an evidence-backed project description before being promoted to a featured project.
-
-
-## Detailed portfolio records
-
-- [Independent ILLI AI reference](./independent/illi-ai/README.md)
-- [Independent Gyrus AI Agent reference](./independent/gyrus-ai-agent/README.md)
-- [Python, ML and automation candidate records](./candidates/)
-- [FlowForge-AI deferred review record](./candidates/flowforge-ai/README.md)
-- [Protected and excluded repository boundaries](./protected/README.md)
-
-Each candidate folder records the original source and what remains to be reviewed. Candidate pages do not mean code has been migrated or the project has passed a complete audit.
-
-
-## Source-reviewed project case studies
-
-- [TaskFlow CLI — source review and improvement notes](./candidates/taskflow-cli/README.md)
-- [Tech Stack Recommender — source review and improvement notes](./candidates/tech-stack-recommender/README.md)
-
-These two repositories have received a deeper static review of their core modules and tests. Local test execution is still pending.
+A catalog entry does not mean a project is production-ready or runtime-tested. Promotion requires source inspection, license and ownership checks, privacy/security review, test execution or notebook reproduction, and clear evidence. Numeric results are labeled as source-reported until independently reproduced.
