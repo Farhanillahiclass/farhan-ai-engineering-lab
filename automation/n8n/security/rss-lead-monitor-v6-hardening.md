@@ -102,3 +102,32 @@ Before enabling replay:
 ## Important
 
 This is a static review and patch plan, not runtime validation. Do not label V6 secure, tested, or production-ready until the patched workflow has been imported and the checks above have passed in a safe test environment. The source JSON in the supplied archive remains unchanged.
+
+
+## 7. Runtime evidence — 28 December 2026
+
+The user supplied an n8n Executions screenshot showing the workflow published and the latest visible execution marked **Succeeded**.
+
+| Field | Screenshot evidence |
+|---|---|
+| Execution timestamp | 28 Dec 2026, 12:13:09 GMT+5 |
+| Status | Succeeded |
+| Duration | 18.665 seconds |
+| Displayed data size | 690 KB |
+| Execution ID | #133 |
+| Earlier visible executions | Also marked Succeeded |
+
+This is evidence that the selected execution completed successfully in the user's n8n instance. It does **not** prove every branch, Telegram callback action, webhook security condition, failure path, or replay path was exercised. The screenshot is execution evidence, not a security certification or proof of production readiness.
+
+## 8. Latest uploaded JSON cross-check
+
+The user also supplied `RSS Lead Monitor & Telegram Bot Hub (8).json`. Static inspection confirms:
+
+- 86 nodes total, including 30 sticky notes (56 functional nodes).
+- The export is marked active in its JSON metadata.
+- The webhook guard still uses the permissive `!requiredToken || providedToken === requiredToken` check.
+- External dispatch still allows a caller-provided `payload.callback_url` and retains a public `httpbin.org/post` fallback.
+- The Telegram session guard still calculates timestamp skew; it does not persist or enforce a per-user request counter.
+- Dead-letter replay preparation still constructs a queued replay payload and backoff metadata; the JSON alone does not establish durable queue storage or a controlled replay worker.
+
+The latest upload therefore does not remove the security issues listed above. Its original JSON remains unchanged. The successful execution screenshot does not invalidate these static findings.
