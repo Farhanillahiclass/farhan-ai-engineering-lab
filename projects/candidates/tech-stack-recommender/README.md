@@ -1,43 +1,90 @@
 # Tech Stack Recommender
 
-A content-based recommendation engine that maps a list of skills to matching job roles using TF-IDF weighting and cosine similarity implemented with the Python standard library.
+<p align="center"><strong>Content-based recommendation engine mapping a list of skills to matching job roles using TF-IDF weighting and cosine similarity implemented with the Python standard library.</strong></p>
 
-**Original source:** [Farhanillahiclass/tech-stack-recommender](https://github.com/Farhanillahiclass/tech-stack-recommender)  
-**License:** MIT (source repository)  
-**Runtime dependencies:** Python standard library  
-**Source review:** Static review of README, recommendation engine, CLI, tests and package metadata.
+<p align="center">
+<a href="https://github.com/Farhanillahiclass/tech-stack-recommender/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://github.com/Farhanillahiclass/tech-stack-recommender"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
+</p>
 
-## Architecture
+<p align="center">
+<img src="https://img.shields.io/badge/Category-Recommendation%20engine%20%26%20CLI-0F766E?style=flat-square" alt="Recommendation engine & CLI">
+<img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
+</p>
 
-- `recommender.py`: CSV ingestion, tokenization, vocabulary construction, TF-IDF vectors, cosine similarity and ranked recommendations.
-- `cli.py`: command-line interface and interactive prompt.
-- `data/raw_skills.csv`: role-to-skill dataset.
-- `tests/test_recommender.py`: unit tests for similarity, ranking, tokenization and validation.
-- `pyproject.toml`: package metadata and CLI entry point.
+## Overview
 
-## Strengths
+Content-based recommendation engine mapping a list of skills to matching job roles using TF-IDF weighting and cosine similarity implemented with the Python standard library.
 
-- Clear ingestion → scoring → sorting → filtering pipeline.
-- TF-IDF and cosine similarity are implemented transparently without an ML framework.
-- Handles zero vectors safely.
-- Tests include ranking, orthogonal/identical vectors, multi-word skill tokenization and minimum input length.
-- Package has a CLI entry point and MIT license.
+**Project type:** Recommendation engine & CLI  
+**Technology:** Python · Standard Library · CSV · pytest  
+**Canonical source:** [tech-stack-recommender](https://github.com/Farhanillahiclass/tech-stack-recommender)
 
-## Findings to fix or clarify
+## Key features
 
-1. **Match score wording:** cosine similarity percentage is a similarity score, not a probability, guarantee of employability or verified job-match percentage. Label it “similarity” in output and docs.
-2. **IDF formula:** the current smoothing formula is a custom variant. Explain the exact formula rather than presenting it as the only standard TF-IDF convention.
-3. **Unknown skills:** user-only vocabulary terms receive weights but do not occur in role vectors. They add no positive overlap and can lower similarity through vector magnitude. Consider filtering unknown terms or reporting them separately.
-4. **Input validation:** validate `top_n` (non-negative/positive as intended), empty role names, malformed CSV rows and vector lengths.
-5. **Tokenization:** splitting every skill phrase into separate words can create false matches (for example, shared generic words across different multi-word skills). Consider phrase normalization or a controlled synonym map.
-6. **Dataset provenance:** document where the role/skill tags came from, when they were collected, and what limitations they have.
+- CSV-based role/skill data ingestion.
+- Tokenization and TF-IDF vector construction.
+- Cosine-similarity ranking of role matches.
+- Command-line interface and unit tests.
 
-## Validation status
+## Screenshots and demo
 
-- [x] Source structure and core algorithm statically reviewed.
-- [x] MIT license present in source repository.
-- [ ] Run the unit tests in a clean local environment.
-- [ ] Reproduce sample recommendations from the bundled dataset.
-- [ ] Review dataset provenance and revise “match percentage” wording.
+Project-specific screenshots will be embedded after existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
 
-This is a static source review, not a runtime test or validated career assessment. The original repository remains authoritative; no source code has been copied or changed.
+## Individual project download
+
+Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
+
+- [Download this project only — ZIP](https://github.com/Farhanillahiclass/tech-stack-recommender/archive/refs/heads/main.zip)
+- [Browse source repository](https://github.com/Farhanillahiclass/tech-stack-recommender)
+- [Read the original project documentation](https://github.com/Farhanillahiclass/tech-stack-recommender#readme)
+
+## Windows setup and run guide
+
+1. Download and extract this project's ZIP.
+2. Install a compatible Python version if required.
+3. Open the extracted project folder.
+4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
+5. If the bundle includes **run.bat**, double-click it to launch the project.
+6. If the original-source ZIP does not contain portfolio launcher files, follow the original repository README and project-specific instructions.
+
+> A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
+
+### Manual Python environment
+
+Open PowerShell in the extracted project folder:
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+~~~
+
+Some projects use notebooks, model files, external applications or additional system dependencies. Follow project-specific notes and the original README. Do not install all projects into one shared environment.
+
+## Run and test notes
+
+Use setup.bat to prepare the environment, then run.bat to launch the CLI. Use test.bat for configured tests. Package metadata also defines a CLI entry point; see pyproject.toml.
+
+A missing test suite is **Not configured**, not a passing result. No new runtime test is claimed by this portfolio page.
+
+## Limitations and responsible use
+
+Similarity is not a probability, hiring guarantee or verified employability score. Explain the custom IDF formula, unknown-skill handling and dataset provenance.
+
+## License and attribution
+
+Check the **LICENSE** file in the downloaded source repository before reuse or redistribution. A missing license does not automatically grant permission. Dataset, model-weight and third-party asset terms may differ from the source-code license.
+
+## Project status
+
+- [x] Individual source repository and ZIP download link identified.
+- [x] Project-specific overview and usage guidance documented.
+- [ ] Verified screenshots published in this portfolio.
+- [ ] Clean-environment runtime verification recorded.
+- [ ] Reported metrics independently reproduced, where applicable.
+
+---
+
+[Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
