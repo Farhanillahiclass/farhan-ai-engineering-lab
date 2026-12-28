@@ -65,3 +65,14 @@ The duplicate-aware shortlist is maintained here:
 - [Generated RSS Lead Monitor V6 cover](./portfolio/covers/rss-lead-monitor-v6.webp)
 
 The list separates main portfolio projects from secondary examples and records the preferred source version for duplicates. Raw JSON exports are published only after credential, personal-data, webhook, URL-fetching, and configuration review. The list is not a runtime certification.
+
+
+## Local sync
+
+From the repository root in Git Bash, run:
+
+```bash
+bash scripts/sync-portfolio.sh
+```
+
+The script checks that the correct repository is open and stops if local changes are present. It then performs a fast-forward-only update from origin/main. It never resets or deletes local work.
