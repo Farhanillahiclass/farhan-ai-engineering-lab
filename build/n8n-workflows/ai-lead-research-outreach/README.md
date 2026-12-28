@@ -6,7 +6,7 @@
 <h3>Workflow snapshot</h3>
 <p>A multi-stage n8n workflow for lead discovery, company research, outreach drafting, approval, email sending, reply classification and follow-up management.</p>
 <p><strong>Platform:</strong> n8n</p>
-<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/ai-lead-research-outreach/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/downloads/n8n-workflows/ai-lead-research-outreach.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/ai-lead-research-outreach/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/downloads/n8n-workflows/ai-lead-research-outreach.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a> · <a href="https://youtu.be/lsFmZfiaqXo">▶ Watch demo</a></p>
 <p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
 </td></tr>
 </table>

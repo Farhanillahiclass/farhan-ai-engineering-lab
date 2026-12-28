@@ -18,7 +18,7 @@
 <h3>Project snapshot</h3>
 <p>Python learning assistant with Streamlit and command-line interfaces, using a local topic knowledge base to return beginner-friendly explanations, examples and code snippets.</p>
 <p><strong>Type:</strong> Knowledge-base learning assistant  <br><strong>Technology:</strong> Python · Streamlit · JSON · CLI  </p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/simple_ai_chatbot">Source repository</a></p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/simple_ai_chatbot">Source repository</a> · <a href="https://youtu.be/j7-jUHT5Yzw">▶ Watch demo</a></p>
 </td></tr>
 </table>
 <!-- PORTFOLIO-CARD-END -->
@@ -41,6 +41,8 @@ Python learning assistant with Streamlit and command-line interfaces, using a lo
 ## Screenshots and demo
 
 Project-specific screenshots will be embedded after existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
+
+**Video demo:** [▶ Watch PyGuide AI demonstration](https://youtu.be/j7-jUHT5Yzw)
 
 ## Individual project download
 

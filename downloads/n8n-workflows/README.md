@@ -16,7 +16,7 @@ Each ZIP contains workflow.json and README.md.
 <td width="50%" valign="top">
 <h3>ai-lead-research-outreach</h3>
 <p>Individual n8n workflow package.</p>
-<p><a href="ai-lead-research-outreach.zip">Download ZIP</a></p>
+<p><a href="ai-lead-research-outreach.zip">Download ZIP</a> · <a href="https://youtu.be/lsFmZfiaqXo">▶ Watch demo</a></p>
 </td>
 </tr>
 <tr>
@@ -47,12 +47,12 @@ Each ZIP contains workflow.json and README.md.
 <td width="50%" valign="top">
 <h3>cv-job-hunter-v2</h3>
 <p>Individual n8n workflow package.</p>
-<p><a href="cv-job-hunter-v2.zip">Download ZIP</a></p>
+<p><a href="cv-job-hunter-v2.zip">Download ZIP</a> · <a href="https://youtu.be/QWFjVAurx3o">▶ Watch demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>daily-evening-slack-digest</h3>
 <p>Individual n8n workflow package.</p>
-<p><a href="daily-evening-slack-digest.zip">Download ZIP</a></p>
+<p><a href="daily-evening-slack-digest.zip">Download ZIP</a> · <a href="https://youtu.be/HcXO7-SIWKY">▶ Watch demo</a></p>
 </td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@ Each ZIP contains workflow.json and README.md.
 <td width="50%" valign="top">
 <h3>palestine-history-daily-publisher</h3>
 <p>Individual n8n workflow package.</p>
-<p><a href="palestine-history-daily-publisher.zip">Download ZIP</a></p>
+<p><a href="palestine-history-daily-publisher.zip">Download ZIP</a> · <a href="https://youtu.be/td_Mdv8ZgPw">▶ Watch demo</a></p>
 </td>
 </tr>
 <tr>

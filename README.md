@@ -55,14 +55,14 @@ A curated portfolio of independent work across AI/ML, Python engineering, data s
 <td width="50%" valign="top">
 <h3>Phishing URL Detector</h3>
 <p>URL feature engineering and ML interface</p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download ZIP</a></p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download ZIP</a> · <a href="https://youtu.be/GZZocSfDivo">▶ Watch demo</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3>PyGuide AI</h3>
 <p>Local knowledge-base Python learning assistant</p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download ZIP</a></p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download ZIP</a> · <a href="https://youtu.be/j7-jUHT5Yzw">▶ Watch demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Tech Stack Recommender</h3>
@@ -92,8 +92,61 @@ The [AI Sales Outreach Agent](https://github.com/Farhanillahiclass/AI-Sales-Outr
 
 These independent projects remain in their original repositories and are linked here without copying their source:
 
-- [ILLI AI](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI package](https://pypi.org/project/illi-ai-professional/)
-- [Gyrus AI Agent](https://github.com/Farhanillahiclass/gyrus-ai-agent)
+- [ILLI AI](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI package](https://pypi.org/project/illi-ai-professional/) · [▶ Watch demo](https://youtu.be/vnCPb6D8FA0)
+- [Gyrus AI Agent](https://github.com/Farhanillahiclass/gyrus-ai-agent) · [▶ Watch demo](https://youtu.be/VoCrIiGrgeU)
+
+## Project demo videos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Daily Evening Digest — Slack</h3>
+<p>n8n workflow demonstration</p>
+<p><a href="https://youtu.be/HcXO7-SIWKY">▶ Watch demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>ILLI AI Assistant</h3>
+<p>Independent project showcase</p>
+<p><a href="https://youtu.be/vnCPb6D8FA0">▶ Watch demo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Palestine Research Publisher</h3>
+<p>n8n research and publishing workflow</p>
+<p><a href="https://youtu.be/td_Mdv8ZgPw">▶ Watch demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Gyrus AI Agent</h3>
+<p>Independent AI agent showcase</p>
+<p><a href="https://youtu.be/VoCrIiGrgeU">▶ Watch demo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>CV Job Hunter</h3>
+<p>n8n CV-based job-finding workflow</p>
+<p><a href="https://youtu.be/QWFjVAurx3o">▶ Watch demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Phishing URL Detector</h3>
+<p>Machine-learning security project</p>
+<p><a href="https://youtu.be/GZZocSfDivo">▶ Watch demo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>PyGuide AI</h3>
+<p>Python learning assistant</p>
+<p><a href="https://youtu.be/j7-jUHT5Yzw">▶ Watch demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>AI-Powered Lead Research</h3>
+<p>n8n lead research and outreach workflow</p>
+<p><a href="https://youtu.be/lsFmZfiaqXo">▶ Watch demo</a></p>
+</td>
+</tr>
+</table>
 
 ## Contribution and collaboration
 

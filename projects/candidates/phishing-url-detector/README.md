@@ -18,7 +18,7 @@
 <h3>Project snapshot</h3>
 <p>Streamlit application and machine-learning pipeline classifying URL strings using engineered lexical/structural features and a KNN classifier.</p>
 <p><strong>Type:</strong> Security-focused ML application  <br><strong>Technology:</strong> Python · Streamlit · scikit-learn · pytest  </p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/phishing-url-detector">Source repository</a></p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/phishing-url-detector">Source repository</a> · <a href="https://youtu.be/GZZocSfDivo">▶ Watch demo</a></p>
 </td></tr>
 </table>
 <!-- PORTFOLIO-CARD-END -->
@@ -41,6 +41,8 @@ Streamlit application and machine-learning pipeline classifying URL strings usin
 ## Screenshots and demo
 
 Project-specific screenshots will be embedded here after the existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
+
+**Video demo:** [▶ Watch Phishing URL Detector demonstration](https://youtu.be/GZZocSfDivo)
 
 ## Individual project download
 
