@@ -29,7 +29,13 @@ Python scientific-computing project modelling logistic bacterial growth and Gaus
 
 ## Screenshots and demo
 
-Project-specific screenshots will be embedded here after the existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
+The following plots are included in the source project. They are presented as project outputs, not as independent experimental validation.
+
+| Growth model output | Diffusion model output |
+|---|---|
+| ![Growth model fit](../../source/bacterial-growth-diffusion-simulator/outputs/growth_fit_to_real_data.png) | ![Diffusion model fit](../../source/bacterial-growth-diffusion-simulator/outputs/diffusion_fit_to_real_data.png) |
+
+![Diffusion simulation output](../../source/bacterial-growth-diffusion-simulator/outputs/diffusion_simulation_fitted.png)
 
 ## Individual project download
 
