@@ -27,6 +27,7 @@ An independent AI agent project.
 | Curated n8n shortlist | [Selected workflows and version decisions](./automation/n8n/portfolio/selected-workflows.md) |
 | AI, ML, Python and software projects | [Project catalog](./projects/README.md) |
 | Local source clones | [Clone plan](./projects/source-repo-clone-plan.md) · [Clone/sync script](./scripts/clone-source-repos.sh) |
+| Project governance | [Ownership, license and policy audit](./audit/project-repository-governance-audit.md) |
 | Workflow security and release checks | [Consolidated n8n audit](./automation/n8n/audits/consolidated-backup-release-readiness.md) |
 | Screenshots and external demos | [Evidence index](./evidence/screenshots/README.md) · [Video/social references](./evidence/external-references/README.md) |
 
