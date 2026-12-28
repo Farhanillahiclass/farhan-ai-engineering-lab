@@ -1,17 +1,34 @@
-# Bacterial Growth Diffusion Simulator
+# Bacterial Growth & Diffusion Simulator
 
-Simulation project modelling growth and diffusion processes.
+Python scientific-computing toolkit fitting logistic growth and Gaussian diffusion models to included simulated-lab-style datasets, then generating plots.
 
-**Original source:** [https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator](https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator)
+**Original source:** [Farhanillahiclass/bacterial-growth-diffusion-simulator](https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator)
+
+## Project summary
+
+Python scientific-computing toolkit fitting logistic growth and Gaussian diffusion models to included simulated-lab-style datasets, then generating plots.
+
+## Review findings and cautions
+
+The README says datasets are simulated and claims 12 unit tests. Verify test suite, numerical assumptions, fitting stability, and the meaning of estimated parameters. Do not describe simulated data as real experimental data.
+
+## Setup
+
+Clone the original repository into `source-repos/bacterial-growth-diffusion-simulator` using the workspace clone script. Follow the source repository's current setup instructions. Review dependency versions, datasets, model files and licenses before execution.
 
 ## Portfolio status
-Review numerical methods, assumptions, validation and scientific framing.
 
-## Promotion checklist
-- [ ] Inspect source code and repository structure.
-- [ ] Verify license, source attribution and data provenance.
-- [ ] Reproduce tests/results locally where applicable.
-- [ ] Review privacy, security and scientific limitations.
-- [ ] Prepare an accurate project description and evidence.
+- Source repository remains authoritative.
+- No project source code has been copied into this portfolio.
+- No runtime verification is claimed in this page.
+- Reported metrics and scientific claims remain unverified until independently reproduced.
 
-This is a tracking page only. The original repository remains authoritative and has not been modified by this portfolio entry.
+## Completion checklist
+
+- [ ] Inspect source tree and key implementation files.
+- [ ] Verify license, data provenance and attribution.
+- [ ] Review security, privacy and responsible-use limitations.
+- [ ] Run tests or reproduce notebook results locally.
+- [ ] Capture clean screenshots and add verified demo references.
+- [ ] Replace this checklist with confirmed evidence and limitations.
+
