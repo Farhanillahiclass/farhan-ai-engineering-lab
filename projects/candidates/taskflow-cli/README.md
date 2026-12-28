@@ -1,42 +1,90 @@
 # TaskFlow CLI
 
-A modular, menu-driven Python task manager with separated domain, business-logic, persistence and CLI layers.
+<p align="center"><strong>Modular, menu-driven Python task manager with separate domain, business-logic, persistence and command-line layers.</strong></p>
 
-**Original source:** [Farhanillahiclass/taskflow-cli](https://github.com/Farhanillahiclass/taskflow-cli)  
-**License:** MIT (source repository)  
-**Runtime dependencies:** Python standard library  
-**Source review:** Static review of README, task model, manager, JSON storage and unit tests.
+<p align="center">
+<a href="https://github.com/Farhanillahiclass/taskflow-cli/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://github.com/Farhanillahiclass/taskflow-cli"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
+</p>
 
-## Architecture
+<p align="center">
+<img src="https://img.shields.io/badge/Category-Command-line%20application-0F766E?style=flat-square" alt="Command-line application">
+<img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
+</p>
 
-- `task.py`: validated Task model, status/priority rules, date parsing and overdue calculation.
-- `task_manager.py`: CRUD, search, filtering, sorting, summaries and persistence coordination.
-- `storage.py`: JSON file persistence using temporary-file replacement.
-- `main.py`: interactive terminal menu.
-- `exceptions.py`: domain-specific exception types.
+## Overview
 
-## Strengths
+Modular, menu-driven Python task manager with separate domain, business-logic, persistence and command-line layers.
 
-- Clean separation between data model, business logic, persistence and presentation.
-- Standard-library-only runtime.
-- Validation for titles, priority, status and ISO due dates.
-- Unit tests use temporary files, avoiding mutation of the user's normal task data.
-- Search, filters, sorting and overdue summary provide a complete small CLI use case.
+**Project type:** Command-line application  
+**Technology:** Python · Standard Library · JSON · pytest  
+**Canonical source:** [taskflow-cli](https://github.com/Farhanillahiclass/taskflow-cli)
 
-## Findings to fix or clarify
+## Key features
 
-1. **Clearing an optional due date:** `update_task()` filters out values equal to `None`, so a caller cannot explicitly clear an existing due date through the current update API. Add a clear-field mechanism or a sentinel to distinguish “not supplied” from “set to None”.
-2. **Priority reverse sorting:** priority rank maps High to 0 and Low to 2; using `reverse=True` reverses that order. Document the intended meaning or normalize the direction.
-3. **Corrupt records:** individual invalid task records are skipped during load. Consider reporting how many records were skipped so data loss is visible to the user.
-4. **Persistence durability:** temporary-file replacement is useful for atomic replacement, but the implementation does not add cross-process locking or explicit fsync guarantees. Keep the README claim scoped to its actual behavior.
-5. **Sample data:** keep personal or realistic task content out of the public sample JSON; use synthetic examples.
+- Create, update, search and manage tasks.
+- Priority, status and due-date handling.
+- Filtering, sorting and summary views.
+- JSON persistence and unit tests.
 
-## Validation status
+## Screenshots and demo
 
-- [x] Source structure and core modules statically reviewed.
-- [x] MIT license present in source repository.
-- [ ] Run the test suite in a clean local environment.
-- [ ] Verify CLI flows and edge cases, including clearing a due date and reverse priority sorting.
-- [ ] Confirm sample data contains no personal information.
+Project-specific screenshots will be embedded after existing captures are checked for correct project, image quality and private information. No unverified or unrelated screenshot is used as evidence.
 
-No runtime test is claimed by this portfolio review. The original repository remains the source of truth; no code has been copied or changed.
+## Individual project download
+
+Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
+
+- [Download this project only — ZIP](https://github.com/Farhanillahiclass/taskflow-cli/archive/refs/heads/main.zip)
+- [Browse source repository](https://github.com/Farhanillahiclass/taskflow-cli)
+- [Read the original project documentation](https://github.com/Farhanillahiclass/taskflow-cli#readme)
+
+## Windows setup and run guide
+
+1. Download and extract this project's ZIP.
+2. Install a compatible Python version if required.
+3. Open the extracted project folder.
+4. If the portfolio source bundle includes **setup.bat**, double-click it once to create this project's own virtual environment and install dependencies.
+5. If the bundle includes **run.bat**, double-click it to launch the project.
+6. If the original-source ZIP does not contain portfolio launcher files, follow the original repository README and project-specific instructions.
+
+> A batch launcher is specific to the portfolio source bundle; do not assume it exists in the original repository ZIP. Never run a batch file from an untrusted source.
+
+### Manual Python environment
+
+Open PowerShell in the extracted project folder:
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+~~~
+
+Some projects use notebooks, model files, external applications or additional system dependencies. Follow project-specific notes and the original README. Do not install all projects into one shared environment.
+
+## Run and test notes
+
+Use setup.bat once to create the isolated environment. Run run.bat to launch the terminal application. Use test.bat to run configured pytest tests. The app stores task data locally.
+
+A missing test suite is **Not configured**, not a passing result. No new runtime test is claimed by this portfolio page.
+
+## Limitations and responsible use
+
+Static review found an optional due-date clearing edge case, priority reverse-sort semantics to clarify, and invalid records that may be skipped silently. These are review findings, not claims that tests fail.
+
+## License and attribution
+
+Check the **LICENSE** file in the downloaded source repository before reuse or redistribution. A missing license does not automatically grant permission. Dataset, model-weight and third-party asset terms may differ from the source-code license.
+
+## Project status
+
+- [x] Individual source repository and ZIP download link identified.
+- [x] Project-specific overview and usage guidance documented.
+- [ ] Verified screenshots published in this portfolio.
+- [ ] Clean-environment runtime verification recorded.
+- [ ] Reported metrics independently reproduced, where applicable.
+
+---
+
+[Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
