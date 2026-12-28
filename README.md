@@ -28,11 +28,11 @@ A curated portfolio of independent work across AI/ML, Python engineering, data s
 
 | Project | What it demonstrates | Individual download |
 |---|---|---|
-| TaskFlow CLI | Modular Python CLI and JSON persistence | [Download ZIP](https://github.com/Farhanillahiclass/taskflow-cli/archive/refs/heads/main.zip) |
-| Phishing URL Detector | URL feature engineering and ML interface | [Download ZIP](https://github.com/Farhanillahiclass/phishing-url-detector/archive/refs/heads/main.zip) |
-| PyGuide AI | Local knowledge-base Python learning assistant | [Download ZIP](https://github.com/Farhanillahiclass/simple_ai_chatbot/archive/refs/heads/main.zip) |
-| Tech Stack Recommender | TF-IDF and cosine-similarity recommendations | [Download ZIP](https://github.com/Farhanillahiclass/tech-stack-recommender/archive/refs/heads/main.zip) |
-| Smart Vision Assistant Pro | OCR and computer-vision notebook | [Download ZIP](https://github.com/Farhanillahiclass/smart-vision-assistant-pro/archive/refs/heads/main.zip) |
+| TaskFlow CLI | Modular Python CLI and JSON persistence | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip) |
+| Phishing URL Detector | URL feature engineering and ML interface | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip) |
+| PyGuide AI | Local knowledge-base Python learning assistant | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip) |
+| Tech Stack Recommender | TF-IDF and cosine-similarity recommendations | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/tech-stack-recommender.zip) |
+| Smart Vision Assistant Pro | OCR and computer-vision notebook | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/smart-vision-assistant-pro.zip) |
 
 [View all 17 independent project cards and downloads →](./projects/README.md)
 
