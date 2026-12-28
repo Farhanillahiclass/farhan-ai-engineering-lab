@@ -2,7 +2,7 @@
 
 An offline-first AI assistant project with a Python application, CLI, dashboard, local knowledge resources, task utilities, system monitoring components, packaging/installer assets and an extensive test/development documentation structure.
 
-**Original source:** [Farhanillahiclass/illi-ai-assistant](https://github.com/Farhanillahiclass/illi-ai-assistant)
+**Original source:** [Farhanillahiclass/illi-ai-assistant](https://github.com/Farhanillahiclass/illi-ai-assistant) · [▶ Watch project demo](https://youtu.be/vnCPb6D8FA0)
 
 ## Project overview
 
