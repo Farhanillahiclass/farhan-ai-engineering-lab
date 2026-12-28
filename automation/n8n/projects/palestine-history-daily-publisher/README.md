@@ -67,3 +67,21 @@ Static archive review only. This page does not claim that the workflow was succe
 
 Configure credentials securely in your n8n instance.
 <!-- N8N-ZIP-DOWNLOADS-END -->
+
+
+## n8n platform & integration logos
+
+<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Wikipedia-27364b?style=for-the-badge&logo=wikipedia&logoColor=white" alt="Wikipedia"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Gmail-27364b?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+
+These logos identify the automation platform and external services represented in the exported workflow. The workflow JSON remains the source of truth for the actual node configuration.
+
+## Core n8n nodes
+
+`Data Table` · `AI Agent` · `Wikipedia Tool` · `Structured Output Parser` · `HTTP Request` · `Telegram` · `Gmail` · `Manual Trigger` · `Schedule Trigger` · `Google Gemini Chat Model` · `Set`
+
+## ⭐ Support & follow
+
+- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
+- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
