@@ -73,8 +73,11 @@ for name in "${REPOSITORIES[@]}"; do
     continue
   fi
 
+  # GitHub repo names can end in a dot; Windows folders cannot. Keep the URL exact,
+  # but normalize the local folder name for Windows compatibility.
+  safe_name="${name%.}"
   url="https://github.com/Farhanillahiclass/${name}.git"
-  target="${SOURCE_DIR}/${name}"
+  target="${SOURCE_DIR}/${safe_name}"
 
   if [[ -e "${target}" && ! -d "${target}/.git" ]]; then
     echo "SKIP existing non-git path (manual review required): ${target}" | tee -a "${LOG_FILE}"
@@ -85,7 +88,7 @@ for name in "${REPOSITORIES[@]}"; do
   if [[ -d "${target}/.git" ]]; then
     echo "UPDATE ${name}"
     if git -C "${target}" fetch --prune origin &&
-       git -C "${target}" pull --ff-only origin; then
+       git -C "${target}" pull --ff-only; then
       echo "UPDATED ${name}" | tee -a "${LOG_FILE}"
       ((updated+=1))
     else
