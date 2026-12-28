@@ -64,3 +64,8 @@ For each uploaded screenshot, the related project or workflow documentation shou
 - any untested branches or limitations.
 
 Screenshots are supporting evidence, not a substitute for source review or repeatable tests.
+
+
+## Workflow evidence indexes
+
+- [MRS Platform Tech — Full Bot Hub & Monitor](./n8n/mrs-platform-tech-bot-hub/README.md) — screenshot descriptions, proposed filenames, and supplied video/social references. The image binaries are not yet stored in GitHub.
