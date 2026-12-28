@@ -67,3 +67,11 @@ A repository appearing here does not mean it has passed source-code review or ha
 - [Protected and excluded repository boundaries](./protected/README.md)
 
 Each candidate folder records the original source and what remains to be reviewed. Candidate pages do not mean code has been migrated or the project has passed a complete audit.
+
+
+## Source-reviewed project case studies
+
+- [TaskFlow CLI — source review and improvement notes](./candidates/taskflow-cli/README.md)
+- [Tech Stack Recommender — source review and improvement notes](./candidates/tech-stack-recommender/README.md)
+
+These two repositories have received a deeper static review of their core modules and tests. Local test execution is still pending.
