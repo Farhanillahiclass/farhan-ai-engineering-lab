@@ -1,26 +1,27 @@
 # RSS Lead Monitor V6 — Security Hardening Patch Plan
 
 **Source reviewed:** `RSS Lead Monitor & Telegram Bot Hub (6).json` from the supplied workflow-library ZIP.  
-**Status:** Patch guidance only. The original export has not been modified or published, and this patch has not been run in n8n.
+**Static structure:** 86 total nodes: 56 functional nodes and 30 sticky notes.  
+**Status:** Patch guidance only. The original export has not been modified or published, and no patch has been run in n8n.
 
 ## 1. Fail closed when the webhook token is missing
 
-The current guard uses:
+The **Webhook Security & Idempotency Guard** currently calculates:
 
 ```js
 const authOk = !requiredToken || providedToken === requiredToken;
 ```
 
-This accepts every request if `SYSTEM_WEBHOOK_TOKEN` is unset or empty.
+This accepts requests when `SYSTEM_WEBHOOK_TOKEN` is unset or empty.
 
-Replace it with:
+Use a fail-closed check instead:
 
 ```js
 const requiredToken = String($vars?.SYSTEM_WEBHOOK_TOKEN || "").trim();
 const providedToken = String(
   headers["x-webhook-token"] || headers["authorization"] || ""
 )
-  .replace(/^Bearer\\s+/i, "")
+  .replace(/^Bearer\s+/i, "")
   .trim();
 
 const authOk =
@@ -29,46 +30,75 @@ const authOk =
   providedToken === requiredToken;
 ```
 
-Keep the existing `Auth Valid?` IF node connected so a false result follows the unauthorized response path. Configure a long, randomly generated secret in n8n Variables before enabling the webhook. Never put the secret in the workflow JSON, URL, README, or screenshots.
+Keep the **Auth Valid?** IF node connected so false results go to **Respond Unauthorized**. Configure a long, randomly generated secret in n8n Variables. Never put it in workflow JSON, URLs, README files, or screenshots.
 
-## 2. Remove caller-controlled callback URLs
+## 2. Remove caller-controlled callback URLs and the public fallback
 
-The current HTTP Request URL expression accepts `$json.payload.callback_url`, which lets a caller influence where the workflow sends a request.
+The **Dispatch External Automation** node currently resolves its URL in this order:
+- `$json.payload.callback_url`
+- `$vars.AUTOMATION_WEBHOOK_URL`
+- a public HTTP test endpoint fallback
 
-Replace the URL expression in **Dispatch External Automation** with:
+The incoming payload must not control the destination, and a production workflow should not silently fall back to a public test endpoint.
+
+Replace the URL expression with:
 
 ```text
 ={{ $vars.AUTOMATION_WEBHOOK_URL }}
 ```
 
-Do not accept a callback URL from the incoming webhook body. Configure the destination as an administrator-controlled n8n variable. Before enabling this node, verify that the configured URL is HTTPS and points to a destination explicitly approved by the workflow owner. For stronger protection, enforce an exact hostname allow-list at the workflow or network egress layer. If the destination is missing or not approved, stop the dispatch rather than falling back to a caller-supplied URL.
+Add a validation step before dispatch. Require a non-empty HTTPS URL and an exact approved hostname. If validation fails, stop and return a controlled configuration error. For stronger protection, enforce an egress allow-list outside the workflow too. Do not rely on a string-prefix check for hostname validation.
 
-## 3. Enforce idempotency (not just generate a key)
+## 3. Enforce idempotency rather than merely carrying a key
 
-The current guard creates a request ID when no idempotency key is supplied, then passes the value downstream. Passing a key alone does not prevent duplicate actions.
+The guard currently creates a random request ID when the caller does not supply an idempotency key:
 
-Recommended flow before any side-effecting dispatch:
+```js
+idempotency_key: idempotencyKey || requestId
+```
 
-1. Require a caller-supplied `x-idempotency-key` (or `body.idempotency_key`) for commands that trigger external actions.
+This makes every keyless retry look new. The key is carried downstream, but the inspected guard does not reserve it or check for an existing completed/in-progress request.
+
+Recommended flow before any side effect:
+1. Require a caller-supplied `x-idempotency-key` or `body.idempotency_key` for actions that dispatch external work.
 2. Reject an empty key.
-3. Atomically reserve the key in a persistent n8n Data Table or another store with a unique constraint.
-4. If the key already exists, return the previously stored result or a duplicate response; do not dispatch again.
-5. Store the final status/result after dispatch.
-6. Define a retention period and cleanup policy.
+3. Atomically reserve the key in persistent storage with a uniqueness guarantee.
+4. Return a duplicate/in-progress response when the key already exists; do not dispatch again.
+5. Persist the final status and result.
+6. Define retention and cleanup rules.
 
-Do not implement this as a simple read-then-write sequence unless the backing store guarantees atomic uniqueness; concurrent duplicate requests can otherwise pass together.
+A non-atomic read-then-write sequence is insufficient because concurrent duplicates can both pass.
 
-## 4. Safe validation checklist
+## 4. The current bot rate-limit node is not a real rate limiter
 
-- [ ] Missing `SYSTEM_WEBHOOK_TOKEN` causes an unauthorized response.
-- [ ] Wrong token causes an unauthorized response.
-- [ ] Correct token allows only the intended command path.
+The **Bot Rate-Limit & Session Guard** computes a status using the time difference between `requestedAt` and the current time. The inspected code does not maintain request counters or persist a per-user bucket. Its `ALLOWED` / `DEBOUNCED_CHECK` label should not be described as enforcing a five- or fifteen-second rate limit.
+
+Implement a persistent per-user/per-action counter or token bucket with atomic updates, explicit expiry, and a clear rejection route. Until then, document this node as a timestamp-skew/debounce check only.
+
+## 5. Dead-letter replay needs an operational safety gate
+
+The workflow builds a replay queue payload and calculates exponential backoff, but the inspected code alone does not establish durable queue storage, a scheduler, retry limits, or a safe replay approval gate.
+
+Before enabling replay:
+- persist dead-letter records;
+- cap retry attempts and move exhausted items to a terminal state;
+- verify that replay cannot bypass authentication, idempotency, or destination allow-list checks;
+- prevent replay of sensitive payloads into logs or Telegram messages;
+- require an operator-controlled replay action for high-impact operations.
+
+## 6. Validation checklist
+
+- [ ] Missing `SYSTEM_WEBHOOK_TOKEN` is rejected.
+- [ ] Wrong token is rejected.
+- [ ] Correct token reaches only the intended command path.
 - [ ] Caller-supplied `callback_url` is ignored.
-- [ ] Missing or unapproved `AUTOMATION_WEBHOOK_URL` prevents dispatch.
-- [ ] Repeated idempotency key does not repeat side effects, including concurrent requests.
-- [ ] No secrets or private URLs appear in exported JSON, execution screenshots, or documentation.
-- [ ] Test with a non-production destination and dummy payloads first.
+- [ ] Missing, non-HTTPS, or unapproved `AUTOMATION_WEBHOOK_URL` prevents dispatch.
+- [ ] Repeated and concurrent idempotency keys do not repeat side effects.
+- [ ] Bot rate limits are enforced by persistent state, not only timestamp comparison.
+- [ ] Dead-letter replay has persistence, bounded retries, and security checks.
+- [ ] No credentials, personal identifiers, or private destination URLs appear in exports or screenshots.
+- [ ] Test with dummy data and a non-production destination first.
 
 ## Important
 
-This is a static review and patch plan, not runtime validation. Do not label V6 secure, tested, or production-ready until the patched workflow has been imported and these checks have passed in a safe test environment.
+This is a static review and patch plan, not runtime validation. Do not label V6 secure, tested, or production-ready until the patched workflow has been imported and the checks above have passed in a safe test environment. The source JSON in the supplied archive remains unchanged.
