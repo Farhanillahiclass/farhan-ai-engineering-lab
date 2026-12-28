@@ -1,5 +1,12 @@
 # Gyrus AI Agent
 
+
+## Visual gallery
+
+<p align="center"><img src="../../assets/covers/gyrus-ai-agent.svg" alt="gyrus-ai-agent project cover" width="100%"></p>
+<p align="center"><img src="../../assets/diagrams/gyrus-ai-agent-architecture.svg" alt="gyrus-ai-agent architecture diagram" width="100%"></p>
+<p align="center"><img src="../../assets/diagrams/gyrus-ai-agent-capabilities.svg" alt="gyrus-ai-agent capability cards" width="100%"></p>
+
 <p align="center"><img src="../../assets/covers/gyrus-ai-agent.svg" alt="Gyrus AI Agent visual" width="100%"></p>
 
 
@@ -37,3 +44,14 @@ This is a showcase-only project in the consolidated portfolio. Its complete sour
 - [ ] Link verified demo videos and release artifacts.
 
 The project is user-confirmed as workable and tested. The checklist above tracks independent portfolio re-verification; no new test execution is claimed by this documentation update.
+
+
+## ⭐ Support & follow
+
+- [Star the original project](https://github.com/Farhanillahiclass/gyrus-ai-agent/stargazers)
+- [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

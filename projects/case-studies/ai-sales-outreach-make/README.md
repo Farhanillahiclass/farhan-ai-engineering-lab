@@ -1,5 +1,12 @@
 # AI Sales Outreach Agent — Make.com
 
+
+## Visual gallery
+
+<p align="center"><img src="../../assets/covers/AI-Sales-Outreach-Agent-Make.svg" alt="ai-sales-outreach-make project cover" width="100%"></p>
+<p align="center"><img src="../../source/AI-Sales-Outreach-Agent-Make/portfolio-visuals/architecture.svg" alt="ai-sales-outreach-make architecture diagram" width="100%"></p>
+<p align="center"><img src="../../source/AI-Sales-Outreach-Agent-Make/portfolio-visuals/project-cards.svg" alt="ai-sales-outreach-make capability cards" width="100%"></p>
+
 <p align="center"><img src="../../assets/covers/AI-Sales-Outreach-Agent-Make.svg" alt="ai-sales-outreach-make project visual" width="100%"></p>
 
 
@@ -90,3 +97,14 @@ Check the **LICENSE** file in the downloaded source repository before reuse or r
 ---
 
 [Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
+
+
+## ⭐ Support & follow
+
+- [Star the original project](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/stargazers)
+- [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
