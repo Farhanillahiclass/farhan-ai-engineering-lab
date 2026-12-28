@@ -3,7 +3,7 @@
 <p align="center"><strong>Python learning assistant with Streamlit and command-line interfaces, using a local topic knowledge base to return beginner-friendly explanations, examples and code snippets.</strong></p>
 
 <p align="center">
-<a href="https://github.com/Farhanillahiclass/simple_ai_chatbot/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
+<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download project ZIP"></a>
 <a href="https://github.com/Farhanillahiclass/simple_ai_chatbot"><img src="https://img.shields.io/badge/View-Source%20Repository-181717?style=for-the-badge&logo=github" alt="View source repository"></a>
 </p>
 
@@ -33,9 +33,9 @@ Project-specific screenshots will be embedded after existing captures are checke
 
 ## Individual project download
 
-Use the **Download Project ZIP** badge above to download only this project's original GitHub repository. It does not download the full portfolio repository.
+Use the **Download Project ZIP** badge above to download this project's prepared ZIP bundle from the portfolio repository.
 
-- [Download this project only — ZIP](https://github.com/Farhanillahiclass/simple_ai_chatbot/archive/refs/heads/main.zip)
+- [Download this project only — ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip)
 - [Browse source repository](https://github.com/Farhanillahiclass/simple_ai_chatbot)
 - [Read the original project documentation](https://github.com/Farhanillahiclass/simple_ai_chatbot#readme)
 
@@ -79,7 +79,7 @@ Check the **LICENSE** file in the downloaded source repository before reuse or r
 
 ## Project status
 
-- [x] Individual source repository and ZIP download link identified.
+- [x] Portfolio project ZIP bundle link configured.
 - [x] Project-specific overview and usage guidance documented.
 - [ ] Verified screenshots published in this portfolio.
 - [ ] Clean-environment runtime verification recorded.
