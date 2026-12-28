@@ -1,40 +1,50 @@
-# n8n Automation Portfolio
+# n8n Workflow Portfolio
 
-This directory is the n8n automation portfolio. Each selected workflow has its own project folder with a README, setup guide, and screenshot-evidence instructions. Archive-only variants and helper flows have separate decision records.
+A curated collection of n8n automation projects. Each workflow has its own documentation page and an individual JSON download link. Download only the workflow you want, then import it into your own n8n workspace.
 
-## Featured workflow projects
+<p align="center"><a href="https://app.n8n.cloud/register"><img src="https://img.shields.io/badge/Create%20or%20Open-n8n%20Cloud-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Open n8n Cloud"></a></p>
 
-| Project | Documentation |
-|---|---|
-| RSS Lead Monitor & Telegram Bot Hub | [Open project](./projects/rss-lead-monitor-telegram-bot-hub/) |
-| AI Content Publishing & Approval | [Open project](./projects/ai-content-publishing-approval/) |
-| CRM Weekly Sales Intelligence | [Open project](./projects/crm-weekly-sales-intelligence/) |
-| MRS Platform Tech Bot Hub | [Open project](./projects/mrs-platform-tech-bot-hub/) |
-| Palestine History Daily Publisher | [Open project](./projects/palestine-history-daily-publisher/) |
-| Autonomous Outreach Intelligence | [Open project](./projects/autonomous-outreach-intelligence/) |
-| Building Materials Store Management | [Open project](./projects/building-materials-store-management/) |
-| CV Job Hunter V2 | [Open project](./projects/cv-job-hunter-v2/) |
-| MRS Live Student Lead Generation | [Open project](./projects/mrs-live-student-lead-generation/) |
-| B2B Lead Enrichment Engine | [Open project](./projects/b2b-lead-enrichment-engine/) |
-| MRS Multi-Platform AI Campaign Publisher | [Open project](./projects/mrs-multiplatform-ai-campaign-publisher/) |
-| Website Uptime Monitor | [Open project](./projects/website-uptime-monitor-telegram-alerts/) |
-| Next Apply — Native Telegram | [Open project](./projects/next-apply-native-telegram-engine/) |
-| UK Hotel Groups Enrichment | [Open project](./projects/uk-hotel-groups-enrichment/) |
-| Daily Evening Slack Digest | [Open project](./projects/daily-evening-slack-digest/) |
-| YouTube Feed Publisher | [Open project](./projects/youtube-feed-publisher/) |
-| Healthcare Provider Matching | [Open project](./projects/healthcare-provider-matching/) |
+## Workflow library
 
-## Archive-only records
+| Workflow | Documentation | Individual JSON | n8n workspace |
+|---|---|---|---|
+| RSS Lead Monitor & Telegram Bot Hub | [Project guide](./rss-lead-monitor-telegram-bot-hub/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/rss-lead-monitor-telegram-bot-hub/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| AI Content Publishing & Approval | [Project guide](./ai-content-publishing-approval/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/ai-content-publishing-approval/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| CRM Weekly Sales Intelligence | [Project guide](./crm-weekly-sales-intelligence/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/crm-weekly-sales-intelligence/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| MRS Platform Tech Bot Hub | [Project guide](./mrs-platform-tech-bot-hub/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/mrs-platform-tech-bot-hub/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| Palestine History Daily Publisher | [Project guide](./palestine-history-daily-publisher/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/palestine-history-daily-publisher/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| Autonomous Outreach Intelligence | [Project guide](./autonomous-outreach-intelligence/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/autonomous-outreach-intelligence/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| Building Materials Store Management | [Project guide](./building-materials-store-management/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/building-materials-store-management/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| CV Job Hunter V2 | [Project guide](./cv-job-hunter-v2/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/cv-job-hunter-v2/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| MRS Live Student Lead Generation | [Project guide](./mrs-live-student-lead-generation/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/mrs-live-student-lead-generation/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| B2B Lead Enrichment Engine | [Project guide](./b2b-lead-enrichment-engine/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/b2b-lead-enrichment-engine/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| MRS Multi-Platform AI Campaign Publisher | [Project guide](./mrs-multiplatform-ai-campaign-publisher/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/mrs-multiplatform-ai-campaign-publisher/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| Website Uptime Monitor | [Project guide](./website-uptime-monitor-telegram-alerts/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/website-uptime-monitor-telegram-alerts/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| Next Apply — Native Telegram | [Project guide](./next-apply-native-telegram-engine/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/next-apply-native-telegram-engine/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| UK Hotel Groups Enrichment | [Project guide](./uk-hotel-groups-enrichment/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/uk-hotel-groups-enrichment/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| Daily Evening Slack Digest | [Project guide](./daily-evening-slack-digest/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/daily-evening-slack-digest/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| YouTube Feed Publisher | [Project guide](./youtube-feed-publisher/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/youtube-feed-publisher/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
+| Healthcare Provider Matching | [Project guide](./healthcare-provider-matching/README.md) | [Download JSON](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/healthcare-provider-matching/workflow.json?raw=1) | [Open n8n](https://app.n8n.cloud/register) |
 
-See [archive decisions](./archive/) for duplicate versions, helper workflows, small utilities, and empty exports. They are documented so the original inventory is traceable without presenting every export as a separate portfolio project.
+## Import a workflow
 
-## Reviews and security
+1. Select the workflow you want and press **Download JSON**.
+2. Open [n8n Cloud](https://app.n8n.cloud/register) and create or sign in to your account.
+3. Create a workflow and use the n8n import-from-file option.
+4. Review nodes, expressions, URLs and configuration before enabling anything.
+5. Connect your own credentials through n8n Credentials. Never paste secrets into public workflow JSON.
+6. Test in a separate workspace using synthetic data before activation.
+
+A downloaded JSON file does not include your private credentials and does not mean the workflow is already running.
+
+## Archive, reviews and security
 
 - [Curated selection and duplicate decisions](../portfolio/selected-workflows.md)
-- [Consolidated backup release-readiness audit](./audits/consolidated-backup-release-readiness.md)
+- [Consolidated backup and release-readiness audit](./audits/consolidated-backup-release-readiness.md)
 - [RSS V6 hardening checklist](./security/rss-lead-monitor-v6-hardening.md)
 - [Workflow-specific static reviews](./reviews/)
+- [Archive-only variants and helper flows](../archive/)
 
-## Publishing policy
+## Evidence and validation
 
-The source archives are not modified. Credential bindings and private account configuration must not be published. A README or static JSON parse does not prove a workflow runs. Importable exports should be added only after a final secret/PII scan, configuration review, isolated n8n import, and evidence capture. Current project pages are documentation packages; they do not claim runtime certification.
+A JSON file passing a parser or importing into the canvas does not prove successful execution. Execution claims require a corresponding test in an isolated workspace and safe evidence. Protect API keys, bot tokens, OAuth data, private chat IDs, personal email addresses, client sheet IDs, private webhook URLs and customer records.
