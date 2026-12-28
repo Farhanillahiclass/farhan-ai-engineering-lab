@@ -23,3 +23,10 @@
 | YouTube Feed Publisher (8 nodes) | [Download](./youtube-feed-publisher.zip) | [Guide](../../automation/n8n/projects/youtube-feed-publisher/README.md) |
 
 [Back to workflow cards](../../automation/n8n/projects/README.md) · [Back to portfolio](../../README.md)
+
+
+## Support & follow
+
+[⭐ Star the automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers) · [Follow Farhan](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+
+The individual workflow documentation contains integration logos, node summaries and static architecture visuals. ZIP archives are downloadable exports; importing and configuring credentials is a separate step.

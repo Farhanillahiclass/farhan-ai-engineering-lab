@@ -1,5 +1,7 @@
 # Muhammad Farhan — AI Engineering Portfolio
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=Star%20this%20portfolio" alt="Star this portfolio"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a> <a href="https://www.linkedin.com/in/muhammadfarhanmrs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a> <a href="https://www.youtube.com/@FarhanMRSDeveloper"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube" alt="YouTube"></a></p>
+
 <p align="center"><img src="./assets/portfolio-hero.svg" alt="Muhammad Farhan AI Engineering Portfolio banner" width="100%"></p>
 
 <p align="center"><strong>AI/ML Student · n8n Workflow Automation Engineer · Junior Researcher &amp; Team Member</strong></p>
@@ -194,3 +196,14 @@ I am building practical skills in AI/ML, Python, workflow automation and backend
 ---
 
 *This repository is a project showcase and documentation hub. Individual source repositories remain canonical unless a project is explicitly marked as copied into the portfolio source archive.*
+
+
+## ⭐ Support & follow
+
+If you find this portfolio useful, please [star the repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers), [follow on GitHub](https://github.com/Farhanillahiclass), share the projects, or leave constructive feedback through [Issues](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/issues).
+
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
+- [PyPI — ILLI AI](https://pypi.org/project/illi-ai-professional/)

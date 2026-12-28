@@ -50,3 +50,21 @@ Static review is not runtime certification.
 
 Configure credentials securely in your n8n instance.
 <!-- N8N-ZIP-DOWNLOADS-END -->
+
+
+## n8n platform & integration logos
+
+<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Slack-27364b?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/SerpAPI-27364b?style=for-the-badge&logo=serpapi&logoColor=white" alt="SerpAPI"></a>
+
+These logos identify the automation platform and external services represented in the exported workflow. The workflow JSON remains the source of truth for the actual node configuration.
+
+## Core n8n nodes
+
+`Schedule Trigger` · `HTTP Request` · `Merge` · `Code` · `Slack`
+
+## ⭐ Support & follow
+
+- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
+- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
