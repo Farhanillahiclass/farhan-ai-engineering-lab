@@ -1,9 +1,7 @@
-# FlowForge-AI
+# Case study moved: flowforge-ai
 
-n8n workflow automation project.
+This page is retained as a compatibility link so older bookmarks and repository links continue to work.
 
-- Original repository: https://github.com/Farhanillahiclass/FlowForge-AI
+**The canonical project case study has moved:** [Open flowforge-ai case study](../../case-studies/flowforge-ai/README.md).
 
-**Status:** Candidate only. The user asked to leave FlowForge review aside during the current Drive/backup curation. No FlowForge workflow is being copied or published in this phase.
-
-Before promotion, review canonical exports, licensing, credentials, account identifiers, workflow structure, setup notes and isolated execution evidence. The original repository remains unchanged.
+The project source bundles remain organized under the [source directory](../../source/). This compatibility page does not change project ownership or source-code attribution.

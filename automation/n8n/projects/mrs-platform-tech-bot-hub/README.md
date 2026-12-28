@@ -10,6 +10,12 @@
 </tr>
 </table>
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="MRS Platform Tech — Full Bot Hub &amp; Monitor workflow architecture generated from exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>

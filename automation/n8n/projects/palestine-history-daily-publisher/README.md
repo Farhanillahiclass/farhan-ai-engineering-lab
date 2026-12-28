@@ -10,6 +10,12 @@
 <p align="center"><a href="https://youtu.be/td_Mdv8ZgPw"><img src="https://img.youtube.com/vi/td_Mdv8ZgPw/hqdefault.jpg" alt="▶ Watch Palestine History Daily Publisher demo" width="640"></a></p>
 <p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="Palestine History Daily Post workflow architecture generated from exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>

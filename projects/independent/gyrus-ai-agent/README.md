@@ -1,5 +1,8 @@
 # Gyrus AI Agent
 
+<p align="center"><img src="../../assets/covers/gyrus-ai-agent.svg" alt="Gyrus AI Agent visual" width="100%"></p>
+
+
 Independent AI agent project.
 
 - Original repository: https://github.com/Farhanillahiclass/gyrus-ai-agent

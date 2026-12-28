@@ -1,163 +1,33 @@
 # n8n Workflow Portfolio
 
-A curated collection of n8n automation projects. Each workflow has its own documentation page and an individual JSON download link. Download only the workflow you want, then import it into your own n8n workspace.
+<p align="center"><strong>17 selected automation workflows · individual exports · generated architecture maps</strong></p>
 
-<p align="center"><a href="https://app.n8n.cloud/register"><img src="https://img.shields.io/badge/Create%20or%20Open-n8n%20Cloud-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Open n8n Cloud"></a></p>
+Each card has its own visual cover and links to the full workflow architecture diagram, documentation, JSON export and ZIP package. The diagrams are generated from the exported workflow node names and connections; they are static documentation, not proof of a live execution.
 
-## Workflow library
+<p align="center"><a href="https://app.n8n.cloud/register"><img src="https://img.shields.io/badge/Open-n8n%20Cloud-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Open n8n Cloud"></a></p>
+
+## Workflow cards
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<h3>RSS Lead Monitor &amp; Telegram Bot Hub</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./rss-lead-monitor-telegram-bot-hub/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/rss-lead-monitor-telegram-bot-hub/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/rss-lead-monitor-telegram-bot-hub.zip">Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>AI Content Publishing &amp; Approval</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./ai-content-publishing-approval/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/ai-content-publishing-approval/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/ai-content-publishing-approval.zip">Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>CRM Weekly Sales Intelligence</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./crm-weekly-sales-intelligence/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/crm-weekly-sales-intelligence/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/crm-weekly-sales-intelligence.zip">Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>MRS Platform Tech Bot Hub</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./mrs-platform-tech-bot-hub/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/mrs-platform-tech-bot-hub/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/mrs-platform-tech-bot-hub.zip">Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Palestine History Daily Publisher</h3>
-<a href="https://youtu.be/td_Mdv8ZgPw"><img src="https://img.youtube.com/vi/td_Mdv8ZgPw/hqdefault.jpg" alt="▶ Watch palestine-history-daily-publisher demo" width="100%"></a>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./palestine-history-daily-publisher/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/palestine-history-daily-publisher/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/palestine-history-daily-publisher.zip">Download ZIP</a> · <a href="https://youtu.be/td_Mdv8ZgPw">▶ Watch demo</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>Autonomous Outreach Intelligence</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./autonomous-outreach-intelligence/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/autonomous-outreach-intelligence/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/autonomous-outreach-intelligence.zip">Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Building Materials Store Management</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./building-materials-store-management/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/building-materials-store-management/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/building-materials-store-management.zip">Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>CV Job Hunter V2</h3>
-<a href="https://youtu.be/QWFjVAurx3o"><img src="https://img.youtube.com/vi/QWFjVAurx3o/hqdefault.jpg" alt="▶ Watch cv-job-hunter-v2 demo" width="100%"></a>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./cv-job-hunter-v2/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/cv-job-hunter-v2/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/cv-job-hunter-v2.zip">Download ZIP</a> · <a href="https://youtu.be/QWFjVAurx3o">▶ Watch demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>MRS Live Student Lead Generation</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./mrs-live-student-lead-generation/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/mrs-live-student-lead-generation/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/mrs-live-student-lead-generation.zip">Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>B2B Lead Enrichment Engine</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./b2b-lead-enrichment-engine/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/b2b-lead-enrichment-engine/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/b2b-lead-enrichment-engine.zip">Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>MRS Multi-Platform AI Campaign Publisher</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./mrs-multiplatform-ai-campaign-publisher/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/mrs-multiplatform-ai-campaign-publisher/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/mrs-multiplatform-ai-campaign-publisher.zip">Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>Website Uptime Monitor</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./website-uptime-monitor-telegram-alerts/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/website-uptime-monitor-telegram-alerts/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/website-uptime-monitor-telegram-alerts.zip">Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Next Apply — Native Telegram</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./next-apply-native-telegram-engine/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/next-apply-native-telegram-engine/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/next-apply-native-telegram-engine.zip">Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>Daily Evening Slack Digest</h3>
-<a href="https://youtu.be/HcXO7-SIWKY"><img src="https://img.youtube.com/vi/HcXO7-SIWKY/hqdefault.jpg" alt="▶ Watch daily-evening-slack-digest demo" width="100%"></a>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./daily-evening-slack-digest/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/daily-evening-slack-digest/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/daily-evening-slack-digest.zip">Download ZIP</a> · <a href="https://youtu.be/HcXO7-SIWKY">▶ Watch demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>YouTube Feed Publisher</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./youtube-feed-publisher/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/youtube-feed-publisher/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/youtube-feed-publisher.zip">Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>Healthcare Provider Matching</h3>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./healthcare-provider-matching/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/healthcare-provider-matching/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/healthcare-provider-matching.zip">Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>AI Lead Research &amp; Outreach</h3>
-<a href="https://youtu.be/lsFmZfiaqXo"><img src="https://img.youtube.com/vi/lsFmZfiaqXo/hqdefault.jpg" alt="▶ Watch ai-lead-research-outreach demo" width="100%"></a>
-<p>Selected n8n workflow · Individual export and setup guide.</p>
-<p><a href="./ai-lead-research-outreach/README.md">Project guide</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/ai-lead-research-outreach/workflow.json?raw=1">Download JSON</a> · <a href="../../../downloads/n8n-workflows/ai-lead-research-outreach.zip">Download ZIP</a> · <a href="https://youtu.be/lsFmZfiaqXo">▶ Watch demo</a></p>
-</td>
-<td width="50%" valign="top"></td>
-</tr>
+<tr><td width="50%" valign="top"><h3>AI Content Publishing &amp; Approval</h3><a href="./ai-content-publishing-approval/workflow-architecture.svg"><img src="./ai-content-publishing-approval/workflow-card.svg" alt="AI Content Publishing &amp; Approval n8n workflow card" width="100%"></a><p>Content operations · approval workflow</p><p><sub>22 exported nodes</sub></p><p><a href="./ai-content-publishing-approval/README.md">Workflow guide</a> · <a href="./ai-content-publishing-approval/workflow-architecture.svg">Architecture map</a> · <a href="./ai-content-publishing-approval/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/ai-content-publishing-approval.zip">ZIP</a></p></td><td width="50%" valign="top"><h3>AI Lead Research &amp; Outreach</h3><a href="./ai-lead-research-outreach/workflow-architecture.svg"><img src="./ai-lead-research-outreach/workflow-card.svg" alt="AI Lead Research &amp; Outreach n8n workflow card" width="100%"></a><p>Lead discovery · research · approved outreach</p><p><sub>71 exported nodes</sub></p><p><a href="./ai-lead-research-outreach/README.md">Workflow guide</a> · <a href="./ai-lead-research-outreach/workflow-architecture.svg">Architecture map</a> · <a href="./ai-lead-research-outreach/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/ai-lead-research-outreach.zip">ZIP</a></p></td></tr>
+<tr><td width="50%" valign="top"><h3>Autonomous Outreach Intelligence</h3><a href="./autonomous-outreach-intelligence/workflow-architecture.svg"><img src="./autonomous-outreach-intelligence/workflow-card.svg" alt="Autonomous Outreach Intelligence n8n workflow card" width="100%"></a><p>Campaign orchestration · outreach intelligence</p><p><sub>40 exported nodes</sub></p><p><a href="./autonomous-outreach-intelligence/README.md">Workflow guide</a> · <a href="./autonomous-outreach-intelligence/workflow-architecture.svg">Architecture map</a> · <a href="./autonomous-outreach-intelligence/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/autonomous-outreach-intelligence.zip">ZIP</a></p></td><td width="50%" valign="top"><h3>B2B Lead Enrichment Engine</h3><a href="./b2b-lead-enrichment-engine/workflow-architecture.svg"><img src="./b2b-lead-enrichment-engine/workflow-card.svg" alt="B2B Lead Enrichment Engine n8n workflow card" width="100%"></a><p>B2B enrichment · async research pipeline</p><p><sub>23 exported nodes</sub></p><p><a href="./b2b-lead-enrichment-engine/README.md">Workflow guide</a> · <a href="./b2b-lead-enrichment-engine/workflow-architecture.svg">Architecture map</a> · <a href="./b2b-lead-enrichment-engine/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/b2b-lead-enrichment-engine.zip">ZIP</a></p></td></tr>
+<tr><td width="50%" valign="top"><h3>Building Materials Store Management</h3><a href="./building-materials-store-management/workflow-architecture.svg"><img src="./building-materials-store-management/workflow-card.svg" alt="Building Materials Store Management n8n workflow card" width="100%"></a><p>Inventory · store operations · automation</p><p><sub>42 exported nodes</sub></p><p><a href="./building-materials-store-management/README.md">Workflow guide</a> · <a href="./building-materials-store-management/workflow-architecture.svg">Architecture map</a> · <a href="./building-materials-store-management/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/building-materials-store-management.zip">ZIP</a></p></td><td width="50%" valign="top"><h3>CRM Weekly Sales Intelligence</h3><a href="./crm-weekly-sales-intelligence/workflow-architecture.svg"><img src="./crm-weekly-sales-intelligence/workflow-card.svg" alt="CRM Weekly Sales Intelligence n8n workflow card" width="100%"></a><p>CRM reporting · weekly sales digest</p><p><sub>20 exported nodes</sub></p><p><a href="./crm-weekly-sales-intelligence/README.md">Workflow guide</a> · <a href="./crm-weekly-sales-intelligence/workflow-architecture.svg">Architecture map</a> · <a href="./crm-weekly-sales-intelligence/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/crm-weekly-sales-intelligence.zip">ZIP</a></p></td></tr>
+<tr><td width="50%" valign="top"><h3>CV Job Hunter V2</h3><a href="./cv-job-hunter-v2/workflow-architecture.svg"><img src="./cv-job-hunter-v2/workflow-card.svg" alt="CV Job Hunter V2 n8n workflow card" width="100%"></a><p>Job discovery · CV matching · Telegram</p><p><sub>30 exported nodes</sub></p><p><a href="./cv-job-hunter-v2/README.md">Workflow guide</a> · <a href="./cv-job-hunter-v2/workflow-architecture.svg">Architecture map</a> · <a href="./cv-job-hunter-v2/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/cv-job-hunter-v2.zip">ZIP</a></p></td><td width="50%" valign="top"><h3>Daily Evening Slack Digest</h3><a href="./daily-evening-slack-digest/workflow-architecture.svg"><img src="./daily-evening-slack-digest/workflow-card.svg" alt="Daily Evening Slack Digest n8n workflow card" width="100%"></a><p>Scheduled collection · formatted Slack digest</p><p><sub>6 exported nodes</sub></p><p><a href="./daily-evening-slack-digest/README.md">Workflow guide</a> · <a href="./daily-evening-slack-digest/workflow-architecture.svg">Architecture map</a> · <a href="./daily-evening-slack-digest/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/daily-evening-slack-digest.zip">ZIP</a></p></td></tr>
+<tr><td width="50%" valign="top"><h3>Healthcare Provider Matching</h3><a href="./healthcare-provider-matching/workflow-architecture.svg"><img src="./healthcare-provider-matching/workflow-card.svg" alt="Healthcare Provider Matching n8n workflow card" width="100%"></a><p>Provider matching · ranking workflow</p><p><sub>16 exported nodes</sub></p><p><a href="./healthcare-provider-matching/README.md">Workflow guide</a> · <a href="./healthcare-provider-matching/workflow-architecture.svg">Architecture map</a> · <a href="./healthcare-provider-matching/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/healthcare-provider-matching.zip">ZIP</a></p></td><td width="50%" valign="top"><h3>MRS Live Student Lead Generation</h3><a href="./mrs-live-student-lead-generation/workflow-architecture.svg"><img src="./mrs-live-student-lead-generation/workflow-card.svg" alt="MRS Live Student Lead Generation n8n workflow card" width="100%"></a><p>Student leads · outreach coordination</p><p><sub>25 exported nodes</sub></p><p><a href="./mrs-live-student-lead-generation/README.md">Workflow guide</a> · <a href="./mrs-live-student-lead-generation/workflow-architecture.svg">Architecture map</a> · <a href="./mrs-live-student-lead-generation/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/mrs-live-student-lead-generation.zip">ZIP</a></p></td></tr>
+<tr><td width="50%" valign="top"><h3>MRS Multi-Platform AI Campaign Publisher</h3><a href="./mrs-multiplatform-ai-campaign-publisher/workflow-architecture.svg"><img src="./mrs-multiplatform-ai-campaign-publisher/workflow-card.svg" alt="MRS Multi-Platform AI Campaign Publisher n8n workflow card" width="100%"></a><p>AI-assisted campaigns · multi-platform publishing</p><p><sub>19 exported nodes</sub></p><p><a href="./mrs-multiplatform-ai-campaign-publisher/README.md">Workflow guide</a> · <a href="./mrs-multiplatform-ai-campaign-publisher/workflow-architecture.svg">Architecture map</a> · <a href="./mrs-multiplatform-ai-campaign-publisher/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/mrs-multiplatform-ai-campaign-publisher.zip">ZIP</a></p></td><td width="50%" valign="top"><h3>MRS Platform Tech Bot Hub</h3><a href="./mrs-platform-tech-bot-hub/workflow-architecture.svg"><img src="./mrs-platform-tech-bot-hub/workflow-card.svg" alt="MRS Platform Tech Bot Hub n8n workflow card" width="100%"></a><p>Telegram bot hub · monitoring and callbacks</p><p><sub>18 exported nodes</sub></p><p><a href="./mrs-platform-tech-bot-hub/README.md">Workflow guide</a> · <a href="./mrs-platform-tech-bot-hub/workflow-architecture.svg">Architecture map</a> · <a href="./mrs-platform-tech-bot-hub/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/mrs-platform-tech-bot-hub.zip">ZIP</a></p></td></tr>
+<tr><td width="50%" valign="top"><h3>Next Apply Native Telegram Engine</h3><a href="./next-apply-native-telegram-engine/workflow-architecture.svg"><img src="./next-apply-native-telegram-engine/workflow-card.svg" alt="Next Apply Native Telegram Engine n8n workflow card" width="100%"></a><p>Telegram-native application workflow</p><p><sub>17 exported nodes</sub></p><p><a href="./next-apply-native-telegram-engine/README.md">Workflow guide</a> · <a href="./next-apply-native-telegram-engine/workflow-architecture.svg">Architecture map</a> · <a href="./next-apply-native-telegram-engine/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/next-apply-native-telegram-engine.zip">ZIP</a></p></td><td width="50%" valign="top"><h3>Palestine History Daily Publisher</h3><a href="./palestine-history-daily-publisher/workflow-architecture.svg"><img src="./palestine-history-daily-publisher/workflow-card.svg" alt="Palestine History Daily Publisher n8n workflow card" width="100%"></a><p>Research publishing · scheduled content</p><p><sub>19 exported nodes</sub></p><p><a href="./palestine-history-daily-publisher/README.md">Workflow guide</a> · <a href="./palestine-history-daily-publisher/workflow-architecture.svg">Architecture map</a> · <a href="./palestine-history-daily-publisher/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/palestine-history-daily-publisher.zip">ZIP</a></p></td></tr>
+<tr><td width="50%" valign="top"><h3>RSS Lead Monitor &amp; Telegram Bot Hub</h3><a href="./rss-lead-monitor-telegram-bot-hub/workflow-architecture.svg"><img src="./rss-lead-monitor-telegram-bot-hub/workflow-card.svg" alt="RSS Lead Monitor &amp; Telegram Bot Hub n8n workflow card" width="100%"></a><p>RSS monitoring · lead routing · Telegram hub</p><p><sub>86 exported nodes</sub></p><p><a href="./rss-lead-monitor-telegram-bot-hub/README.md">Workflow guide</a> · <a href="./rss-lead-monitor-telegram-bot-hub/workflow-architecture.svg">Architecture map</a> · <a href="./rss-lead-monitor-telegram-bot-hub/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/rss-lead-monitor-telegram-bot-hub.zip">ZIP</a></p></td><td width="50%" valign="top"><h3>Website Uptime Monitor &amp; Telegram Alerts</h3><a href="./website-uptime-monitor-telegram-alerts/workflow-architecture.svg"><img src="./website-uptime-monitor-telegram-alerts/workflow-card.svg" alt="Website Uptime Monitor &amp; Telegram Alerts n8n workflow card" width="100%"></a><p>Availability monitoring · recovery alerts</p><p><sub>19 exported nodes</sub></p><p><a href="./website-uptime-monitor-telegram-alerts/README.md">Workflow guide</a> · <a href="./website-uptime-monitor-telegram-alerts/workflow-architecture.svg">Architecture map</a> · <a href="./website-uptime-monitor-telegram-alerts/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/website-uptime-monitor-telegram-alerts.zip">ZIP</a></p></td></tr>
+<tr><td width="50%" valign="top"><h3>YouTube Feed Publisher</h3><a href="./youtube-feed-publisher/workflow-architecture.svg"><img src="./youtube-feed-publisher/workflow-card.svg" alt="YouTube Feed Publisher n8n workflow card" width="100%"></a><p>YouTube feed processing · publishing</p><p><sub>8 exported nodes</sub></p><p><a href="./youtube-feed-publisher/README.md">Workflow guide</a> · <a href="./youtube-feed-publisher/workflow-architecture.svg">Architecture map</a> · <a href="./youtube-feed-publisher/workflow.json">JSON</a> · <a href="../../../downloads/n8n-workflows/youtube-feed-publisher.zip">ZIP</a></p></td><td></td></tr>
 </table>
 
-## Import a workflow
+## Import and safety
 
-1. Select the workflow you want and press **Download JSON**.
-2. Open [n8n Cloud](https://app.n8n.cloud/register) and create or sign in to your account.
-3. Create a workflow and use the n8n import-from-file option.
-4. Review nodes, expressions, URLs and configuration before enabling anything.
-5. Connect your own credentials through n8n Credentials. Never paste secrets into public workflow JSON.
-6. Test in a separate workspace using synthetic data before activation.
+1. Download one workflow JSON or ZIP package.
+2. Import it into a separate n8n test workspace.
+3. Reconnect your own credentials and replace environment-specific values.
+4. Review node settings, expressions, URLs, schedules and data handling.
+5. Test with synthetic data before considering activation.
 
-A downloaded JSON file does not include your private credentials and does not mean the workflow is already running.
+Exports do not include private credentials and do not automatically activate workflows. Static JSON validation is not runtime testing or production certification. Review each workflow's page for known limitations and security notes.
 
-## Archive, reviews and security
-
-- [Curated selection and duplicate decisions](../portfolio/selected-workflows.md)
-- [Consolidated backup and release-readiness audit](./audits/consolidated-backup-release-readiness.md)
-- [RSS V6 hardening checklist](./security/rss-lead-monitor-v6-hardening.md)
-- [Workflow-specific static reviews](./reviews/)
-- [Archive-only variants and helper flows](../archive/)
-
-## Evidence and validation
-
-A JSON file passing a parser or importing into the canvas does not prove successful execution. Execution claims require a corresponding test in an isolated workspace and safe evidence. Protect API keys, bot tokens, OAuth data, private chat IDs, personal email addresses, client sheet IDs, private webhook URLs and customer records.
-
-<!-- N8N-ZIP-DOWNLOADS-START -->
-## Download all n8n workflows
-
-1. [ai-content-publishing-approval](../../../downloads/n8n-workflows/ai-content-publishing-approval.zip)
-2. [ai-lead-research-outreach](../../../downloads/n8n-workflows/ai-lead-research-outreach.zip)
-3. [autonomous-outreach-intelligence](../../../downloads/n8n-workflows/autonomous-outreach-intelligence.zip)
-4. [b2b-lead-enrichment-engine](../../../downloads/n8n-workflows/b2b-lead-enrichment-engine.zip)
-5. [building-materials-store-management](../../../downloads/n8n-workflows/building-materials-store-management.zip)
-6. [crm-weekly-sales-intelligence](../../../downloads/n8n-workflows/crm-weekly-sales-intelligence.zip)
-7. [cv-job-hunter-v2](../../../downloads/n8n-workflows/cv-job-hunter-v2.zip)
-8. [daily-evening-slack-digest](../../../downloads/n8n-workflows/daily-evening-slack-digest.zip)
-9. [healthcare-provider-matching](../../../downloads/n8n-workflows/healthcare-provider-matching.zip)
-10. [mrs-live-student-lead-generation](../../../downloads/n8n-workflows/mrs-live-student-lead-generation.zip)
-11. [mrs-multiplatform-ai-campaign-publisher](../../../downloads/n8n-workflows/mrs-multiplatform-ai-campaign-publisher.zip)
-12. [mrs-platform-tech-bot-hub](../../../downloads/n8n-workflows/mrs-platform-tech-bot-hub.zip)
-13. [next-apply-native-telegram-engine](../../../downloads/n8n-workflows/next-apply-native-telegram-engine.zip)
-14. [palestine-history-daily-publisher](../../../downloads/n8n-workflows/palestine-history-daily-publisher.zip)
-15. [rss-lead-monitor-telegram-bot-hub](../../../downloads/n8n-workflows/rss-lead-monitor-telegram-bot-hub.zip)
-16. [website-uptime-monitor-telegram-alerts](../../../downloads/n8n-workflows/website-uptime-monitor-telegram-alerts.zip)
-17. [youtube-feed-publisher](../../../downloads/n8n-workflows/youtube-feed-publisher.zip)
-<!-- N8N-ZIP-DOWNLOADS-END -->
+[Back to main portfolio](../../../README.md) · [Download index](../../../downloads/n8n-workflows/README.md)

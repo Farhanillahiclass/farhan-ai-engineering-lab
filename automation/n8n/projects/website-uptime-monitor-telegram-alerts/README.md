@@ -7,6 +7,12 @@
 
 # Website Uptime Monitor & Telegram Alerts
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="Monitor website uptime and get Telegram alerts only when a site goes down or recovers workflow architecture generated from exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>

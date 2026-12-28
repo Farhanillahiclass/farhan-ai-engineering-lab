@@ -10,6 +10,12 @@
 <p align="center"><a href="https://youtu.be/QWFjVAurx3o"><img src="https://img.youtube.com/vi/QWFjVAurx3o/hqdefault.jpg" alt="▶ Watch CV Job Hunter V2 demo" width="640"></a></p>
 <p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
 
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="CV Job Hunter v2 - Remote Jobs (Portable) workflow architecture generated from exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; not a live execution trace.</sub>
+
 <!-- N8N-CARD-START -->
 <table>
 <tr><td>

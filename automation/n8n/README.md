@@ -1,6 +1,8 @@
 # n8n Automation Portfolio
 
-A curated collection of n8n workflows with individual JSON downloads, setup notes, security reviews and evidence guidance.
+<p align="center"><strong>17 selected workflows · JSON-derived architecture visuals · individual downloads</strong></p>
+
+The workflow library includes a compact visual card for every selected automation and a detailed static architecture map on each workflow page. Visual maps are generated from exported node names and main-output connections; they do not certify live execution.
 
 ## Start here
 
