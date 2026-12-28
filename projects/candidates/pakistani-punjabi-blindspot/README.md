@@ -1,17 +1,23 @@
-# Pakistani Punjabi Blindspot
+# Pakistani Punjabi Blindspot — Retained Fork Reference
 
-Retained fork/project record.
+**Original repository:** [Farhanillahiclass/pakistani-punjabi-blindspot](https://github.com/Farhanillahiclass/pakistani-punjabi-blindspot)
 
-**Original source:** [https://github.com/Farhanillahiclass/pakistani-punjabi-blindspot](https://github.com/Farhanillahiclass/pakistani-punjabi-blindspot)
+This repository is retained as a fork/reference. Its README identifies Muhammad Ramzan as the project author and describes a small evaluation of a language model's understanding of everyday Pakistani Punjabi (Shahmukhi) words compared with Urdu.
 
-## Portfolio status
-Preserve the original fork relationship and attribution; review license before any reuse.
+## What the source describes
 
-## Promotion checklist
-- [ ] Inspect source code and repository structure.
-- [ ] Verify license, source attribution and data provenance.
-- [ ] Reproduce tests/results locally where applicable.
-- [ ] Review privacy, security and scientific limitations.
-- [ ] Prepare an accurate project description and evidence.
+- A 40-word Pakistani Punjabi test set with Urdu equivalents and English meanings.
+- Model responses collected in a notebook.
+- Human scoring of the model's answers.
+- A comparison of the reported Punjabi and Urdu results.
 
-This is a tracking page only. The original repository remains authoritative and has not been modified by this portfolio entry.
+## Portfolio attribution
+
+This is a retained fork, not a project to rebrand as original work. Preserve the upstream author, original README, source relationship and all existing attribution. Do not rewrite the source repository or copy its dataset/notebook into this portfolio without checking the license and permission.
+
+## Review status
+
+- Fork relationship is intentionally retained.
+- No source code or data has been migrated into this portfolio.
+- No scientific claims have been independently reproduced.
+- Any future showcase must distinguish the original author's work from any contributions made in this fork.
