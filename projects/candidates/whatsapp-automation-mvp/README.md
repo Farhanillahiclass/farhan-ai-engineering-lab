@@ -6,27 +6,27 @@ Flask-based WhatsApp Cloud API webhook application with user login, keyword repl
 
 ## Source review notes
 
-The README documents environment-based configuration. Before featuring, inspect webhook signature verification, authentication/session settings, rate limiting, data storage, and secret handling. Keep all API tokens and phone identifiers out of screenshots.
+The README documents environment-based configuration. Before featuring, inspect webhook signature verification, authentication/session settings, rate limiting, data storage, and secret handling. Keep API tokens and phone identifiers out of screenshots.
 
-## Portfolio presentation
+## Portfolio status
 
-- **Category:** Automation
-- **Source status:** Original repository remains authoritative.
-- **Migration status:** Not copied into the portfolio repository.
-- **Execution status:** Not independently re-run as part of this documentation review.
+- Original source repository remains authoritative.
+- No source code has been copied into this portfolio.
+- No independent runtime test is claimed.
+- This page records a static README-level review and the next verification steps.
 
-## Setup and usage
+## Setup
 
-Use the setup instructions in the original repository after cloning it into the local `source-repos/` workspace. Re-check dependency versions, required model/data files, environment variables and external account connections before running. Never commit credentials, personal identifiers, browser sessions or private datasets.
+Clone the original repository into the local `source-repos/` workspace and follow its own setup guide. Verify dependencies, data/model files and environment configuration before running. Never commit credentials, personal identifiers, browser sessions or private datasets.
 
 ## Completion checklist
 
-- [ ] Clone source and inspect full file tree.
+- [ ] Inspect full source tree and implementation.
 - [ ] Verify license and dataset/model provenance.
-- [ ] Review implementation and configuration for privacy/security issues.
+- [ ] Review privacy and security configuration.
 - [ ] Run safe local tests or reproduce notebook results.
-- [ ] Capture clean screenshots with synthetic/demo data.
-- [ ] Add verified demo/video references, if available.
-- [ ] Update this page with confirmed results only.
+- [ ] Capture clean screenshots using synthetic/demo data.
+- [ ] Attach verified video/demo references.
+- [ ] Update results only after independent verification.
 
-This page is an evidence-based portfolio record, not a claim that the project has been runtime-tested or production-validated.
+This is a portfolio tracking page, not a claim of production readiness.
