@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/python_programming/portfolio-visuals/architecture.svg" alt="python-programming architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/python_programming/portfolio-visuals/project-cards.svg" alt="python-programming capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/python_programming.svg" alt="python-programming project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Python learning and practice repository containing notebooks for foundational and intermediate programming exercises.</strong></p>
