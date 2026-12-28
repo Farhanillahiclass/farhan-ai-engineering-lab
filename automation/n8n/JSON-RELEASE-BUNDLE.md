@@ -29,7 +29,7 @@ These are static sanitization and structural checks only. The workflows have not
 2. Place the ZIP in the local repository root.
 3. Extract it into the repository root, preserving folder paths. The bundle already contains:
    `automation/n8n/projects/<project-slug>/workflow.json`
-4. Run local JSON checks and inspect the Git diff.
+4. Run `python scripts/validate-n8n-exports.py` and inspect the Git diff.
 5. Commit and push the new JSON files.
 6. Import each workflow into a separate n8n test workspace and reconnect credentials.
 
