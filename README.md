@@ -62,39 +62,50 @@ A curated engineering portfolio spanning AI/ML, Python development, data science
 
 ## Featured independent projects
 
+The catalogue uses a consistent two-column grid. Each project has its own visual identity, case study and individual download.
+
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3>TaskFlow CLI</h3>
-<a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/projects/source/taskflow-cli/screenshots/01_menu_and_add_task.png" alt="TaskFlow CLI preview" width="100%"></a>
-<p>Modular Python CLI and JSON persistence</p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip">Download ZIP</a></p>
+<a href="./projects/assets/covers/taskflow-cli.svg"><img src="./projects/assets/covers/taskflow-cli.svg" alt="TaskFlow CLI visual" width="100%"></a>
+<p>Modular Python task manager with structured local storage.</p>
+<p><a href="./projects/case-studies/taskflow-cli/README.md">Case study</a> · <a href="./downloads/projects/taskflow-cli.zip">Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Phishing URL Detector</h3>
-<p>URL feature engineering and ML interface</p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download ZIP</a> · <a href="https://youtu.be/GZZocSfDivo">▶ Watch demo</a></p>
+<a href="./projects/assets/covers/phishing-url-detector.svg"><img src="./projects/assets/covers/phishing-url-detector.svg" alt="Phishing URL Detector visual" width="100%"></a>
+<p>Security-focused URL classification and feature engineering.</p>
+<p><a href="./projects/case-studies/phishing-url-detector/README.md">Case study</a> · <a href="./downloads/projects/phishing-url-detector.zip">Download ZIP</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3>PyGuide AI</h3>
-<p>Local knowledge-base Python learning assistant</p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download ZIP</a> · <a href="https://youtu.be/j7-jUHT5Yzw">▶ Watch demo</a></p>
+<a href="./projects/assets/covers/simple_ai_chatbot.svg"><img src="./projects/assets/covers/simple_ai_chatbot.svg" alt="PyGuide AI visual" width="100%"></a>
+<p>Knowledge-base Python learning assistant.</p>
+<p><a href="./projects/case-studies/pyguide-ai/README.md">Case study</a> · <a href="./downloads/projects/simple_ai_chatbot.zip">Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Tech Stack Recommender</h3>
-<p>TF-IDF and cosine-similarity recommendations</p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/tech-stack-recommender.zip">Download ZIP</a></p>
+<a href="./projects/assets/covers/tech-stack-recommender.svg"><img src="./projects/assets/covers/tech-stack-recommender.svg" alt="Tech Stack Recommender visual" width="100%"></a>
+<p>Skill-based technology recommendations using text similarity.</p>
+<p><a href="./projects/case-studies/tech-stack-recommender/README.md">Case study</a> · <a href="./downloads/projects/tech-stack-recommender.zip">Download ZIP</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3>Smart Vision Assistant Pro</h3>
-<p>OCR and computer-vision notebook</p>
-<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/smart-vision-assistant-pro.zip">Download ZIP</a></p>
+<a href="./projects/assets/covers/smart-vision-assistant-pro.svg"><img src="./projects/assets/covers/smart-vision-assistant-pro.svg" alt="Smart Vision Assistant Pro visual" width="100%"></a>
+<p>Computer-vision and OCR-oriented assistant project.</p>
+<p><a href="./projects/case-studies/smart-vision-assistant-pro/README.md">Case study</a> · <a href="./downloads/projects/smart-vision-assistant-pro.zip">Download ZIP</a></p>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<h3>Student Performance EDA</h3>
+<a href="./projects/assets/covers/student-performance-eda-feature-engineering.svg"><img src="./projects/assets/covers/student-performance-eda-feature-engineering.svg" alt="Student Performance EDA visual" width="100%"></a>
+<p>Exploratory data analysis and feature engineering.</p>
+<p><a href="./projects/case-studies/student-performance-eda/README.md">Case study</a> · <a href="./downloads/projects/student-performance-eda-feature-engineering.zip">Download ZIP</a></p>
+</td>
 </tr>
 </table>
 
@@ -181,6 +192,25 @@ These independent projects remain in their original repositories and are linked 
 - A missing LICENSE file does not grant redistribution rights. Check source, dataset, model and asset licenses before reuse.
 - Source-reported metrics are not described as independently verified unless they have been reproduced.
 - A workflow JSON download or static code review is not proof of successful runtime execution.
+
+## Governance and publishing standards
+
+| Policy | What it covers |
+|---|---|
+| [Contributing](./CONTRIBUTING.md) | Project changes and pull requests |
+| [Security](./SECURITY.md) | Private vulnerability reporting and safe testing |
+| [Code of Conduct](./CODE_OF_CONDUCT.md) | Respectful collaboration |
+| [License register](./docs/policies/PROJECT-LICENSE-REGISTER.md) | License status for all 17 project snapshots |
+| [Privacy](./docs/policies/PRIVACY.md) | Secrets, screenshots and personal data |
+| [n8n publishing guide](./docs/N8N-WORKFLOW-PUBLISHING.md) | Repeatable process for future workflow uploads |
+| [n8n intake folder](./automation/n8n/INBOX/README.md) | Where new workflow exports should be submitted |
+
+## Repository metadata
+
+**Suggested description:** AI engineering portfolio featuring Python, machine learning, computer vision, data science projects and documented n8n workflow automations.
+
+**Suggested topics:** `ai`, `machine-learning`, `python`, `data-science`, `computer-vision`, `automation`, `n8n`, `workflow-automation`, `portfolio`, `scientific-computing`.
+
 
 ## About
 
