@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Python learning assistant with Streamlit and command-line interfaces, using a local topic knowledge base to return beginner-friendly explanations, examples and code snippets.</p>
+<p><strong>Type:</strong> Knowledge-base learning assistant  <br><strong>Technology:</strong> Python · Streamlit · JSON · CLI  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/simple_ai_chatbot">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Python learning assistant with Streamlit and command-line interfaces, using a local topic knowledge base to return beginner-friendly explanations, examples and code snippets.

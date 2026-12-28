@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>A chapter-organized Python learning handbook combining explanations, scripts, practice notebooks and exercises from core foundations through advanced topics.</p>
+<p><strong>Type:</strong> Educational handbook  <br><strong>Technology:</strong> Python · Jupyter Notebook · Markdown  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Python-Core-and-Advanced-Handbook.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 A chapter-organized Python learning handbook combining explanations, scripts, practice notebooks and exercises from core foundations through advanced topics.

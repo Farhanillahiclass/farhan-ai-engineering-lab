@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Qiskit-based educational simulation project exploring quantum-state behavior through circuits, simulation code and notebook experiments.</p>
+<p><strong>Type:</strong> Quantum computing simulation  <br><strong>Technology:</strong> Python · Qiskit · Jupyter  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/quantum_star_simulation.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/quantum_star_simulation">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Qiskit-based educational simulation project exploring quantum-state behavior through circuits, simulation code and notebook experiments.

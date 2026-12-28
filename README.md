@@ -16,23 +16,69 @@ A curated portfolio of independent work across AI/ML, Python engineering, data s
 
 ## Explore the portfolio
 
-| Portfolio area | What you will find |
-|---|---|
-| [AI, ML, Python & Data Projects](./projects/README.md) | 17 independent project cards, each with its own source ZIP link, project notes and Windows setup guidance |
-| [n8n Workflow Portfolio](./automation/n8n/projects/README.md) | Workflow cards, individual JSON exports, import guides and official n8n links |
-| [Selected n8n Workflows](./automation/n8n/portfolio/selected-workflows.md) | Curated workflow selection and version decisions |
-| [Screenshots & Evidence](./evidence/screenshots/README.md) | Verified project and workflow screenshots |
-| [Workflow Security Reviews](./automation/n8n/audits/consolidated-backup-release-readiness.md) | Security, privacy and release-readiness notes |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>AI, ML, Python &amp; Data Projects</h3>
+<p>17 independent project cards with individual ZIP downloads, case studies and Windows setup guidance.</p>
+<p><a href="./projects/README.md">Browse project cards</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>n8n Workflow Portfolio</h3>
+<p>17 selected automation workflows with individual JSON exports, ZIP packages, import guidance and security notes.</p>
+<p><a href="./automation/n8n/projects/README.md">Browse workflow cards</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Showcase &amp; Contributions</h3>
+<p>Independent projects kept in their original repositories, plus clearly attributed collaboration work.</p>
+<p><a href="./projects/README.md#showcase-only-independent-projects">Showcase-only projects</a> · <a href="./projects/candidates/noorix-ai/README.md">NOORIX-AI contribution</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Evidence &amp; Security Reviews</h3>
+<p>Project evidence, workflow static reviews, privacy notes and release-readiness documentation.</p>
+<p><a href="./evidence/screenshots/README.md">Evidence library</a> · <a href="./automation/n8n/audits/consolidated-backup-release-readiness.md">Security reviews</a></p>
+</td>
+</tr>
+</table>
 
 ## Featured independent projects
 
-| Project | What it demonstrates | Individual download |
-|---|---|---|
-| TaskFlow CLI | Modular Python CLI and JSON persistence | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip) |
-| Phishing URL Detector | URL feature engineering and ML interface | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip) |
-| PyGuide AI | Local knowledge-base Python learning assistant | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip) |
-| Tech Stack Recommender | TF-IDF and cosine-similarity recommendations | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/tech-stack-recommender.zip) |
-| Smart Vision Assistant Pro | OCR and computer-vision notebook | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/smart-vision-assistant-pro.zip) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>TaskFlow CLI</h3>
+<p>Modular Python CLI and JSON persistence</p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Phishing URL Detector</h3>
+<p>URL feature engineering and ML interface</p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>PyGuide AI</h3>
+<p>Local knowledge-base Python learning assistant</p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Tech Stack Recommender</h3>
+<p>TF-IDF and cosine-similarity recommendations</p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/tech-stack-recommender.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Smart Vision Assistant Pro</h3>
+<p>OCR and computer-vision notebook</p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/smart-vision-assistant-pro.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 [View all 17 independent project cards and downloads →](./projects/README.md)
 

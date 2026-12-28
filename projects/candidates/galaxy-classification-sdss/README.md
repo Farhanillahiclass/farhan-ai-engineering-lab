@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Machine-learning notebook using SDSS DR16 astronomical features to classify objects such as galaxies, stars and quasars.</p>
+<p><strong>Type:</strong> Machine learning notebook  <br><strong>Technology:</strong> Python · scikit-learn · pandas · Jupyter · SDSS DR16  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Galaxy-Classification-SDSS-ML.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/Galaxy-Classification-SDSS-ML">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Machine-learning notebook using SDSS DR16 astronomical features to classify objects such as galaxies, stars and quasars.

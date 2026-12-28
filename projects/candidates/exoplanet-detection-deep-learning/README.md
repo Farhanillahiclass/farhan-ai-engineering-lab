@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>TensorFlow/Keras 1D convolutional neural network learning project for classifying time-series light-curve data associated with exoplanet detection.</p>
+<p><strong>Type:</strong> Deep learning notebook  <br><strong>Technology:</strong> Python · TensorFlow / Keras · Jupyter · Kepler light curves  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Exoplanet-Detection-DeepLearning.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 TensorFlow/Keras 1D convolutional neural network learning project for classifying time-series light-curve data associated with exoplanet detection.

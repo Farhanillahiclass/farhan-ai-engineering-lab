@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Make.com automation blueprint for inbound lead processing, company research, lead prioritization, proposed calendar slots, human-reviewed personalized email drafts and Slack notifications.</p>
+<p><strong>Type:</strong> Automation blueprint  <br><strong>Technology:</strong> Make.com · Gmail · AI-assisted research · Calendar · Slack  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/AI-Sales-Outreach-Agent-Make.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Make.com automation blueprint for inbound lead processing, company research, lead prioritization, proposed calendar slots, human-reviewed personalized email drafts and Slack notifications.

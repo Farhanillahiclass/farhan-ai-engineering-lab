@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Content-based recommendation engine mapping a list of skills to matching job roles using TF-IDF weighting and cosine similarity implemented with the Python standard library.</p>
+<p><strong>Type:</strong> Recommendation engine & CLI  <br><strong>Technology:</strong> Python · Standard Library · CSV · pytest  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/tech-stack-recommender.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/tech-stack-recommender">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Content-based recommendation engine mapping a list of skills to matching job roles using TF-IDF weighting and cosine similarity implemented with the Python standard library.

@@ -6,34 +6,129 @@ A curated showcase of original AI, machine-learning, Python, data-science and au
 
 ## Featured independent projects
 
-| Project | Focus | Individual download | Project page |
-|---|---|---|---|
-| AI Sales Outreach Agent — Make.com | Lead research and human-reviewed outreach automation | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/AI-Sales-Outreach-Agent-Make.zip) | [Case study](./candidates/ai-sales-outreach-make/README.md) |
-| Bacterial Growth & Diffusion Simulator | Scientific computing and mathematical models | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/bacterial-growth-diffusion-simulator.zip) | [Case study](./candidates/bacterial-growth-diffusion-simulator/README.md) |
-| WhatsApp Automation MVP | Flask webhook and dashboard | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/chatbot.zip) | [Case study](./candidates/whatsapp-automation-mvp/README.md) |
-| Education Opportunities Alert Bot | Opportunity aggregation and alerts | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/edu-opportunities-alert-bot.zip) | [Case study](./candidates/edu-opportunities-alert-bot/README.md) |
-| Exoplanet Detection — 1D CNN | Deep learning and time-series notebooks | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Exoplanet-Detection-DeepLearning.zip) | [Case study](./candidates/exoplanet-detection-deep-learning/README.md) |
-| Galaxy Classification — SDSS | Astronomical machine learning | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Galaxy-Classification-SDSS-ML.zip) | [Case study](./candidates/galaxy-classification-sdss/README.md) |
-| Iris Classification — KNN | Supervised learning pipeline | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Iris-Classification-using-KNN-Pipeline.zip) | [Case study](./candidates/iris-knn-pipeline/README.md) |
-| Loan Approval — Logistic Regression | Applied classification case study | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/loan-approval-logistic-regression.zip) | [Case study](./candidates/loan-approval-logistic-regression/README.md) |
-| Phishing URL Detector | URL feature engineering and ML interface | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip) | [Case study](./candidates/phishing-url-detector/README.md) |
-| Python Programming | Python learning notebooks | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/python_programming.zip) | [Case study](./candidates/python-programming/README.md) |
-| Python Core & Advanced Handbook | Chapter-based Python learning resource | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Python-Core-and-Advanced-Handbook.zip) | [Case study](./candidates/python-core-advanced-handbook/README.md) |
-| Quantum Star Simulation | Qiskit educational simulation | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/quantum_star_simulation.zip) | [Case study](./candidates/quantum-star-simulation/README.md) |
-| PyGuide AI | Knowledge-base Python learning assistant | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip) | [Case study](./candidates/pyguide-ai/README.md) |
-| Smart Vision Assistant Pro | OCR and computer vision notebook | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/smart-vision-assistant-pro.zip) | [Case study](./candidates/smart-vision-assistant-pro/README.md) |
-| Student Performance EDA | Exploratory analysis and feature engineering | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/student-performance-eda-feature-engineering.zip) | [Case study](./candidates/student-performance-eda/README.md) |
-| TaskFlow CLI | Local task manager and JSON persistence | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip) | [Case study](./candidates/taskflow-cli/README.md) |
-| Tech Stack Recommender | TF-IDF and cosine-similarity CLI | [Download ZIP](https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/tech-stack-recommender.zip) | [Case study](./candidates/tech-stack-recommender/README.md) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>AI Sales Outreach Agent — Make.com</h3>
+<p>Lead research and human-reviewed outreach automation</p>
+<p><a href="./candidates/ai-sales-outreach-make/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/AI-Sales-Outreach-Agent-Make.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Bacterial Growth &amp; Diffusion Simulator</h3>
+<p>Scientific computing and mathematical models</p>
+<p><a href="./candidates/bacterial-growth-diffusion-simulator/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/bacterial-growth-diffusion-simulator.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>WhatsApp Automation MVP</h3>
+<p>Flask webhook and dashboard</p>
+<p><a href="./candidates/whatsapp-automation-mvp/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/chatbot.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Education Opportunities Alert Bot</h3>
+<p>Opportunity aggregation and alerts</p>
+<p><a href="./candidates/edu-opportunities-alert-bot/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/edu-opportunities-alert-bot.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Exoplanet Detection — 1D CNN</h3>
+<p>Deep learning and time-series notebooks</p>
+<p><a href="./candidates/exoplanet-detection-deep-learning/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Exoplanet-Detection-DeepLearning.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Galaxy Classification — SDSS</h3>
+<p>Astronomical machine learning</p>
+<p><a href="./candidates/galaxy-classification-sdss/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Galaxy-Classification-SDSS-ML.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Iris Classification — KNN</h3>
+<p>Supervised learning pipeline</p>
+<p><a href="./candidates/iris-knn-pipeline/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Iris-Classification-using-KNN-Pipeline.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Loan Approval — Logistic Regression</h3>
+<p>Applied classification case study</p>
+<p><a href="./candidates/loan-approval-logistic-regression/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/loan-approval-logistic-regression.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Phishing URL Detector</h3>
+<p>URL feature engineering and ML interface</p>
+<p><a href="./candidates/phishing-url-detector/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Python Programming</h3>
+<p>Python learning notebooks</p>
+<p><a href="./candidates/python-programming/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/python_programming.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Python Core &amp; Advanced Handbook</h3>
+<p>Chapter-based Python learning resource</p>
+<p><a href="./candidates/python-core-advanced-handbook/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Python-Core-and-Advanced-Handbook.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Quantum Star Simulation</h3>
+<p>Qiskit educational simulation</p>
+<p><a href="./candidates/quantum-star-simulation/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/quantum_star_simulation.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>PyGuide AI</h3>
+<p>Knowledge-base Python learning assistant</p>
+<p><a href="./candidates/pyguide-ai/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Smart Vision Assistant Pro</h3>
+<p>OCR and computer vision notebook</p>
+<p><a href="./candidates/smart-vision-assistant-pro/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/smart-vision-assistant-pro.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Student Performance EDA</h3>
+<p>Exploratory analysis and feature engineering</p>
+<p><a href="./candidates/student-performance-eda/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/student-performance-eda-feature-engineering.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>TaskFlow CLI</h3>
+<p>Local task manager and JSON persistence</p>
+<p><a href="./candidates/taskflow-cli/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Tech Stack Recommender</h3>
+<p>TF-IDF and cosine-similarity CLI</p>
+<p><a href="./candidates/tech-stack-recommender/README.md">Case study</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/tech-stack-recommender.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ## Showcase-only independent projects
 
-These remain in their original repositories. Their source code is not copied into this portfolio.
-
-| Project | Canonical repository | Portfolio page |
-|---|---|---|
-| ILLI AI | [Source repository](https://github.com/Farhanillahiclass/illi-ai-assistant) · [PyPI](https://pypi.org/project/illi-ai-professional/) | [Case study](./candidates/illi-ai/README.md) |
-| Gyrus AI Agent | [Source repository](https://github.com/Farhanillahiclass/gyrus-ai-agent) | [Case study](./candidates/gyrus-ai-agent/README.md) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>ILLI AI</h3>
+<p>Independent AI assistant; source and package remain in their original locations.</p>
+<p><a href="https://github.com/Farhanillahiclass/illi-ai-assistant">Source repository</a> · <a href="https://pypi.org/project/illi-ai-professional/">PyPI package</a> · <a href="./candidates/illi-ai/README.md">Showcase page</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Gyrus AI Agent</h3>
+<p>Independent AI agent project; source remains in its original repository.</p>
+<p><a href="https://github.com/Farhanillahiclass/gyrus-ai-agent">Source repository</a> · <a href="./candidates/gyrus-ai-agent/README.md">Showcase page</a></p>
+</td>
+</tr>
+</table>
 
 ## n8n workflow portfolio
 
@@ -45,7 +140,16 @@ Each workflow has its own JSON export, documentation and import guidance. Use **
 
 ## Contribution and collaboration
 
-[NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI) is shown only as a contribution/collaboration. It is not represented as a wholly independent project and its source is not copied here. See the [contribution record](./candidates/noorix-ai/README.md).
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>NOORIX-AI — Contribution only</h3>
+<p>Shown only to document a contribution. It is not presented as a wholly independent project or sole ownership.</p>
+<p><a href="https://github.com/Farhanillahiclass/NOORIX-AI">Original repository</a> · <a href="./candidates/noorix-ai/README.md">Contribution record</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ## Excluded and protected work
 

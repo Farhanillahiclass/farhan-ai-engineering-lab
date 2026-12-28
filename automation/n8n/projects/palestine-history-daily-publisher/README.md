@@ -7,6 +7,19 @@
 
 # Palestine History Daily Publisher
 
+<!-- N8N-CARD-START -->
+<table>
+<tr><td>
+<h3>Workflow snapshot</h3>
+<p>Historical research and content drafting, media/caption preparation and review/publishing flow.</p>
+<p><strong>Platform:</strong> n8n · <strong>Nodes:</strong> 19</p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/palestine-history-daily-publisher/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/downloads/n8n-workflows/palestine-history-daily-publisher.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
+<p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
+</td></tr>
+</table>
+<!-- N8N-CARD-END -->
+
+
 Historical research and content drafting, media/caption preparation and review/publishing flow.
 
 ## Workflow details

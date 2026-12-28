@@ -12,6 +12,17 @@
 <img src="https://img.shields.io/badge/Portfolio-Project-475569?style=flat-square" alt="Portfolio project">
 </p>
 
+<!-- PORTFOLIO-CARD-START -->
+<table>
+<tr><td>
+<h3>Project snapshot</h3>
+<p>Notebook-based data analysis project exploring student-performance data, feature engineering and pass/fail classification preparation.</p>
+<p><strong>Type:</strong> Data analysis notebook  <br><strong>Technology:</strong> Python · pandas · NumPy · Matplotlib / Seaborn · Jupyter  </p>
+<p><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/student-performance-eda-feature-engineering.zip">Download project ZIP</a> · <a href="https://github.com/Farhanillahiclass/student-performance-eda-feature-engineering">Source repository</a></p>
+</td></tr>
+</table>
+<!-- PORTFOLIO-CARD-END -->
+
 ## Overview
 
 Notebook-based data analysis project exploring student-performance data, feature engineering and pass/fail classification preparation.

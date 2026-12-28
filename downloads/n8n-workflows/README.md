@@ -6,23 +6,112 @@ Each ZIP contains workflow.json and README.md.
 
 ## Downloads
 
-1. [ai-content-publishing-approval](ai-content-publishing-approval.zip)
-2. [ai-lead-research-outreach](ai-lead-research-outreach.zip)
-3. [autonomous-outreach-intelligence](autonomous-outreach-intelligence.zip)
-4. [b2b-lead-enrichment-engine](b2b-lead-enrichment-engine.zip)
-5. [building-materials-store-management](building-materials-store-management.zip)
-6. [crm-weekly-sales-intelligence](crm-weekly-sales-intelligence.zip)
-7. [cv-job-hunter-v2](cv-job-hunter-v2.zip)
-8. [daily-evening-slack-digest](daily-evening-slack-digest.zip)
-9. [healthcare-provider-matching](healthcare-provider-matching.zip)
-10. [mrs-live-student-lead-generation](mrs-live-student-lead-generation.zip)
-11. [mrs-multiplatform-ai-campaign-publisher](mrs-multiplatform-ai-campaign-publisher.zip)
-12. [mrs-platform-tech-bot-hub](mrs-platform-tech-bot-hub.zip)
-13. [next-apply-native-telegram-engine](next-apply-native-telegram-engine.zip)
-14. [palestine-history-daily-publisher](palestine-history-daily-publisher.zip)
-15. [rss-lead-monitor-telegram-bot-hub](rss-lead-monitor-telegram-bot-hub.zip)
-16. [website-uptime-monitor-telegram-alerts](website-uptime-monitor-telegram-alerts.zip)
-17. [youtube-feed-publisher](youtube-feed-publisher.zip)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>ai-content-publishing-approval</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="ai-content-publishing-approval.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>ai-lead-research-outreach</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="ai-lead-research-outreach.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>autonomous-outreach-intelligence</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="autonomous-outreach-intelligence.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>b2b-lead-enrichment-engine</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="b2b-lead-enrichment-engine.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>building-materials-store-management</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="building-materials-store-management.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>crm-weekly-sales-intelligence</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="crm-weekly-sales-intelligence.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>cv-job-hunter-v2</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="cv-job-hunter-v2.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>daily-evening-slack-digest</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="daily-evening-slack-digest.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>healthcare-provider-matching</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="healthcare-provider-matching.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>mrs-live-student-lead-generation</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="mrs-live-student-lead-generation.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>mrs-multiplatform-ai-campaign-publisher</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="mrs-multiplatform-ai-campaign-publisher.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>mrs-platform-tech-bot-hub</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="mrs-platform-tech-bot-hub.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>next-apply-native-telegram-engine</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="next-apply-native-telegram-engine.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>palestine-history-daily-publisher</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="palestine-history-daily-publisher.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>rss-lead-monitor-telegram-bot-hub</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="rss-lead-monitor-telegram-bot-hub.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>website-uptime-monitor-telegram-alerts</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="website-uptime-monitor-telegram-alerts.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>youtube-feed-publisher</h3>
+<p>Individual n8n workflow package.</p>
+<p><a href="youtube-feed-publisher.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ## Security notes
 
