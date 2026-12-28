@@ -7,6 +7,8 @@
 
 # B2B Lead Enrichment Engine
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=Star%20the%20portfolio" alt="Star the portfolio"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 ## Workflow architecture
 
 <p align="center"><img src="./workflow-architecture.svg" alt="B2B Lead Enrichment Engine (Async Scraper + Ollama + Jira + WAHA) workflow architecture generated from the exported n8n JSON" width="100%"></p>
@@ -67,4 +69,5 @@ These logos identify the automation platform and external services represented i
 - [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
 - [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
 - [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
 - [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)

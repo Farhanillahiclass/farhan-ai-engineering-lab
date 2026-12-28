@@ -29,5 +29,5 @@ The project area separates portfolio navigation, canonical case studies, source 
 
 - [Project catalogue](./README.md)
 - [Canonical case studies](./case-studies/README.md)
-- [Source bundles](./source/)
+- [Source bundle index](./source/README.md)
 - [Protected and excluded repositories](./protected/README.md)

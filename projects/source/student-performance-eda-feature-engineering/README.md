@@ -1,4 +1,10 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Student Performance — EDA &amp; Feature Engineering isometric project banner" width="100%"></p>
+
 # Student Performance — EDA & Feature Engineering
+
+<p align="center"><a href="https://github.com/Farhanillahiclass/student-performance-eda-feature-engineering/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/student-performance-eda-feature-engineering?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-25364a?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"></p>
 
 Exploratory Data Analysis and Feature Engineering on a real-world-style student academic dataset to identify the factors most associated with passing, clean the data, and prepare it for basic machine learning.
 
@@ -77,3 +83,47 @@ jupyter notebook notebook/project1_student_pass_fail.ipynb
 ## Conclusion
 
 After cleaning and feature engineering, the dataset is ready for a basic classification model with `pass` as the target. Attendance and prior academic performance are the strongest predictors of whether a student passes.
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Student Performance — EDA &amp; Feature Engineering architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Student Performance — EDA &amp; Feature Engineering modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-25364a?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+
+
+## Repository structure (verified)
+
+```text
+student-performance-eda-feature-engineering/
+├── notebook/             # Executed EDA and feature engineering notebook
+├── dataset/              # Source student performance CSV
+├── charts/               # Generated analysis visualizations
+├── documentation/        # Written project report (PDF)
+└── README.md
+```
+
+
+## License status
+
+No license file is currently included. Until a license is added, the project has no explicit open-source reuse or redistribution grant.
+
+
+## ⭐ Support this project
+
+[Star this repository](https://github.com/Farhanillahiclass/student-performance-eda-feature-engineering/stargazers) · [Share this project](https://github.com/Farhanillahiclass/student-performance-eda-feature-engineering) · [Open an issue](https://github.com/Farhanillahiclass/student-performance-eda-feature-engineering/issues)
+
+## 👋 Follow & connect
+
+- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

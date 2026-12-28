@@ -1,4 +1,10 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Bacterial Growth &amp; Diffusion Simulator isometric project banner" width="100%"></p>
+
 # 🧫 Bacterial Growth & Diffusion Simulator
+
+<p align="center"><a href="https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/bacterial-growth-diffusion-simulator?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-25364a?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"> <img src="https://img.shields.io/badge/Pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/pytest-25364a?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"></p>
 
 A fully functional Python toolkit that fits classic biological models —
 **logistic population growth** and **Fickian diffusion** — to real
@@ -173,3 +179,47 @@ Copyright (c) 2026 Muhammad Farhan
 Contributions are welcome! Feel free to open an issue or submit a pull
 request if you'd like to add new models (e.g., Gompertz growth), new
 datasets, or additional analysis features.
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Bacterial Growth &amp; Diffusion Simulator architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Bacterial Growth &amp; Diffusion Simulator project modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-25364a?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"> <img src="https://img.shields.io/badge/Pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/pytest-25364a?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest">
+
+The badges represent the platforms and packages documented for this project; they are not a claim of third-party certification.
+
+
+## Repository structure (verified)
+
+```text
+bacterial-growth-diffusion-simulator/
+├── data/                 # Experimental-style CSV datasets
+├── src/                  # Growth, diffusion and CLI modules
+├── tests/                # Unit tests for both models
+├── outputs/              # Generated scientific plots
+├── requirements.txt
+├── LICENSE
+└── README.md
+```
+
+
+## ⭐ Support this project
+
+If this project is useful, please consider [starring this repository](https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator/stargazers), sharing it with other developers, or opening an issue with suggestions.
+
+## 👋 Follow & connect
+
+- [GitHub profile](https://github.com/Farhanillahiclass) · [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Project issues](https://github.com/Farhanillahiclass/bacterial-growth-diffusion-simulator/issues)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

@@ -1,4 +1,10 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Autonomous AI Sales Outreach &amp; Lead Qualification Agent isometric project banner" width="100%"></p>
+
 # 🤖 Autonomous AI Sales Outreach & Lead Qualification Agent
+
+<p align="center"><a href="https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/AI-Sales-Outreach-Agent-Make?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Make.com-25364a?style=for-the-badge&logo=make&logoColor=white" alt="Make.com"> <img src="https://img.shields.io/badge/Gmail-25364a?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/AI-Agent-25364a?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent"> <img src="https://img.shields.io/badge/Slack-25364a?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/JSON-25364a?style=for-the-badge&logo=json&logoColor=white" alt="JSON"></p>
 
 Welcome to my portfolio! I am **Muhammad Farhan**, an **AI Automation Engineer** dedicated to building production-ready, high-efficiency workflow automations that bridge the gap between AI reasoning and business operations.
 
@@ -50,3 +56,44 @@ If you are a business owner, agency founder, or consultant looking to deploy cus
 
 ## 📄 License
 This project is open-source and available under the **MIT License**. See the `LICENSE` file for more details.
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Autonomous AI Sales Outreach &amp; Lead Qualification Agent architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Autonomous AI Sales Outreach &amp; Lead Qualification Agent project modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Make.com-25364a?style=for-the-badge&logo=make&logoColor=white" alt="Make.com"> <img src="https://img.shields.io/badge/Gmail-25364a?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/AI-Agent-25364a?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent"> <img src="https://img.shields.io/badge/Slack-25364a?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/JSON-25364a?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
+
+The badges represent the platforms and packages documented for this project; they are not a claim of third-party certification.
+
+
+## Repository structure (verified)
+
+```text
+AI-Sales-Outreach-Agent-Make/
+├── Sales Outreach Agent.blueprint .json
+├── README.md
+├── license
+└── .gitignore
+```
+
+
+## ⭐ Support this project
+
+If this project is useful, please consider [starring this repository](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/stargazers), sharing it with other developers, or opening an issue with suggestions.
+
+## 👋 Follow & connect
+
+- [GitHub profile](https://github.com/Farhanillahiclass) · [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Project issues](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/issues)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

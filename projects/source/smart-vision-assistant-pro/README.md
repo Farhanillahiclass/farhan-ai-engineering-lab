@@ -1,4 +1,10 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Smart Vision Assistant Pro isometric project banner" width="100%"></p>
+
 # 🧠 Smart Vision Assistant Pro
+
+<p align="center"><a href="https://github.com/Farhanillahiclass/smart-vision-assistant-pro/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/smart-vision-assistant-pro?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-25364a?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Tesseract-OCR-25364a?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Pillow-25364a?style=for-the-badge&logo=pillow&logoColor=white" alt="Pillow"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/ipywidgets-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="ipywidgets"></p>
 
 An interactive image & text recognition tool built with OpenCV, Tesseract OCR, and MobileNet-SSD — reads text from images and detects objects/faces in them, with automatic fallbacks so it never crashes.
 
@@ -71,3 +77,43 @@ MIT — see [LICENSE](LICENSE).
 **Muhammad Farhan**
 [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [Kaggle](https://www.kaggle.com/muhammadfarhanmrs) · [GitHub](https://github.com/Farhanillahiclass)
 
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Smart Vision Assistant Pro architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Smart Vision Assistant Pro modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-25364a?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Tesseract-OCR-25364a?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Pillow-25364a?style=for-the-badge&logo=pillow&logoColor=white" alt="Pillow"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/ipywidgets-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="ipywidgets">
+
+
+## Repository structure (verified)
+
+```text
+smart-vision-assistant-pro/
+├── smart-vision-assistant.ipynb  # Main interactive notebook
+├── requirements.txt
+├── LICENSE
+└── README.md
+
+# Tesseract OCR engine is installed separately from the Python package.
+```
+
+
+## ⭐ Support this project
+
+[Star this repository](https://github.com/Farhanillahiclass/smart-vision-assistant-pro/stargazers) · [Share this project](https://github.com/Farhanillahiclass/smart-vision-assistant-pro) · [Open an issue](https://github.com/Farhanillahiclass/smart-vision-assistant-pro/issues)
+
+## 👋 Follow & connect
+
+- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

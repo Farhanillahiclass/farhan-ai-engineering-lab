@@ -7,6 +7,8 @@
 
 # Daily Evening Digest for Slack
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=Star%20the%20portfolio" alt="Star the portfolio"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 <p align="center"><a href="https://youtu.be/HcXO7-SIWKY"><img src="https://img.youtube.com/vi/HcXO7-SIWKY/hqdefault.jpg" alt="▶ Watch Daily Evening Digest for Slack demo" width="640"></a></p>
 <p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
 
@@ -67,4 +69,5 @@ These logos identify the automation platform and external services represented i
 - [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
 - [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
 - [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
 - [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)

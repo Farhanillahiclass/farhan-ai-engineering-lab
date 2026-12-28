@@ -1,5 +1,12 @@
 # Phishing URL Detector
 
+
+## Visual gallery
+
+<p align="center"><img src="../../assets/covers/phishing-url-detector.svg" alt="phishing-url-detector project cover" width="100%"></p>
+<p align="center"><img src="../../source/phishing-url-detector/portfolio-visuals/architecture.svg" alt="phishing-url-detector architecture diagram" width="100%"></p>
+<p align="center"><img src="../../source/phishing-url-detector/portfolio-visuals/project-cards.svg" alt="phishing-url-detector capability cards" width="100%"></p>
+
 <p align="center"><img src="../../assets/covers/phishing-url-detector.svg" alt="phishing-url-detector project visual" width="100%"></p>
 
 
@@ -105,3 +112,14 @@ Check the **LICENSE** file in the downloaded source repository before reuse or r
 ---
 
 [Back to project index](../../README.md) · [Back to main portfolio](../../../README.md)
+
+
+## ⭐ Support & follow
+
+- [Star the original project](https://github.com/Farhanillahiclass/phishing-url-detector/stargazers)
+- [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

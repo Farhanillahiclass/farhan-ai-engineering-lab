@@ -1,4 +1,8 @@
+<p align="center"><img src="./portfolio-visuals/hero.svg" alt="Tech Stack Recommender isometric project banner" width="100%"></p>
+
 # Tech Stack Recommender
+
+<p align="center"><a href="https://github.com/Farhanillahiclass/tech-stack-recommender/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/tech-stack-recommender?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
 
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)]()
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)]()
@@ -162,3 +166,45 @@ AI Engineering Intern @ [DecodeLabs](https://www.decodelabs.tech)
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Tech Stack Recommender architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Tech Stack Recommender modules" width="100%"></p>
+
+
+## Technology stack
+
+<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/CSV-25364a?style=for-the-badge&logo=files-csv&logoColor=white" alt="CSV"> <img src="https://img.shields.io/badge/unittest-25364a?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
+
+
+## Repository structure (verified)
+
+```text
+tech-stack-recommender/
+├── src/tech_stack_recommender/  # Recommender engine and CLI
+├── data/raw_skills.csv          # Role-to-skill dataset
+├── examples/demo.py             # Programmatic examples
+├── tests/                       # unittest coverage
+├── pyproject.toml
+├── requirements.txt
+├── LICENSE
+└── README.md
+```
+
+
+## ⭐ Support this project
+
+[Star this repository](https://github.com/Farhanillahiclass/tech-stack-recommender/stargazers) · [Share this project](https://github.com/Farhanillahiclass/tech-stack-recommender) · [Open an issue](https://github.com/Farhanillahiclass/tech-stack-recommender/issues)
+
+## 👋 Follow & connect
+
+- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

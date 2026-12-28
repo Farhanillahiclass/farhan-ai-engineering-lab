@@ -1,5 +1,7 @@
 # MRS Platform Tech — Full Bot Hub & Monitor
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=Star%20the%20portfolio" alt="Star the portfolio"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+
 ## Verified workflow screenshots
 
 <table>
@@ -9,6 +11,12 @@
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-telegram-response-003.webp"><img src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/evidence/screenshots/n8n/mrs-platform-tech-bot-hub/mrs-platform-tech-bot-hub-telegram-response-003.webp" alt="Telegram response example" width="100%"></a><p align="center"><sub>Telegram response example</sub></p></td>
 </tr>
 </table>
+
+## Workflow architecture
+
+<p align="center"><img src="./workflow-architecture.svg" alt="MRS Platform Tech — Full Bot Hub &amp; Monitor workflow architecture generated from exported n8n JSON" width="100%"></p>
+
+<sub>Static map of exported nodes and main-output connections; not a live execution trace.</sub>
 
 <!-- N8N-CARD-START -->
 <table>
@@ -70,3 +78,22 @@ Static JSON and archive review only. This does not claim successful import, live
 
 Configure credentials securely in your own n8n instance.
 <!-- N8N-ZIP-DOWNLOADS-END -->
+
+
+## n8n platform & integration logos
+
+<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+
+These logos identify the automation platform and external services represented in the exported workflow. The workflow JSON remains the source of truth for the actual node configuration.
+
+## Core n8n nodes
+
+`Schedule Trigger` · `HTTP Request` · `Merge` · `Code` · `IF` · `Data Table` · `Telegram` · `Telegram Trigger` · `Switch`
+
+## ⭐ Support & follow
+
+- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
+- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)

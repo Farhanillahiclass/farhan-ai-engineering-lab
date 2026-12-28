@@ -1,5 +1,12 @@
 # ILLI AI — Offline AI Assistant
 
+
+## Visual gallery
+
+<p align="center"><img src="../../assets/covers/illi-ai.svg" alt="illi-ai project cover" width="100%"></p>
+<p align="center"><img src="../../assets/diagrams/illi-ai-architecture.svg" alt="illi-ai architecture diagram" width="100%"></p>
+<p align="center"><img src="../../assets/diagrams/illi-ai-capabilities.svg" alt="illi-ai capability cards" width="100%"></p>
+
 <p align="center"><img src="../../assets/covers/illi-ai.svg" alt="ILLI AI visual" width="100%"></p>
 
 
@@ -37,3 +44,14 @@ This is a showcase-only project in the consolidated portfolio. Its complete sour
 - [ ] Link verified demo videos and release artifacts.
 
 The project is user-confirmed as workable and tested. The checklist above tracks independent portfolio re-verification; no new test execution is claimed by this documentation update.
+
+
+## ⭐ Support & follow
+
+- [Star the original project](https://github.com/Farhanillahiclass/illi-ai-assistant/stargazers)
+- [Follow on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
+- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
