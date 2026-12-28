@@ -14,7 +14,7 @@ LOG_FILE="${WORKSPACE_DIR}/audit/source-repo-sync.log"
 mkdir -p "${SOURCE_DIR}" "$(dirname -- "${LOG_FILE}")"
 touch "${LOG_FILE}"
 
-# Deliberate exclusions: protected, independent showcase-only, or explicitly excluded.
+# Deliberate exclusions: protected or explicitly excluded. ILLI AI and Gyrus AI are owned independent projects and are cloned below.
 EXCLUDED=(
   "illi-ai-assistant"
   "gyrus-ai-agent"
