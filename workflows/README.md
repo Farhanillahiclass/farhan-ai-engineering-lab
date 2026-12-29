@@ -1,8 +1,8 @@
-# n8n Workflow Library
+# n8n Automation Workflow Collection
 
 <p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20this%20lab&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&logoColor=white&label=Follow%20Farhan&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-A curated library of 17 n8n workflow exports covering business automation, AI-assisted research, CRM and lead operations, publishing, messaging and monitoring. Each workflow has its own guide, export, architecture visual and downloadable package.
+This collection contains 17 n8n workflow exports covering business automation, AI-assisted research, CRM and lead operations, publishing, messaging and monitoring. Each dedicated workflow README is the technical guide and should explain the trigger, node sequence, data transformations, external services, credentials, inputs and outputs, setup, test procedure, failure handling, security considerations and known limitations. The JSON export is an inactive starting point, not proof of a working live integration.
 
 <p align="center"><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets"> <img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></p>
 
@@ -223,4 +223,4 @@ python scripts/build-audit-n8n-zips.py
 
 The ZIP is generated inside the workflow folder. Add one card to this page. Never publish credentials, private webhook URLs or real customer data.
 
-[Publishing guide](../docs/N8N-WORKFLOW-PUBLISHING.md) · [Back to AI Engineering Lab](../README.md)
+[Publishing guide](../docs/N8N-WORKFLOW-PUBLISHING.md) · [Back to AI Engineering Collection](../README.md)
