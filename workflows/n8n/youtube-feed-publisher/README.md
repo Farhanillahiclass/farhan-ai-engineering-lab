@@ -34,7 +34,7 @@ YouTube-related feed/content handling with configured publishing or notification
 
 - **Source:** reviewed n8n backup archive
 - **Nodes:** 8
-- **Release:** documentation package; import JSON remains gated on final sanitization review.
+- **Release:** workflow JSON and ZIP are present in this collection. The export is inactive; the publishing HTTP contract and credentials require verification.
 
 ## Setup
 Use a separate n8n test workspace, reconnect credentials inside n8n, replace private configuration, and test with synthetic data before activation.
