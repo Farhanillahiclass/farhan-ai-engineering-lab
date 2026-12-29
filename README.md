@@ -1,7 +1,7 @@
 # AI Engineering Collection
 
 <p align="center">
-  <img src="./assets/hero-v2.svg" alt="Muhammad Farhan — AI Engineering Collection" width="100%">
+  <img src="./assets/hero-v3.svg" alt="Muhammad Farhan — AI Engineering Collection" width="100%">
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ This repository brings together project snapshots and technical documentation in
 <div align="center">
 
 <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab">
-  <img src="./assets/collection-navigation-v2.svg" width="100%" alt="Collection navigator: 17 projects, 17 workflows and 5 independent repositories">
+  <img src="./assets/collection-navigation-v3.svg" width="100%" alt="Collection navigator: 17 projects, 17 workflows and 5 independent repositories">
 </a>
 
 <p>
