@@ -148,6 +148,27 @@ jupyter notebook Loan_Approval_Screening_LogisticRegression.ipynb
 
 ## Visual overview
 
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Loan Approval Screening — Logistic Regression architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Loan Approval Screening — Logistic Regression project modules" width="100%"></p>
+
+
+## Repository structure (verified)
+
+```text
+loan-approval-logistic-regression/
+├── Loan_Approval_Screening_LogisticRegression.ipynb
+├── Loan_Approval_Screening_LogisticRegression.html
+├── Loan_Approval_Screening_Report.pdf
+├── loan_approval_dataset.csv
+├── loan_approval_dataset_augmented.csv
+├── supporting_material/       # Analysis and report charts
+├── LICENSE
+└── README.md
+```
+
+
+## Support and contact
+
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
