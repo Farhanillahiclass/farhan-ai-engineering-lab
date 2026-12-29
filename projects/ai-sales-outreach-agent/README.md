@@ -82,7 +82,7 @@ ai-sales-outreach-agent/
 └── card.svg
 ```
 
-The downloadable ZIP contains the packaged project files. The separate source repository is linked above; this folder is the portfolio presentation and package entry.
+The downloadable ZIP contains the packaged project files. The separate source repository is linked above; this folder is the collection's documentation and package entry.
 
 
 
