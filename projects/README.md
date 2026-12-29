@@ -6,145 +6,211 @@ Explore 17 documented projects across Python engineering, machine learning, comp
 
 <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="./ai-sales-outreach-agent/"><img src="./ai-sales-outreach-agent/card.svg" alt="AI Sales Outreach Agent project card" width="100%"></a>
-<p><strong>🤖 AI Sales Outreach Agent</strong></p>
-<p>Lead research and human-reviewed outreach automation</p>
-<p><sub>AI Automation</sub></p>
-<p><a href="./ai-sales-outreach-agent/">Open project</a> · <a href="./ai-sales-outreach-agent/ai-sales-outreach-agent.zip">📦 Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="./bacterial-growth-diffusion-simulator/"><img src="./bacterial-growth-diffusion-simulator/card.svg" alt="Bacterial Growth & Diffusion Simulator project card" width="100%"></a>
-<p><strong>🧫 Bacterial Growth & Diffusion Simulator</strong></p>
-<p>Scientific computing and mathematical modelling</p>
-<p><sub>Scientific Computing</sub></p>
-<p><a href="./bacterial-growth-diffusion-simulator/">Open project</a> · <a href="./bacterial-growth-diffusion-simulator/bacterial-growth-diffusion-simulator.zip">📦 Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="./whatsapp-automation-mvp/"><img src="./whatsapp-automation-mvp/card.svg" alt="WhatsApp Automation MVP project card" width="100%"></a>
-<p><strong>💬 WhatsApp Automation MVP</strong></p>
-<p>Flask webhook and messaging dashboard</p>
-<p><sub>Automation</sub></p>
-<p><a href="./whatsapp-automation-mvp/">Open project</a> · <a href="./whatsapp-automation-mvp/whatsapp-automation-mvp.zip">📦 Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="./education-opportunities-alert-bot/"><img src="./education-opportunities-alert-bot/card.svg" alt="Education Opportunities Alert Bot project card" width="100%"></a>
-<p><strong>🎓 Education Opportunities Alert Bot</strong></p>
-<p>Education opportunity discovery and alerts</p>
-<p><sub>Automation</sub></p>
-<p><a href="./education-opportunities-alert-bot/">Open project</a> · <a href="./education-opportunities-alert-bot/education-opportunities-alert-bot.zip">📦 Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="./exoplanet-detection/"><img src="./exoplanet-detection/card.svg" alt="Exoplanet Detection project card" width="100%"></a>
-<p><strong>🪐 Exoplanet Detection</strong></p>
-<p>Deep-learning analysis of astronomical observations</p>
-<p><sub>Deep Learning</sub></p>
-<p><a href="./exoplanet-detection/">Open project</a> · <a href="./exoplanet-detection/exoplanet-detection.zip">📦 Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="./galaxy-classification/"><img src="./galaxy-classification/card.svg" alt="Galaxy Classification — SDSS project card" width="100%"></a>
-<p><strong>🌌 Galaxy Classification — SDSS</strong></p>
-<p>Astronomical data classification</p>
-<p><sub>Machine Learning</sub></p>
-<p><a href="./galaxy-classification/">Open project</a> · <a href="./galaxy-classification/galaxy-classification.zip">📦 Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="./iris-knn-classifier/"><img src="./iris-knn-classifier/card.svg" alt="Iris Classification — KNN project card" width="100%"></a>
-<p><strong>🌸 Iris Classification — KNN</strong></p>
-<p>Supervised learning and evaluation</p>
-<p><sub>Machine Learning</sub></p>
-<p><a href="./iris-knn-classifier/">Open project</a> · <a href="./iris-knn-classifier/iris-knn-classifier.zip">📦 Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="./loan-approval-classifier/"><img src="./loan-approval-classifier/card.svg" alt="Loan Approval Classifier project card" width="100%"></a>
-<p><strong>📊 Loan Approval Classifier</strong></p>
-<p>Logistic regression and data analysis</p>
-<p><sub>Data Science</sub></p>
-<p><a href="./loan-approval-classifier/">Open project</a> · <a href="./loan-approval-classifier/loan-approval-classifier.zip">📦 Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="./phishing-url-detector/"><img src="./phishing-url-detector/card.svg" alt="Phishing URL Detector project card" width="100%"></a>
-<p><strong>🛡️ Phishing URL Detector</strong></p>
-<p>URL features and security-focused ML</p>
-<p><sub>Cybersecurity</sub></p>
-<p><a href="./phishing-url-detector/">Open project</a> · <a href="./phishing-url-detector/phishing-url-detector.zip">📦 Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="./python-programming/"><img src="./python-programming/card.svg" alt="Python Programming project card" width="100%"></a>
-<p><strong>🐍 Python Programming</strong></p>
-<p>Learning notebooks and practical coding</p>
-<p><sub>Python</sub></p>
-<p><a href="./python-programming/">Open project</a> · <a href="./python-programming/python-programming.zip">📦 Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="./python-core-handbook/"><img src="./python-core-handbook/card.svg" alt="Python Core & Advanced Handbook project card" width="100%"></a>
-<p><strong>📘 Python Core & Advanced Handbook</strong></p>
-<p>Structured Python learning resource</p>
-<p><sub>Python</sub></p>
-<p><a href="./python-core-handbook/">Open project</a> · <a href="./python-core-handbook/python-core-handbook.zip">📦 Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="./quantum-star-simulation/"><img src="./quantum-star-simulation/card.svg" alt="Quantum Star Simulation project card" width="100%"></a>
-<p><strong>⚛️ Quantum Star Simulation</strong></p>
-<p>Qiskit and scientific visualisation</p>
-<p><sub>Quantum Computing</sub></p>
-<p><a href="./quantum-star-simulation/">Open project</a> · <a href="./quantum-star-simulation/quantum-star-simulation.zip">📦 Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="./pyguide-ai/"><img src="./pyguide-ai/card.svg" alt="PyGuide AI project card" width="100%"></a>
-<p><strong>🧠 PyGuide AI</strong></p>
-<p>Knowledge-based Python learning assistant</p>
-<p><sub>AI Assistant</sub></p>
-<p><a href="./pyguide-ai/">Open project</a> · <a href="./pyguide-ai/pyguide-ai.zip">📦 Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="./smart-vision-assistant/"><img src="./smart-vision-assistant/card.svg" alt="Smart Vision Assistant Pro project card" width="100%"></a>
-<p><strong>👁️ Smart Vision Assistant Pro</strong></p>
-<p>OCR and computer-vision tools</p>
-<p><sub>Computer Vision</sub></p>
-<p><a href="./smart-vision-assistant/">Open project</a> · <a href="./smart-vision-assistant/smart-vision-assistant.zip">📦 Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="./student-performance-analysis/"><img src="./student-performance-analysis/card.svg" alt="Student Performance Analysis project card" width="100%"></a>
-<p><strong>📈 Student Performance Analysis</strong></p>
-<p>Exploratory analysis and feature engineering</p>
-<p><sub>Data Science</sub></p>
-<p><a href="./student-performance-analysis/">Open project</a> · <a href="./student-performance-analysis/student-performance-analysis.zip">📦 Download ZIP</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="./taskflow-cli/"><img src="./taskflow-cli/card.svg" alt="TaskFlow CLI project card" width="100%"></a>
-<p><strong>🧩 TaskFlow CLI</strong></p>
-<p>Modular command-line task manager</p>
-<p><sub>Python · CLI</sub></p>
-<p><a href="./taskflow-cli/">Open project</a> · <a href="./taskflow-cli/taskflow-cli.zip">📦 Download ZIP</a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" width="100%" valign="top">
-<a href="./tech-stack-recommender/"><img src="./tech-stack-recommender/card.svg" alt="Tech Stack Recommender project card" width="100%"></a>
-<p><strong>🧭 Tech Stack Recommender</strong></p>
-<p>Technology matching with text similarity</p>
-<p><sub>Machine Learning</sub></p>
-<p><a href="./tech-stack-recommender/">Open project</a> · <a href="./tech-stack-recommender/tech-stack-recommender.zip">📦 Download ZIP</a></p>
-</td>
-</tr>
-</table>
+---
+
+### 🤖 AI Sales Outreach Agent
+
+<a href="./ai-sales-outreach-agent/"><img src="./ai-sales-outreach-agent/card.svg" alt="AI Sales Outreach Agent project card" width="720"></a>
+
+Lead research and human-reviewed outreach automation
+
+<sub>AI Automation</sub>
+
+[Open project](./ai-sales-outreach-agent/) · [📦 Download ZIP](./ai-sales-outreach-agent/ai-sales-outreach-agent.zip)
+
+---
+
+### 🧫 Bacterial Growth & Diffusion Simulator
+
+<a href="./bacterial-growth-diffusion-simulator/"><img src="./bacterial-growth-diffusion-simulator/card.svg" alt="Bacterial Growth & Diffusion Simulator project card" width="720"></a>
+
+Scientific computing and mathematical modelling
+
+<sub>Scientific Computing</sub>
+
+[Open project](./bacterial-growth-diffusion-simulator/) · [📦 Download ZIP](./bacterial-growth-diffusion-simulator/bacterial-growth-diffusion-simulator.zip)
+
+---
+
+### 💬 WhatsApp Automation MVP
+
+<a href="./whatsapp-automation-mvp/"><img src="./whatsapp-automation-mvp/card.svg" alt="WhatsApp Automation MVP project card" width="720"></a>
+
+Flask webhook and messaging dashboard
+
+<sub>Automation</sub>
+
+[Open project](./whatsapp-automation-mvp/) · [📦 Download ZIP](./whatsapp-automation-mvp/whatsapp-automation-mvp.zip)
+
+---
+
+### 🎓 Education Opportunities Alert Bot
+
+<a href="./education-opportunities-alert-bot/"><img src="./education-opportunities-alert-bot/card.svg" alt="Education Opportunities Alert Bot project card" width="720"></a>
+
+Education opportunity discovery and alerts
+
+<sub>Automation</sub>
+
+[Open project](./education-opportunities-alert-bot/) · [📦 Download ZIP](./education-opportunities-alert-bot/education-opportunities-alert-bot.zip)
+
+---
+
+### 🪐 Exoplanet Detection
+
+<a href="./exoplanet-detection/"><img src="./exoplanet-detection/card.svg" alt="Exoplanet Detection project card" width="720"></a>
+
+Deep-learning analysis of astronomical observations
+
+<sub>Deep Learning</sub>
+
+[Open project](./exoplanet-detection/) · [📦 Download ZIP](./exoplanet-detection/exoplanet-detection.zip)
+
+---
+
+### 🌌 Galaxy Classification — SDSS
+
+<a href="./galaxy-classification/"><img src="./galaxy-classification/card.svg" alt="Galaxy Classification — SDSS project card" width="720"></a>
+
+Astronomical data classification
+
+<sub>Machine Learning</sub>
+
+[Open project](./galaxy-classification/) · [📦 Download ZIP](./galaxy-classification/galaxy-classification.zip)
+
+---
+
+### 🌸 Iris Classification — KNN
+
+<a href="./iris-knn-classifier/"><img src="./iris-knn-classifier/card.svg" alt="Iris Classification — KNN project card" width="720"></a>
+
+Supervised learning and evaluation
+
+<sub>Machine Learning</sub>
+
+[Open project](./iris-knn-classifier/) · [📦 Download ZIP](./iris-knn-classifier/iris-knn-classifier.zip)
+
+---
+
+### 📊 Loan Approval Classifier
+
+<a href="./loan-approval-classifier/"><img src="./loan-approval-classifier/card.svg" alt="Loan Approval Classifier project card" width="720"></a>
+
+Logistic regression and data analysis
+
+<sub>Data Science</sub>
+
+[Open project](./loan-approval-classifier/) · [📦 Download ZIP](./loan-approval-classifier/loan-approval-classifier.zip)
+
+---
+
+### 🛡️ Phishing URL Detector
+
+<a href="./phishing-url-detector/"><img src="./phishing-url-detector/card.svg" alt="Phishing URL Detector project card" width="720"></a>
+
+URL features and security-focused ML
+
+<sub>Cybersecurity</sub>
+
+[Open project](./phishing-url-detector/) · [📦 Download ZIP](./phishing-url-detector/phishing-url-detector.zip)
+
+---
+
+### 🐍 Python Programming
+
+<a href="./python-programming/"><img src="./python-programming/card.svg" alt="Python Programming project card" width="720"></a>
+
+Learning notebooks and practical coding
+
+<sub>Python</sub>
+
+[Open project](./python-programming/) · [📦 Download ZIP](./python-programming/python-programming.zip)
+
+---
+
+### 📘 Python Core & Advanced Handbook
+
+<a href="./python-core-handbook/"><img src="./python-core-handbook/card.svg" alt="Python Core & Advanced Handbook project card" width="720"></a>
+
+Structured Python learning resource
+
+<sub>Python</sub>
+
+[Open project](./python-core-handbook/) · [📦 Download ZIP](./python-core-handbook/python-core-handbook.zip)
+
+---
+
+### ⚛️ Quantum Star Simulation
+
+<a href="./quantum-star-simulation/"><img src="./quantum-star-simulation/card.svg" alt="Quantum Star Simulation project card" width="720"></a>
+
+Qiskit and scientific visualisation
+
+<sub>Quantum Computing</sub>
+
+[Open project](./quantum-star-simulation/) · [📦 Download ZIP](./quantum-star-simulation/quantum-star-simulation.zip)
+
+---
+
+### 🧠 PyGuide AI
+
+<a href="./pyguide-ai/"><img src="./pyguide-ai/card.svg" alt="PyGuide AI project card" width="720"></a>
+
+Knowledge-based Python learning assistant
+
+<sub>AI Assistant</sub>
+
+[Open project](./pyguide-ai/) · [📦 Download ZIP](./pyguide-ai/pyguide-ai.zip)
+
+---
+
+### 👁️ Smart Vision Assistant Pro
+
+<a href="./smart-vision-assistant/"><img src="./smart-vision-assistant/card.svg" alt="Smart Vision Assistant Pro project card" width="720"></a>
+
+OCR and computer-vision tools
+
+<sub>Computer Vision</sub>
+
+[Open project](./smart-vision-assistant/) · [📦 Download ZIP](./smart-vision-assistant/smart-vision-assistant.zip)
+
+---
+
+### 📈 Student Performance Analysis
+
+<a href="./student-performance-analysis/"><img src="./student-performance-analysis/card.svg" alt="Student Performance Analysis project card" width="720"></a>
+
+Exploratory analysis and feature engineering
+
+<sub>Data Science</sub>
+
+[Open project](./student-performance-analysis/) · [📦 Download ZIP](./student-performance-analysis/student-performance-analysis.zip)
+
+---
+
+### 🧩 TaskFlow CLI
+
+<a href="./taskflow-cli/"><img src="./taskflow-cli/card.svg" alt="TaskFlow CLI project card" width="720"></a>
+
+Modular command-line task manager
+
+<sub>Python · CLI</sub>
+
+[Open project](./taskflow-cli/) · [📦 Download ZIP](./taskflow-cli/taskflow-cli.zip)
+
+---
+
+### 🧭 Tech Stack Recommender
+
+<a href="./tech-stack-recommender/"><img src="./tech-stack-recommender/card.svg" alt="Tech Stack Recommender project card" width="720"></a>
+
+Technology matching with text similarity
+
+<sub>Machine Learning</sub>
+
+[Open project](./tech-stack-recommender/) · [📦 Download ZIP](./tech-stack-recommender/tech-stack-recommender.zip)
+
+---
 
 ---
 
