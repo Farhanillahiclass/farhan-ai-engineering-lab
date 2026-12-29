@@ -124,8 +124,6 @@ loan-approval-logistic-regression/
 ## 🚀 How to Run
 
 ```bash
-git clone https://github.com/Farhanillahiclass/loan-approval-logistic-regression.git
-cd loan-approval-logistic-regression
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 jupyter notebook Loan_Approval_Screening_LogisticRegression.ipynb
 ```
@@ -150,33 +148,6 @@ jupyter notebook Loan_Approval_Screening_LogisticRegression.ipynb
 
 ## Visual overview
 
-<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Loan Approval Screening — Logistic Regression architecture" width="100%"></p>
-<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Loan Approval Screening — Logistic Regression project modules" width="100%"></p>
-
-
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-0F766E?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-0F766E?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-0F766E?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/scikit-learn-0F766E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Matplotlib-0F766E?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-0F766E?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-0F766E?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-
-
-## Repository structure (verified)
-
-```text
-loan-approval-logistic-regression/
-├── Loan_Approval_Screening_LogisticRegression.ipynb
-├── Loan_Approval_Screening_LogisticRegression.html
-├── Loan_Approval_Screening_Report.pdf
-├── loan_approval_dataset.csv
-├── loan_approval_dataset_augmented.csv
-├── supporting_material/       # Analysis and report charts
-├── LICENSE
-└── README.md
-```
-
-
-## Support and contact
-
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
