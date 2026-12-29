@@ -170,6 +170,11 @@ loan-approval-logistic-regression/
 ```
 
 
+
+## Data provenance and metric interpretation
+
+The original CSV contains 4,269 rows and the documented augmentation adds 3,000 synthetic rows for a separate experiment. The notebook/report should be consulted to determine exactly which dataset version produced each metric. Do not assume the reported metric table applies equally to both datasets. Synthetic augmentation can change the distribution and apparent performance; it is not equivalent to collecting additional independent applicants.
+
 ## Support and contact
 
 
