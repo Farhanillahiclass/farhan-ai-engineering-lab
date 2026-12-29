@@ -47,7 +47,7 @@ Release status: the 19-node workflow JSON and ZIP package are available for revi
 - Error handling and operational visibility where implemented
 
 ## Setup
-1. Import only a reviewed, sanitized workflow export when it is added to this folder.
+1. Import the reviewed `workflow.json` export into a separate n8n test workspace.
 2. Recreate credentials inside your own n8n instance.
 3. Replace account-specific IDs, URLs and destinations with your own test configuration.
 4. Test with synthetic data in a separate workspace.
