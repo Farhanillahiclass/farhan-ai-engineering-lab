@@ -21,7 +21,7 @@ This is not a claim that every item is a finished commercial product. Some entri
 | Area | Included material | Browse |
 |---|---|---|
 | **17 software and AI projects** | Python applications, machine learning, computer vision, scientific computing, data analysis and learning resources. | [Project collection](./projects/README.md) |
-| **17 n8n workflow exports** | Lead research, CRM, content publishing, messaging, monitoring and operational automation. | [Workflow collection](./workflows/README.md) |
+| **17 n8n workflow exports · 481 nodes** | Lead research, CRM, content publishing, messaging, monitoring and operational automation. | [Workflow collection](./workflows/README.md) |
 | **Independent repositories** | Larger projects maintained in their own repositories, linked below rather than copied here. | [Related repositories](#independent-project-repositories) |
 
 ## How each entry should be understood
