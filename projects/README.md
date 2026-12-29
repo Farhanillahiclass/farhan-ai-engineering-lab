@@ -1,8 +1,8 @@
-# Project Catalogue
+# Software & AI Project Collection
 
 <p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20this%20lab&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&logoColor=white&label=Follow%20Farhan&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-Explore 17 documented projects across Python engineering, machine learning, computer vision, scientific computing, data analysis and applied automation. Each card opens a self-contained project directory with implementation details and a ZIP package where available.
+This collection contains 17 documented software, AI, Python-learning and scientific-computing entries. Use each dedicated project README as the technical guide: it should describe the problem, scope, architecture, important files, dependencies, inputs and outputs, setup, operation, validation evidence, limitations and reuse notes. A card is only an index; the project README and source files are the authoritative technical detail.
 
 <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"></p>
 
@@ -212,4 +212,4 @@ Technology matching with text similarity
 
 ---
 
-[Back to AI Engineering Lab](../README.md) · [Browse n8n workflows](../workflows/README.md)
+[Back to AI Engineering Collection](../README.md) · [Browse n8n workflows](../workflows/README.md)
