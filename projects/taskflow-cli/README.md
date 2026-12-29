@@ -22,7 +22,7 @@ The project demonstrates clean software architecture, object-oriented design pat
 - **Atomic JSON Persistence:** Safe multi-transaction handling preventing file corruption during hardware or process interrupts.
 - **Custom Exception Handling:** Hierarchical exception structure isolating standard Python errors from domain logic failures.
 - **Dynamic Overdue Engine:** Real-time state computation evaluating task deadlines against system clock without manual intervention.
-- **Zero External Dependencies:** Native standard library implementation ensuring 100% cross-platform compatibility and zero security exposure from third-party packages.
+- **Zero External Dependencies:** Native standard library implementation reducing dependency-management overhead. Platform behaviour can still vary, and standard-library code still requires normal security review.
 
 ---
 
