@@ -226,6 +226,29 @@ Released under the [MIT License](LICENSE).
 
 ## Visual overview
 
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Phishing URL Detector architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Phishing URL Detector project modules" width="100%"></p>
+
+
+## Repository structure (verified)
+
+```text
+phishing-url-detector/
+├── src/                 # Feature extraction, training, evaluation and app
+├── tests/               # Unit and integration tests
+├── notebooks/           # Exploratory analysis
+├── models/              # Saved model and metadata
+├── reports/             # Evaluation reports and metrics
+├── requirements.txt
+├── requirements-dev.txt
+├── pytest.ini
+├── LICENSE
+└── README.md
+```
+
+
+## Support and contact
+
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
