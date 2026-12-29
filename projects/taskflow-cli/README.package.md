@@ -76,7 +76,7 @@ The package includes CLI and test-run screenshots:
 - `screenshots/01_menu_and_add_task.png`
 - `screenshots/02_view_and_sort.png`
 - `screenshots/03_summary_report.png`
-- `screenshots/04_unit_tests - Copy.png`
+- [Unit test run](screenshots/04_unit_tests%20-%20Copy.png)
 
 ## Limitations
 
