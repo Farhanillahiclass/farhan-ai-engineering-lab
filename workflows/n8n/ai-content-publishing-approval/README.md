@@ -68,6 +68,33 @@ Static archive review only. This page does not claim that the workflow was succe
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 22, including 4 sticky notes |
+| Activation state | Inactive (`active: false`) |
+| Trigger | Hourly schedule |
+| Main processing | HTTP directory fetches → normalization/deduplication → new-item check → Gemini copy generation → copy guardrails → approval routing |
+| Human review | Telegram approval/hold/reject actions are parsed before publishing dispatch |
+| External services represented | Google Gemini, Telegram, HTTP endpoints and Meta publishing payload dispatch |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+1. The schedule trigger polls the configured directory source.
+2. Code nodes normalize and deduplicate incoming records.
+3. The workflow checks whether new items exist before generating content.
+4. Gemini drafts social copy; guardrail code validates copy and UTM tags.
+5. Telegram sends an approval request. Callback handling routes approved, held or rejected decisions.
+6. Approved items are dispatched to the Meta publishing endpoint; audit/status messages record the outcome.
+7. A publish-error branch prepares an error notification and telemetry summary.
+
+### Configuration and safety review
+
+Replace directory endpoints, Meta destinations, Telegram chat IDs and any embedded environment values. Verify Meta API permissions, content format, media requirements and publishing policies. Keep human approval enabled. Test approval, rejection, malformed callback, empty-feed and publish-error branches with synthetic data. The export is inactive and static review does not prove any service connection works.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
