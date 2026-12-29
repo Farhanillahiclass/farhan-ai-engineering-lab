@@ -6,6 +6,32 @@ This collection contains 17 documented software, AI, Python-learning and scienti
 
 <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"></p>
 
+
+## Execution entry points and test metadata
+
+The following table summarizes the entry point or notebook declared by each project runner manifest. A manifest test flag indicates whether a test command is declared in that metadata; it is not a test result. Some notebook projects do not define automated tests.
+
+| Project | Declared entry point / notebook | Test flag in manifest |
+|---|---|---|
+| AI Sales Outreach Agent | External Make.com scenario template; no project-run.json manifest | Not applicable |
+| Bacterial Growth & Diffusion Simulator | src/main.py | Declared |
+| Education Opportunities Alert Bot | bot.py | Not declared |
+| Exoplanet Detection | exoplanet_detection.ipynb | Not declared |
+| Galaxy Classification | Glaxy_classification.ipynb | Not declared |
+| Iris KNN Classifier | iris-classification-knn-pipeline-ipynb (1).ipynb | Not declared |
+| Loan Approval Classifier | Loan_Approval_Screening_LogisticRegression.ipynb | Not declared |
+| Phishing URL Detector | src/app.py | Declared |
+| PyGuide AI | app.py (Streamlit) and main.py (CLI), as documented in its README | Not declared |
+| Python Core Handbook | PYTHON_TEXTBOOK/ | Not declared |
+| Python Programming | Basic.ipynb | Not declared |
+| Quantum Star Simulation | notebooks/01_quantum_simulation.ipynb | Not declared |
+| Smart Vision Assistant | smart-vision-assistant.ipynb | Not declared |
+| Student Performance Analysis | notebook/project1_student_pass_fail.ipynb | Not declared |
+| TaskFlow CLI | run.py | Declared |
+| Tech Stack Recommender | src/tech_stack_recommender/cli.py | Declared |
+| WhatsApp Automation MVP | README documents run.py; runner manifest does not declare an entry point | Not declared |
+
+
 ---
 
 ### 🤖 AI Sales Outreach Agent
