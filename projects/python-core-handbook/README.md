@@ -183,6 +183,23 @@ This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for det
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Python Core &amp; Advanced Handbook learning modules" width="100%"></p>
 
 
+
+## How to navigate the learning material
+
+The chapter folders under PYTHON_TEXTBOOK are the canonical structured textbook. Chapter Markdown files explain concepts; chapter-local notebooks and scripts provide executable examples and practice. The README's chapter map is an index, while the individual chapter files are the authoritative source for the exact lesson content.
+
+### Learning and execution model
+
+- Start with Chapter 1 and progress in order where prerequisites matter.
+- Read the Markdown explanation before running a matching notebook or script.
+- Run notebooks cell-by-cell in a fresh kernel to understand state and dependencies.
+- Use the practice/assessment chapters to test understanding rather than only reading examples.
+- Treat any file labelled empty, root placeholder or future roadmap as incomplete/placeholder material, not a finished lesson.
+
+### Scope and limitations
+
+This is an educational resource assembled from the repository's own Python learning materials. It is not a formally accredited textbook or a substitute for official language/library documentation. The roadmap chapter may describe topics beyond the currently implemented source material; check each linked file's actual contents before assuming a topic is fully covered.
+
 ## Support and contact
 
 
