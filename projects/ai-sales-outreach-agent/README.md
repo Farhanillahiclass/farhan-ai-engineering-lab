@@ -1,4 +1,4 @@
-<p align="center"><a href="./ai-sales-outreach-agent.zip"><img src="https://img.shields.io/badge/⬇️%20Download-Complete%20Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download AI Sales Outreach Agent project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+<p align="center"><a href="./ai-sales-outreach-agent.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download AI Sales Outreach Agent project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
 
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="Autonomous AI Sales Outreach &amp; Lead Qualification Agent isometric project banner" width="100%"></p>
 
