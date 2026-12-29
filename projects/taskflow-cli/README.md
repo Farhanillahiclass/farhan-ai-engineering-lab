@@ -204,6 +204,28 @@ taskflow-cli/
 ```
 
 
+
+## Data model, persistence and behaviour
+
+TaskFlow CLI separates its responsibilities into a task model, storage layer, task manager, CLI interface and domain exceptions. The documented storage format is JSON, and the application uses the Python standard library rather than third-party runtime packages.
+
+| Layer | Responsibility |
+|---|---|
+| Task model | Task fields, validation and serialization |
+| Storage | JSON load/save and atomic-write handling |
+| Task manager | Create, search, filter, sort, update, complete and delete operations |
+| CLI | Menu navigation and user input/output |
+| Exceptions | Domain-specific error reporting |
+| Tests | unittest coverage for core business rules and persistence |
+
+### Input and output
+
+Users enter task titles, optional descriptions, priority values and optional ISO-format due dates. The application stores task records in its JSON data file and computes overdue state from the current system date/time when requested. The README documents a 10-case unit-test suite; run the supplied unittest command to confirm the result in the current environment.
+
+### Limitations
+
+This is a local single-user CLI tool, not a hosted multi-user task service. JSON storage does not provide database-level concurrent-write coordination, remote backup or account authentication. Keep the data file backed up and avoid simultaneous writes from multiple application processes.
+
 ## Support and contact
 
 
