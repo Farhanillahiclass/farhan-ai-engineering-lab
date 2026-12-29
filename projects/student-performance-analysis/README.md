@@ -84,7 +84,7 @@ jupyter notebook notebook/project1_student_pass_fail.ipynb
 
 ## Conclusion
 
-After cleaning and feature engineering, the dataset is ready for a basic classification model with `pass` as the target. Attendance and prior academic performance are the strongest predictors of whether a student passes.
+After cleaning and feature engineering, the dataset is prepared for a basic classification experiment with `pass` as the target. The reported associations are descriptive findings from this dataset, not causal evidence and not a validated basis for evaluating real students. Avoid using the engineered features or findings for consequential educational decisions without representative data, fairness analysis and independent validation.
 
 
 ## Visual overview
