@@ -83,40 +83,28 @@ Exoplanet-Detection-DeepLearning/
 The Kepler CSV datasets are not committed to this repository. Download the required files separately and place them in the data location expected by the notebook or adjust the notebook paths. The published folder listing does not currently contain a tracked data/ directory, so create it locally if you follow the suggested layout.
 
 
-# 🛠️ Installation & Usage
-## 1. Open the project folder
- ```
-Bash
+## 🛠️ Installation & Usage
+
+Create an isolated Python environment and install the declared requirements:
+
+```bash
+python -m venv .venv
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+# Git Bash / macOS / Linux: source .venv/bin/activate
+python -m pip install -r requirements.txt
 ```
 
-# 2. Install Dependencies
-```Bash
-pip install -r requirements.txt
-```
+Download the labelled Kepler training and test CSV files from the dataset source referenced in this guide. The files are not included in this repository. Create a local data directory if needed and place the files where the notebook expects them; inspect the notebook's actual file paths before running.
 
-# 3. Download Data
-Download `exoTrain.csv` and `exoTest.csv` from Kaggle and place them inside the data/ folder.
+Launch the notebook:
 
-4. Run the Jupyter Notebook
-```Bash
+```bash
 jupyter notebook exoplanet_detection.ipynb
-
 ```
 
-## Reported notebook result
+### Reported notebook result
 
-The notebook documentation reports an evaluation accuracy of approximately 99.12%, with binary cross-entropy loss and Adam optimization. This is a reported experiment result, not an independently reproduced benchmark. Re-run the notebook with the specified dataset split and inspect class balance, preprocessing, leakage controls and evaluation code before relying on the figure.
-
-  
-👤 Author
-Muhammad Farhan 
-
-GitHub: [@Farhanillahiclass](https://github.com/Farhanillahiclass)
-
-LinkedIn: [Muhammad Farhan](https://www.linkedin.com/in/farhanmrsofficial)  
-
-Created with 🌌 for Space Science and Machine Learning Exploration.
-
+The notebook documentation reports approximately 99.12% evaluation accuracy, binary cross-entropy loss and Adam optimization. This is a reported experiment result, not an independently reproduced benchmark. Re-run the notebook and inspect class balance, preprocessing, leakage controls and per-class metrics before relying on the figure.
 
 ## Visual overview
 
