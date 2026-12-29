@@ -77,3 +77,22 @@ The workflow JSON is the source of truth for the actual node configuration.
 ## Connect
 
 [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper) · [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
+
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 18 |
+| Activation state | Inactive (`active: false`) |
+| Triggers | Hourly schedule and Telegram bot trigger |
+| Services represented | MRS website/LMS HTTP sources, n8n Data Tables and Telegram |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+The hourly schedule fetches the MRS platform site and LMS/internship sources, merges the results, extracts and scores lead information, and conditionally stores new leads in a Data Table before sending Telegram alerts. The Telegram trigger handles callback queries and button actions, updates confirmed lead records, sends confirmation messages, and supports live page snapshots and bot-hub replies.
+
+### Configuration and safety review
+
+Follow the dedicated [setup checklist](./docs/setup.md). Replace all site/LMS URLs, table identifiers, Telegram bot credentials, chat destinations and callback configuration. Review callback authenticity, webhook exposure, duplicate lead handling, rate limits, retention and outbound HTTP requests. Test schedule, no-lead, new-lead, callback-confirmation and live-fetch paths with synthetic records. The public export is the selected 18-node baseline; the incomplete 21-node extension is not part of this package. Static review does not prove successful import or live operation.
