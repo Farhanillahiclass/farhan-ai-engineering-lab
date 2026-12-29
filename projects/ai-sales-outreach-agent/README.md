@@ -66,7 +66,7 @@ This project is open-source and available under the **MIT License**. See the `LI
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Autonomous AI Sales Outreach &amp; Lead Qualification Agent project modules" width="100%"></p>
 
 
-## Repository structure (portfolio package)
+## Repository structure (collection package)
 
 ```text
 ai-sales-outreach-agent/
