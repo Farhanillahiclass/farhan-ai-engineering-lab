@@ -174,11 +174,6 @@ MIT — see [LICENSE](LICENSE).
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Tech Stack Recommender modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/CSV-0EA5E9?style=for-the-badge&logo=files-csv&logoColor=white" alt="CSV"> <img src="https://img.shields.io/badge/unittest-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
-
-
 ## Repository structure (verified)
 
 ```text
