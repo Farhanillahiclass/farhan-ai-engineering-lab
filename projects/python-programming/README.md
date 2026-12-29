@@ -34,12 +34,6 @@ python -m pip install notebook
 jupyter notebook
 ```
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Jupyter-3776AB?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/Jupyter-Notebook-3776AB?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook">
-
-This repository is a learning resource. Individual notebooks may have additional dependencies; install only the packages needed by the notebook you are running.
-
 ## Support and contact
 
 
