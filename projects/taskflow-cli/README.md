@@ -10,7 +10,7 @@
 ![Python Version](https://img.shields.io/badge/Python-3.9%2B-brightgreen.svg)
 ![Build Status](https://img.shields.io/badge/Tests-10%20Passed-success.svg)
 
-**TaskFlow CLI** is an modular, modular, menu-driven command-line task management suite built in pure standard Python. Developed as part of the **Learn Depth Machine Learning Internship — Track 1 (Level-4 Python Project Challenge: Project #8)**.
+**TaskFlow CLI** is a modular, menu-driven command-line task management suite built in pure standard Python. Developed as part of the **Learn Depth Machine Learning Internship — Track 1 (Level-4 Python Project Challenge: Project #8)**.
 
 The project demonstrates clean software architecture, object-oriented design patterns, persistent JSON storage with atomic writes, custom exception management, and strict input validation.
 
@@ -68,9 +68,7 @@ taskflow-cli/
 - Python 3.9 or higher
 
 ### Environment Setup
-1. Open the project folder:
-   ```bash
-   ```
+1. Open the project folder in your terminal or editor.
 
 2. Confirm Python availability:
    ```bash
