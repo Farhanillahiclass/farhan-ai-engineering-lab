@@ -60,7 +60,7 @@ Selected latest archive export. Publishing credentials and destinations must be 
 ## Repository layout
 - `README.md` — project overview and setup summary
 - `docs/setup.md` — configuration checklist
-- `screenshots/` — visual evidence, after privacy review
+- Screenshots: none are currently published in this repository folder.
 
 ## Validation
 Static archive review only. This page does not claim that the workflow was successfully imported, fully executed, or production-ready.
