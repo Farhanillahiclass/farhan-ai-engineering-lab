@@ -34,7 +34,7 @@ RSS opportunity collection, keyword relevance scoring, deduplication and Telegra
 
 - **Source:** reviewed n8n backup archive
 - **Nodes:** 17
-- **Release:** documentation package; import JSON remains gated on final sanitization review.
+- **Release:** workflow JSON and ZIP are present in this collection. The export is inactive and requires feed, scoring and Telegram configuration.
 
 ## Setup
 Use a separate n8n test workspace, reconnect credentials inside n8n, replace private configuration, and test with synthetic data before activation.
