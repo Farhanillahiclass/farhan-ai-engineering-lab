@@ -127,13 +127,6 @@ Created with 🌌 for Space Science and Machine Learning Exploration.
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Exoplanet Detection using Deep Learning modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TensorFlow-7C3AED?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"> <img src="https://img.shields.io/badge/Keras-7C3AED?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"> <img src="https://img.shields.io/badge/Pandas-7C3AED?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-7C3AED?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/scikit-learn-7C3AED?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-7C3AED?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-
-Technology badges reflect the project documentation and declared dependencies.
-
-
 ## Repository structure (verified)
 
 ```text
