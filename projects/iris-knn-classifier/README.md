@@ -64,9 +64,7 @@ Raw Data ➔ Train/Test Split ➔ StandardScaler ➔ KNeighborsClassifier ➔ Pr
 
 ## 🚀 Installation & Setup
 
-1. **Open the project folder:**
-   ```bash
-   ```
+1. **Open the project folder** in your terminal or editor.
 
 2. **Set Up Virtual Environment (Optional but Recommended):**
    ```bash
