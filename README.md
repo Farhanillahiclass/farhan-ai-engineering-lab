@@ -178,6 +178,7 @@ Where a capability or test result is not established by source code or evidence,
 - `CONTRIBUTING.md` — contribution and maintenance guidance.
 - `SECURITY.md` — security reporting policy.
 - `CODE_OF_CONDUCT.md` — community standards.
+- `LICENSE` — repository licence and reuse terms.
 
 ## Responsible use
 
