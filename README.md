@@ -4,55 +4,109 @@
   <img src="./assets/portfolio-hero.svg" alt="Muhammad Farhan — AI Engineering Collection" width="100%">
 </p>
 
-<p align="center"><strong>Muhammad Farhan</strong><br>AI/ML Student · n8n Workflow Automation Engineer · Junior Researcher</p>
-
 <p align="center">
-  <a href="./projects/README.md">Browse the Software & AI Collection</a> ·
-  <a href="./workflows/README.md">Browse the Automation Workflow Collection</a> ·
-  <a href="https://github.com/Farhanillahiclass">GitHub Profile</a>
+  <strong>Muhammad Farhan</strong><br>
+  AI/ML Student · n8n Workflow Automation Engineer · Junior Researcher
 </p>
 
-**AI Engineering Collection** is a public technical reference library of software projects, machine-learning experiments, Python learning resources, scientific computing work and n8n automation workflow exports. Each entry should explain its purpose, internal design, implementation, setup, expected behaviour, validation status and known limitations.
+<p align="center">
+  <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/tree/main/projects"><strong>Explore Projects</strong></a>
+  ·
+  <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/tree/main/workflows"><strong>Explore n8n Workflows</strong></a>
+  ·
+  <a href="https://github.com/Farhanillahiclass"><strong>GitHub Profile</strong></a>
+</p>
 
-This is not a claim that every item is a finished commercial product. Some entries are learning projects, prototypes, experiments or reusable workflow starting points. Their maturity and verification status must be judged from their own documentation and evidence.
+A curated, documented collection of software projects, AI and machine-learning experiments, Python learning resources, scientific-computing work, and reusable n8n workflow exports.
 
-## Collection overview
+This repository brings together project snapshots and technical documentation in one place. It is a **learning and engineering reference collection**, not a claim that every item is a finished commercial product. Some entries are prototypes, experiments, educational projects, or workflow starting points. Read each project's documentation and validation notes before using it.
 
-| Area | Included material | Browse |
+---
+
+## At a glance
+
+| Collection | What it contains | Open |
 |---|---|---|
-| **17 software and AI projects** | Python applications, machine learning, computer vision, scientific computing, data analysis and learning resources. | [Project collection](./projects/README.md) |
-| **17 n8n workflow exports · 481 nodes** | Lead research, CRM, content publishing, messaging, monitoring and operational automation. | [Workflow collection](./workflows/README.md) |
-| **Independent repositories** | Larger projects maintained in their own repositories, linked below rather than copied here. | [Related repositories](#independent-project-repositories) |
+| **17 software and AI projects** | Python applications, ML experiments, computer vision, data analysis, scientific computing, and learning resources. | [Browse projects](./projects/README.md) |
+| **17 n8n workflow exports** | Business automation, lead operations, research, publishing, messaging, and monitoring workflows. | [Browse workflows](./workflows/README.md) |
+| **6 independent repositories** | Larger or separately maintained projects that retain their own repositories and histories. | [See independent projects](#independent-projects) |
 
-## How each entry should be understood
+## Start here
 
-Every project or workflow should provide enough information for a reader to answer these questions:
+- **Want to explore the code?** Start with the [software and AI project index](./projects/README.md).
+- **Want to inspect automation designs?** Start with the [n8n workflow index](./workflows/README.md).
+- **Want a standalone project copy?** Use the ZIP download link in the relevant project or workflow entry.
+- **Want to understand how an item works?** Read its dedicated README before opening the source files.
+- **Want to reuse a workflow?** Import it into a separate test workspace, configure your own credentials, and test it with synthetic data before enabling it.
 
-1. **Purpose:** What problem or use case does it address?
-2. **Scope:** What is included, and what is deliberately outside its scope?
-3. **Architecture:** What are the main components and how does information move between them?
-4. **Implementation:** Which important files, modules, nodes or functions perform the work?
-5. **Technology:** Which languages, libraries, platforms and external services are used, and what are they used for?
-6. **Inputs and outputs:** What data or events are accepted, and what result is produced?
-7. **Setup and operation:** What prerequisites, configuration and commands are required?
-8. **Validation:** What has been checked, and what evidence supports that status?
-9. **Limitations and risks:** What is incomplete, environment-dependent, untested or unsafe to enable without review?
-10. **Reuse:** What must a reader change before using the code or workflow in their own environment?
+## Software and AI projects
 
-Where a detail is not established by source code, configuration or test evidence, documentation should label it as unknown or requiring verification instead of guessing.
+The project collection contains 17 standalone entries:
 
-## Independent project repositories
+| Project | Area | Summary |
+|---|---|---|
+| [AI Sales Outreach Agent](./projects/ai-sales-outreach-agent/) | AI automation | Make.com sales workflow for lead intake, company research, qualification, calendar availability, human-reviewed email drafts, and Slack notifications. |
+| [Bacterial Growth & Diffusion Simulator](./projects/bacterial-growth-diffusion-simulator/) | Scientific computing | Python/SciPy simulations of logistic population growth and Fickian diffusion. |
+| [WhatsApp Automation MVP](./projects/whatsapp-automation-mvp/) | Automation | Flask dashboard and WhatsApp Cloud API webhook integration, with a separate legacy Streamlit interface. |
+| [Education Opportunities Alert Bot](./projects/education-opportunities-alert-bot/) | Automation | RSS and Google News opportunity collection with duplicate filtering and WhatsApp Web delivery; configuration gaps are documented. |
+| [Exoplanet Detection](./projects/exoplanet-detection/) | Deep learning | TensorFlow/Keras 1D-CNN notebook for Kepler light-curve classification. |
+| [Galaxy Classification](./projects/galaxy-classification/) | Machine learning | SDSS photometry and redshift features with a Random Forest classification notebook. |
+| [Iris KNN Classifier](./projects/iris-knn-classifier/) | Machine learning | Scikit-learn pipeline using feature scaling and K-nearest neighbours. |
+| [Loan Approval Classifier](./projects/loan-approval-classifier/) | Data science | Educational loan-status classification and model evaluation; not a real lending system. |
+| [Phishing URL Detector](./projects/phishing-url-detector/) | Cybersecurity | URL classification using 31 lexical and host-based features; it does not inspect webpage content. |
+| [Python Programming](./projects/python-programming/) | Python learning | Introductory and module-based Jupyter notebooks with practice files. |
+| [Python Core & Advanced Handbook](./projects/python-core-handbook/) | Python learning | Multi-chapter handbook with lessons, notebooks, scripts, and exercises. |
+| [Quantum Star Simulation](./projects/quantum-star-simulation/) | Quantum computing | Qiskit/Aer educational quantum-state simulation, not a validated astrophysical model. |
+| [PyGuide AI](./projects/pyguide-ai/) | AI assistant | Knowledge-based assistant for Python learning. |
+| [Smart Vision Assistant Pro](./projects/smart-vision-assistant/) | Computer vision | Notebook workflow using Tesseract OCR, OpenCV MobileNet-SSD, and Haar Cascade fallback. |
+| [Student Performance Analysis](./projects/student-performance-analysis/) | Data science | Dataset cleaning, exploratory analysis, charts, and feature engineering. |
+| [TaskFlow CLI](./projects/taskflow-cli/) | Python · CLI | Command-line task manager with JSON persistence, filtering, sorting, and unit tests. |
+| [Tech Stack Recommender](./projects/tech-stack-recommender/) | Machine learning | Standard-library content-based recommender using TF-IDF and cosine similarity. |
 
-These projects have their own repositories and histories. They are referenced here, not copied into this collection.
+For complete setup instructions, source layout, ZIP downloads, and project-specific limitations, use the [full project index](./projects/README.md).
 
-| Repository | Technical focus |
-|---|---|
-| [ILLI AI](https://github.com/Farhanillahiclass/illi-ai-assistant) | Local-first assistant, productivity tools, Flask dashboard and optional YOLO26n vision support. [PyPI package](https://pypi.org/project/illi-ai-professional/) |
-| [GYRUS AI Agent](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Desktop assistant with voice/text interaction, tool routing and productivity workflows. |
-| [NOORIX AI](https://github.com/Farhanillahiclass/NOORIX-AI) | Offline-first accessibility research prototype using YOLO26n, OpenCV, OCR and local speech components. |
-| [Agentic AI Journey](https://github.com/Farhanillahiclass/agentic-ai-journey) | Separate learning, study-notes and course-progress repository. |
-| [FlowForge AI](https://github.com/Farhanillahiclass/FlowForge-AI) | Modular n8n orchestration system with 20 reusable business workflows, a workflow gallery and deployment/validation documentation. |
-| [CIVID Dataset](https://github.com/Farhanillahiclass/CIVID-Civilian-Impact-Verified-Incident-Dataset) | Source-verified civilian-impact research dataset with source provenance, uncertainty handling and data-licensing notes. |
+## n8n workflow collection
+
+The automation collection contains **17 workflow JSON exports with 481 nodes in total**. The workflows cover:
+
+- AI-assisted content drafting, review, and publishing
+- Lead discovery, enrichment, qualification, and outreach preparation
+- CRM reporting and sales intelligence
+- Job-search and CV-based matching
+- Telegram and Slack notifications
+- Website monitoring and operational alerts
+- Business operations, inventory, and order handling
+- Research and information collection
+
+Open the [workflow collection index](./workflows/README.md) for the complete inventory, individual workflow guides, and ZIP downloads.
+
+### Workflow safety and validation
+
+The published workflow exports are inactive starting points. Static checks have confirmed that the 17 JSON files parse, contain 481 nodes in total, have unique node names and IDs within each workflow, and have no dangling connection targets. These checks do **not** prove that credentials, APIs, callbacks, node versions, external services, or live executions work.
+
+Before using a workflow:
+
+1. Read its dedicated README and inspect every node.
+2. Import it into a separate test workspace.
+3. Configure your own credentials and replace example or environment-specific values.
+4. Use synthetic test data first.
+5. Review all outbound messages and external actions.
+6. Keep schedules, webhooks, and publishing actions disabled until testing is complete.
+
+Never commit credentials, API keys, private tokens, personal data, or production webhook URLs.
+
+## Independent projects
+
+The following projects are maintained separately. Their original repositories and histories remain the source of truth; they are linked here rather than copied into this collection.
+
+| Project | Repository | Focus |
+|---|---|---|
+| **ILLI AI** | [illi-ai-assistant](https://github.com/Farhanillahiclass/illi-ai-assistant) | Local-first assistant, productivity tools, Flask dashboard, and optional vision support. [PyPI package](https://pypi.org/project/illi-ai-professional/) |
+| **GYRUS AI Agent** | [gyrus-ai-agent](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Desktop assistant with voice/text interaction, tool routing, and productivity workflows. |
+| **NOORIX AI** | [NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI) | Offline-first accessibility research prototype using computer vision, OCR, and local speech components. |
+| **Agentic AI Journey** | [agentic-ai-journey](https://github.com/Farhanillahiclass/agentic-ai-journey) | Separate learning, study-notes, assignment, and course-progress repository. |
+| **CIVID Dataset** | [CIVID-Civilian-Impact-Verified-Incident-Dataset](https://github.com/Farhanillahiclass/CIVID-Civilian-Impact-Verified-Incident-Dataset) | Research dataset with source provenance, uncertainty handling, and data-licensing notes. |
+| **FlowForge AI** | [FlowForge-AI](https://github.com/Farhanillahiclass/FlowForge-AI) | Modular n8n orchestration system with reusable business workflows, a workflow gallery, and deployment/validation documentation. |
 
 ## Technology areas
 
@@ -66,31 +120,35 @@ These projects have their own repositories and histories. They are referenced he
   <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX">
 </p>
 
-<sub>These badges indicate technologies represented in the documented work. They are not certifications or claims of equal proficiency across every tool.</sub>
+These badges indicate technologies represented in the collection. They are not certifications or claims of equal proficiency across every tool.
 
-## Validation and evidence policy
+## How validation is reported
 
-Technical status must be described precisely:
+Project status should be interpreted carefully:
 
-- **Source reviewed** means relevant files were inspected; it does not prove the application runs.
-- **Static validation passed** means a defined structural or syntax check passed; it does not prove external integrations work.
-- **Locally tested** should identify the command, environment and test result where available.
+- **Source reviewed** means relevant files were inspected; it does not prove that an application runs.
+- **Static validation passed** means a defined syntax or structural check passed; it does not prove external integrations work.
+- **Locally tested** should identify the command, environment, and result.
 - **Integration tested** should identify the connected services and test conditions.
 - **Production deployed** should only be stated when a real deployment and its operating context are documented.
 
-For n8n exports, JSON parsing and structural checks do not prove that credentials, APIs, triggers, callbacks or downstream services work. Public exports are inactive starting points. Import them into a separate test workspace, inspect every node, configure your own credentials, replace private identifiers and URLs, and test using synthetic data before enabling schedules, webhooks or outbound actions.
-
-For software projects, read the project guide before installing dependencies or running code. Check dataset requirements, environment assumptions, external downloads, licences and security implications. Never run unfamiliar code with secrets or privileged access.
+Where a capability or test result is not established by source code or evidence, the project documentation should say that it requires verification rather than make assumptions.
 
 ## Repository structure
 
-- [Projects](./projects/README.md) — 17 software, AI, learning and scientific-computing entries.
-- [Workflows](./workflows/README.md) — 17 n8n workflow exports and their guides.
-- [Assets](./assets/) — collection-level visual assets.
-- [Docs](./docs/) — publishing and maintenance guidance.
-- [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md) · [Code of Conduct](./CODE_OF_CONDUCT.md).
+- `projects/` — 17 software, AI, learning, and scientific-computing project packages.
+- `workflows/` — 17 n8n workflow exports and their guides.
+- `assets/` — collection-level visual assets.
+- `docs/` — repository maintenance and publishing guidance.
+- `CONTRIBUTING.md` — contribution and maintenance guidance.
+- `SECURITY.md` — security reporting policy.
+- `CODE_OF_CONDUCT.md` — community standards.
 
-## Explore and connect
+## Responsible use
+
+Check each project's licence, dependencies, data sources, environment assumptions, and security implications before running or redistributing it. Some projects require datasets or services that are not included in the ZIP. Do not use educational models as substitutes for qualified professional decisions, and do not enable automation that sends messages, changes records, or publishes content without understanding its effects.
+
+## Connect
 
 [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper) · [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
 
