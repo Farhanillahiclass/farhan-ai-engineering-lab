@@ -30,7 +30,7 @@ Built as part of a **Computational Biology + AI** learning pathway
 
 3. **Runs simulations** using the parameters learned from synthetic data, so you can predict behavior beyond the measured range.
 
-4. **Generates publication-style plots** comparing real data against fitted models.
+4. **Generates publication-style plots** comparing synthetic observations against fitted models.
 
 5. **Is fully tested** — 12 unit tests verify the math is correct.
 
@@ -109,13 +109,13 @@ All 12 tests should pass, covering:
 
 ## 📊 Example Output
 
-**Growth model fitted to real data:**
+**Growth model fitted to synthetic data:**
 
 The logistic model correctly captures the characteristic S-shaped
 (sigmoidal) bacterial growth curve — slow start, exponential middle
 phase, and plateau as resources become limiting (carrying capacity).
 
-**Diffusion model fitted to real data:**
+**Diffusion model fitted to synthetic data:**
 
 The Gaussian diffusion profile is fit independently at each measured
 time point, and the estimated diffusion coefficients agree closely
@@ -132,7 +132,7 @@ with each other — a good sign that the underlying physical model
 | **Logistic growth** | `N(t) = K / (1 + ((K-N0)/N0)·e^(-rt))` | Growth limited by a carrying capacity `K` |
 | **Doubling time** | `ln(2) / r` | How long it takes the population to double |
 | **Fick's Second Law** | `∂C/∂t = D · ∂²C/∂x²` | How a substance's concentration spreads over space and time |
-| **Gaussian diffusion profile** | `C(x,t) = M/√(4πDt) · e^(-(x-x₀)²/4Dt)` | The analytical solution used to estimate `D` from real data |
+| **Gaussian diffusion profile** | `C(x,t) = M/√(4πDt) · e^(-(x-x₀)²/4Dt)` | The analytical solution used to estimate `D` from synthetic observations |
 
 ---
 
