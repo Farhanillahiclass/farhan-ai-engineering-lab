@@ -153,7 +153,9 @@ The primary application is a Flask web app. The app factory initializes configur
 
 ### Configuration and security review
 
-Set a strong unique Flask SECRET_KEY and keep the WhatsApp access token and webhook verify token in a local environment file. Configure the Meta callback URL and subscribed message event. Verify webhook requests and review signature/authentication handling in the implementation before exposing the endpoint. Use HTTPS, restrict dashboard access, apply rate limits, validate incoming payloads and avoid logging message bodies or tokens unnecessarily.
+Set a strong unique Flask SECRET_KEY and keep the WhatsApp access token and webhook verify token in a local environment file. The current config.py includes insecure fallback values (change-me-in-production and my-verify-token); override both before running outside a disposable local test. Configure the Meta callback URL and subscribed message event.
+
+**Source review finding:** the GET verification route checks the configured verify token, but the POST message handler does not verify Meta's X-Hub-Signature-256 request signature. Do not expose the current webhook publicly as-is. Add signature verification using the app secret, validate payload structure, and use HTTPS. Also review CSRF protection for dashboard forms, login rate limiting, session-cookie settings, rate limits on replies and logging of upstream response bodies. Restrict dashboard access and avoid logging message bodies or tokens unnecessarily.
 
 ### Operational limitations
 
