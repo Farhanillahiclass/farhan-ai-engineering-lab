@@ -190,11 +190,6 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="TaskFlow CLI — Task Management Console modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-475569?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JSON-475569?style=for-the-badge&logo=json&logoColor=white" alt="JSON"> <img src="https://img.shields.io/badge/unittest-475569?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
-
-
 ## Repository structure (verified)
 
 ```text
