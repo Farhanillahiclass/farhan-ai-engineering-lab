@@ -110,6 +110,23 @@ student-performance-eda-feature-engineering/
 No license file is currently included. Until a license is added, the project has no explicit open-source reuse or redistribution grant.
 
 
+
+## Analysis scope, inputs and decision limits
+
+The main implementation is an executed Jupyter notebook that loads the included CSV, checks data types and quality, explores distributions and relationships, cleans invalid/missing/duplicate records, engineers two features, and separates the resulting feature matrix X from the target y.
+
+| Item | Documented value |
+|---|---|
+| Input file | dataset/01_student_pass_fail.csv |
+| Dataset size | 1,020 rows and 5 columns, as reported in this README |
+| Target | pass (1 = Pass, 0 = Fail) |
+| Engineered features | performance_index and study_efficiency |
+| Outputs | Notebook results, five chart images and a PDF report |
+| Model training | No trained classifier is part of this project entry; it prepares data for a later classification stage |
+
+The notebook's findings are associations within this dataset. They do not show that study hours or attendance cause a particular result. Before using the analysis in any real educational setting, establish dataset provenance, check representativeness and missing-data assumptions, evaluate bias and fairness, and obtain appropriate consent and governance. This project should not be used to rank or make consequential decisions about individual students.
+
+
 ## Support and contact
 
 
