@@ -141,6 +141,13 @@ Exoplanet-Detection-DeepLearning/
 The repository does not currently declare an SPDX license in its root metadata. Please review the repository's license situation before reusing or redistributing this project; no new license has been assumed in this documentation.
 
 
+
+## Reproducibility and scientific limits
+
+The notebook expects the labelled Kepler time-series CSV files to be obtained separately. Record the dataset version and download source, confirm the label mapping and preserve a held-out test set. The reported accuracy should be interpreted in the context of the strong class imbalance often present in exoplanet datasets; include precision, recall, confusion matrix and class-specific results when reassessing the model.
+
+A 1D-CNN can identify patterns associated with labelled transit examples, but a model prediction is not an astronomical confirmation. Candidate signals require independent scientific validation and checks for false positives, instrumental effects and data-quality issues.
+
 ## Support and contact
 
 
