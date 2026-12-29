@@ -34,7 +34,7 @@ Campaign configuration, AI-assisted platform-specific copy and publishing branch
 
 - **Source:** reviewed n8n backup archive
 - **Nodes:** 19
-- **Release:** documentation package; import JSON remains gated on final sanitization review.
+- **Release:** workflow JSON and ZIP are present in this collection. The export is inactive and requires separate platform API credentials and permission checks.
 
 ## Setup
 1. Use a separate n8n test workspace.
