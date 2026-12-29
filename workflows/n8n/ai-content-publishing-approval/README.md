@@ -13,6 +13,8 @@
 
 <p align="center"><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n workflow platform"></p>
 
+<p align="center"><img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Gemini"> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/Meta-0668E1?style=flat-square&logo=meta&logoColor=white" alt="Meta"></p>
+
 ## Workflow architecture
 
 <p align="center"><img src="./workflow-architecture.svg" alt="AI Content Publishing Workflow for Directory &amp; Social workflow architecture generated from the exported n8n JSON" width="100%"></p>
