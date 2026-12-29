@@ -1,10 +1,10 @@
-<p align="center"><a href="./tech-stack-recommender.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download Tech Stack Recommender project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+<p align="center"><a href="./tech-stack-recommender.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-2563EB?style=for-the-badge" alt="Download Tech Stack Recommender project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
 
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="Tech Stack Recommender isometric project banner" width="100%"></p>
 
 # Tech Stack Recommender
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/tech-stack-recommender/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/tech-stack-recommender?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)]()
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)]()
@@ -178,7 +178,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## Technology stack
 
-<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/CSV-25364a?style=for-the-badge&logo=files-csv&logoColor=white" alt="CSV"> <img src="https://img.shields.io/badge/unittest-25364a?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
+<img src="https://img.shields.io/badge/Python-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/CSV-0EA5E9?style=for-the-badge&logo=files-csv&logoColor=white" alt="CSV"> <img src="https://img.shields.io/badge/unittest-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
 
 
 ## Repository structure (verified)
@@ -196,17 +196,10 @@ tech-stack-recommender/
 ```
 
 
-## ⭐ Support this project
+## ⭐ Support & connect
 
-[Star this repository](https://github.com/Farhanillahiclass/tech-stack-recommender/stargazers) · [Share this project](https://github.com/Farhanillahiclass/tech-stack-recommender) · [Open an issue](https://github.com/Farhanillahiclass/tech-stack-recommender/issues)
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-## 👋 Follow & connect
-
-- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
-- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
-- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-
+- [GitHub profile](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
-- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
