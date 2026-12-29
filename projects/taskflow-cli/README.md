@@ -68,7 +68,7 @@ taskflow-cli/
 - Python 3.9 or higher
 
 ### Environment Setup
-1. Clone the repository:
+1. Open the project folder:
    ```bash
    ```
 
@@ -185,6 +185,28 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 
 ## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="TaskFlow CLI — Task Management Console architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="TaskFlow CLI — Task Management Console modules" width="100%"></p>
+
+
+## Repository structure (verified)
+
+```text
+taskflow-cli/
+├── src/taskflow/          # Domain model, manager, storage and exceptions
+├── tests/                 # unittest suite
+├── data/tasks.json        # Local task data
+├── screenshots/           # CLI and test evidence
+├── run.py                 # Application launcher
+├── requirements.txt
+├── report.md
+├── LICENSE
+└── README.md
+```
+
+
+## Support and contact
 
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
