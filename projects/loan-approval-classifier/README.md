@@ -12,7 +12,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikitlearn)
-![Status](https://img.shields.io/badge/status-complete-brightgreen)
+![Status](https://img.shields.io/badge/status-educational%20experiment-blue)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 Exploring a binary loan-status classification task using a Kaggle-sourced dataset and a Logistic Regression model. This is an educational experiment, not a credit-scoring service or a recommendation for real lending decisions.
