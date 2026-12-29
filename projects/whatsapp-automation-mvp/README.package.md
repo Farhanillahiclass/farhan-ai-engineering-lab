@@ -53,20 +53,31 @@ python -m pip install -r requirements.txt
 
 ## Configure environment variables
 
-Copy `.env.example` to `.env` and replace the placeholders with your own values:
+The package includes `.env.example` as a reference for the required variable names. **The current application does not automatically load a `.env` file**: `config.py` reads values from the process environment using `os.environ.get`, and the requirements do not include `python-dotenv`.
 
-```env
-SECRET_KEY=replace-with-a-long-random-secret
-WHATSAPP_PHONE_NUMBER_ID=your-phone-number-id
-WHATSAPP_ACCESS_TOKEN=your-access-token
-WHATSAPP_VERIFY_TOKEN=choose-a-private-verification-token
+Set the variables in the same terminal session before starting the application. Replace every placeholder with your own values; do not paste real credentials into public documentation.
+
+**Git Bash**
+```bash
+export SECRET_KEY='replace-with-a-long-random-secret'
+export WHATSAPP_PHONE_NUMBER_ID='your-phone-number-id'
+export WHATSAPP_ACCESS_TOKEN='your-access-token'
+export WHATSAPP_VERIFY_TOKEN='choose-a-private-verification-token'
 ```
 
-Keep `.env` private. Do not commit real tokens or secrets.
+**Windows PowerShell**
+```powershell
+$env:SECRET_KEY = "replace-with-a-long-random-secret"
+$env:WHATSAPP_PHONE_NUMBER_ID = "your-phone-number-id"
+$env:WHATSAPP_ACCESS_TOKEN = "your-access-token"
+$env:WHATSAPP_VERIFY_TOKEN = "choose-a-private-verification-token"
+```
 
-The current configuration contains fallback values such as `change-me-in-production` and `my-verify-token`. Override these values before running the application beyond a disposable local test.
+The current configuration contains fallback values such as `change-me-in-production` and `my-verify-token`. Override them before running the application beyond a disposable local test. Keep real tokens and secrets private.
 
 ## Run the Flask application
+
+After setting the environment variables in the current terminal:
 
 ```bash
 python run.py
@@ -129,7 +140,7 @@ Also review:
 | `run.py` | Flask development entry point |
 | `whatsapp_app/` | Flask app factory, authentication, dashboard, models, and webhook |
 | `streamlit_app.py` | Separate legacy Streamlit interface |
-| `.env.example` | Example environment configuration |
+| `.env.example` | Reference for environment variable names |
 | `requirements.txt` | Python dependencies |
 | `LICENSE` | License text |
 
