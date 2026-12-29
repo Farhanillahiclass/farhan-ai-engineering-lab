@@ -51,6 +51,8 @@ These projects have their own repositories and histories. They are referenced he
 | [GYRUS AI Agent](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Desktop assistant with voice/text interaction, tool routing and productivity workflows. |
 | [NOORIX AI](https://github.com/Farhanillahiclass/NOORIX-AI) | Offline-first accessibility research prototype using YOLO26n, OpenCV, OCR and local speech components. |
 | [Agentic AI Journey](https://github.com/Farhanillahiclass/agentic-ai-journey) | Separate learning, study-notes and course-progress repository. |
+| [FlowForge AI](https://github.com/Farhanillahiclass/FlowForge-AI) | Modular n8n orchestration system with 20 reusable business workflows, a workflow gallery and deployment/validation documentation. |
+| [CIVID Dataset](https://github.com/Farhanillahiclass/CIVID-Civilian-Impact-Verified-Incident-Dataset) | Source-verified civilian-impact research dataset with source provenance, uncertainty handling and data-licensing notes. |
 
 ## Technology areas
 
