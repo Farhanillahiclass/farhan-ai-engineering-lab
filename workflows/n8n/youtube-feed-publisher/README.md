@@ -13,6 +13,71 @@
 
 ## Workflow architecture
 
+<p align="center"><img src="./workflow-architecture.svg" alt="youtube workflow architecture generated from exported n8n JSON" width="100%"></p>
+
+<sub>Static representation of the exported node graph and its main-output connections. It does not represent a live execution trace.</sub>
+
+<!-- N8N-CARD-START -->
+<table>
+<tr><td>
+<h3>Workflow snapshot</h3>
+<p>YouTube-related feed/content handling with configured publishing or notification branches.</p>
+<p><strong>Platform:</strong> n8n</p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/youtube-feed-publisher/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/downloads/n8n-workflows/youtube-feed-publisher.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
+<p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
+</td></tr>
+</table>
+<!-- N8N-CARD-END -->
+
+
+YouTube-related feed/content handling with configured publishing or notification branches.
+
+- **Source:** reviewed n8n backup archive
+- **Nodes:** 8
+- **Release:** documentation package; import JSON remains gated on final sanitization review.
+
+## Setup
+Use a separate n8n test workspace, reconnect credentials inside n8n, replace private configuration, and test with synthetic data before activation.
+
+## Notes
+Secondary candidate; confirm channel permissions and media rights.
+
+Static review is not runtime certification.
+
+## Package security note
+
+Authorization headers were replaced with placeholders.
+Configure your own credentials securely in n8n before testing.
+
+<!-- N8N-ZIP-DOWNLOADS-START -->
+## Download workflow
+
+[Download youtube-feed-publisher.zip](../../../../downloads/n8n-workflows/youtube-feed-publisher.zip)
+
+Configure credentials securely in your n8n instance.
+<!-- N8N-ZIP-DOWNLOADS-END -->
+
+
+## n8n platform & integration logos
+
+<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/RSS-27364b?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/YouTube-27364b?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+
+These logos identify the automation platform and external services represented in the exported workflow. The workflow JSON remains the source of truth for the actual node configuration.
+
+## Core n8n nodes
+
+<img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/RSS-Feed-Read-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="RSS Feed Read"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request">
+
+## Connect and support
+
+- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers)
+- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-lab)
+
+## Connect and support
+
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
