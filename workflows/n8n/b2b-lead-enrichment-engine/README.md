@@ -34,7 +34,7 @@ Company and decision-maker enrichment with supporting scraping/research services
 
 - **Source:** reviewed n8n backup archive
 - **Nodes:** 23
-- **Release:** documentation package; import JSON remains gated on final sanitization review.
+- **Release:** sanitized workflow JSON and ZIP are present in this collection. The export is inactive and requires local-service configuration and testing before use.
 
 ## Setup
 1. Use a separate n8n test workspace.
