@@ -230,11 +230,6 @@ Released under the [MIT License](LICENSE).
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Phishing URL Detector project modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-DC2626?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/scikit-learn-DC2626?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Streamlit-DC2626?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/pandas-DC2626?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-DC2626?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/joblib-DC2626?style=for-the-badge&logo=python&logoColor=white" alt="joblib"> <img src="https://img.shields.io/badge/pytest-DC2626?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"> <img src="https://img.shields.io/badge/Jupyter-DC2626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-
-
 ## Repository structure (verified)
 
 ```text
