@@ -2,7 +2,7 @@
 
 # AI Lead Research & Outreach
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=⭐%20Star&color=E3B341" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow on GitHub"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 <p align="center"><a href="https://youtu.be/lsFmZfiaqXo"><img src="https://img.youtube.com/vi/lsFmZfiaqXo/hqdefault.jpg" alt="▶ Watch AI Lead Research & Outreach demo" width="640"></a></p>
 <p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
@@ -19,7 +19,7 @@
 <h3>Workflow snapshot</h3>
 <p>A multi-stage n8n workflow for lead discovery, company research, outreach drafting, approval, email sending, reply classification and follow-up management.</p>
 <p><strong>Platform:</strong> n8n</p>
-<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/workflows/n8n/ai-lead-research-outreach/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/workflows/n8n/ai-lead-research-outreach/ai-lead-research-outreach.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a> · <a href="https://youtu.be/lsFmZfiaqXo">▶ Watch demo</a></p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/ai-lead-research-outreach/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/ai-lead-research-outreach/ai-lead-research-outreach.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a> · <a href="https://youtu.be/lsFmZfiaqXo">▶ Watch demo</a></p>
 <p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
 </td></tr>
 </table>
@@ -83,12 +83,12 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-<img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-FF6D5A?style=flat-square" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/Manual-Trigger-n8n%20node-FF6D5A?style=flat-square" alt="Manual Trigger"> <img src="https://img.shields.io/badge/Code-n8n%20node-FF6D5A?style=flat-square" alt="Code"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-FF6D5A?style=flat-square" alt="HTTP Request"> <img src="https://img.shields.io/badge/Google-Sheets-n8n%20node-FF6D5A?style=flat-square" alt="Google Sheets"> <img src="https://img.shields.io/badge/Split-In-Batches-n8n%20node-FF6D5A?style=flat-square" alt="Split In Batches"> <img src="https://img.shields.io/badge/LLM-Chain-n8n%20node-FF6D5A?style=flat-square" alt="LLM Chain"> <img src="https://img.shields.io/badge/Anthropic-Chat-Model-n8n%20node-FF6D5A?style=flat-square" alt="Anthropic Chat Model"> <img src="https://img.shields.io/badge/Structured-Output-Parser-n8n%20node-FF6D5A?style=flat-square" alt="Structured Output Parser"> <img src="https://img.shields.io/badge/Gmail-n8n%20node-FF6D5A?style=flat-square" alt="Gmail"> <img src="https://img.shields.io/badge/Filter-n8n%20node-FF6D5A?style=flat-square" alt="Filter"> <img src="https://img.shields.io/badge/IF-n8n%20node-FF6D5A?style=flat-square" alt="IF"> <img src="https://img.shields.io/badge/Gmail-Trigger-n8n%20node-FF6D5A?style=flat-square" alt="Gmail Trigger">
+<img src="https://img.shields.io/badge/n8n_node-Schedule_Trigger-FF6D5A?style=flat-square" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/n8n_node-Manual_Trigger-FF6D5A?style=flat-square" alt="Manual Trigger"> <img src="https://img.shields.io/badge/n8n_node-Code-FF6D5A?style=flat-square" alt="Code"> <img src="https://img.shields.io/badge/n8n_node-HTTP_Request-FF6D5A?style=flat-square" alt="HTTP Request"> <img src="https://img.shields.io/badge/n8n_node-Google_Sheets-FF6D5A?style=flat-square" alt="Google Sheets"> <img src="https://img.shields.io/badge/n8n_node-Split_In_Batches-FF6D5A?style=flat-square" alt="Split In Batches"> <img src="https://img.shields.io/badge/n8n_node-LLM_Chain-FF6D5A?style=flat-square" alt="LLM Chain"> <img src="https://img.shields.io/badge/n8n_node-Anthropic_Chat_Model-FF6D5A?style=flat-square" alt="Anthropic Chat Model"> <img src="https://img.shields.io/badge/n8n_node-Structured_Output_Parser-FF6D5A?style=flat-square" alt="Structured Output Parser"> <img src="https://img.shields.io/badge/n8n_node-Gmail-FF6D5A?style=flat-square" alt="Gmail"> <img src="https://img.shields.io/badge/n8n_node-Filter-FF6D5A?style=flat-square" alt="Filter"> <img src="https://img.shields.io/badge/n8n_node-IF-FF6D5A?style=flat-square" alt="IF"> <img src="https://img.shields.io/badge/n8n_node-Gmail_Trigger-FF6D5A?style=flat-square" alt="Gmail Trigger">
 
 ## ⭐ Support & follow
 
-- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
-- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
+
+- [GitHub profile](https://github.com/Farhanillahiclass)
 - [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
