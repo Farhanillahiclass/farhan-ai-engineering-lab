@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Make.com-0EA5A4?style=for-the-badge&logo=make&logoColor=white" alt="Make.com"> <img src="https://img.shields.io/badge/Gmail-0EA5A4?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/AI-Agent-0EA5A4?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent"> <img src="https://img.shields.io/badge/Slack-0EA5A4?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/JSON-0EA5A4?style=for-the-badge&logo=json&logoColor=white" alt="JSON"></p>
 
-Welcome to my portfolio! I am **Muhammad Farhan**, an **AI Automation Engineer** dedicated to building production-ready, high-efficiency workflow automations that bridge the gap between AI reasoning and business operations.
+This project documents an applied automation implementation, including its workflow design, integrations and operational considerations.
 
-This repository features my custom-built, fully autonomous **AI Sales Agent** designed on **Make.com**. It acts as a 24/7 Virtual Sales Representative—handling inbound lead digestion, deep company background research, and hyper-personalized follow-ups without any manual intervention.
+This repository features my custom-built, automated **AI Sales Agent** designed on **Make.com**. It acts as a automated sales-support workflow—handling inbound lead digestion, deep company background research, and personalised follow-ups without any manual intervention.
 
 ---
 
@@ -47,7 +47,7 @@ This repository features my custom-built, fully autonomous **AI Sales Agent** de
     * **Gmail Modules:** Connect your active workspace or business email.
     * **Make AI Agent Module:** Authorize your AI provider, choose your model, and re-map the input fields if prompted.
     * **Google Calendar & Slack Modules:** Authenticate your respective team workspaces.
-3. Toggle the scheduling switch at the bottom left to **ON** to run it live.
+3. Enable the scenario only after reviewing the configuration, permissions and test results in your own workspace.
 
 ---
 
@@ -84,10 +84,9 @@ AI-Sales-Outreach-Agent-Make/
 ```
 
 
-## ⭐ Support & connect
+## Support and contact
 
 <p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-- [GitHub profile](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
