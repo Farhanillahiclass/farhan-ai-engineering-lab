@@ -20,7 +20,7 @@ Built as part of a **Computational Biology + AI** learning pathway
 
 ## 📋 What This Project Does
 
-1. **Loads real experimental data**
+1. **Loads synthetic experimental-style data**
    - `data/bacterial_growth_OD600.csv` — simulated E. coli growth curve (OD600 readings every 30 min over 12 hours, with realistic measurement noise)
    - `data/diffusion_assay.csv` — simulated dye/nutrient diffusion assay (concentration measured at multiple distances and time points)
 
@@ -28,7 +28,7 @@ Built as part of a **Computational Biology + AI** learning pathway
    - Logistic growth model → estimates growth rate (`r`), carrying capacity (`K`), and doubling time
    - Gaussian diffusion profile → estimates the diffusion coefficient (`D`)
 
-3. **Runs simulations** using the parameters learned from real data, so you can predict behavior beyond the measured range.
+3. **Runs simulations** using the parameters learned from synthetic data, so you can predict behavior beyond the measured range.
 
 4. **Generates publication-style plots** comparing real data against fitted models.
 
@@ -61,9 +61,7 @@ bacterial-growth-diffusion-simulator/
 
 ## 🚀 Getting Started
 
-Open the project folder
-```bash
-```
+Open the project folder in your terminal, then run the commands below.
 
 ### 2. Install dependencies
 ```bash
