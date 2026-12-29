@@ -138,7 +138,7 @@ No Python installation is needed to read the Markdown textbook.
 
 ### Run the source examples
 
-1. Clone the repository:
+1. Open the project folder:
 
    ```bash
    ```
@@ -181,6 +181,12 @@ This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for det
 
 
 ## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Python Core &amp; Advanced Handbook learning architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Python Core &amp; Advanced Handbook learning modules" width="100%"></p>
+
+
+## Support and contact
 
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
