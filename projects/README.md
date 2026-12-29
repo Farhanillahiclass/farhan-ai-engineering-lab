@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-17 complete projects. Every project has its own folder containing its main README, source files, assets, tests, license (where provided), and a downloadable ZIP.
+This catalogue contains 17 independent projects spanning Python development, machine learning, scientific computing, data science, computer vision and applied AI. Each entry links to its self-contained project directory, where available documentation, source files, assets, tests and licence information are maintained together.
 
-Open a card to see the complete project folder. No separate case-study or source-code folder is needed.
+Select a project card to review its scope and implementation. Download packages are provided where available.
 
 <table>
 <tr>
