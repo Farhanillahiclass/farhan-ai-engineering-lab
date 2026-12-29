@@ -64,6 +64,25 @@ Static archive review only. This page does not claim that the workflow was succe
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 16, including 2 sticky notes |
+| Activation state | Inactive (`active: false`) |
+| Entry points | Patient-intake webhook and manual intake trigger |
+| Services represented | Google Gemini, HTTP CRM/dashboard endpoint and Telegram |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+Webhook or manual intake enters a normalization/validation code node. Provider records are filtered and scored; an IF node checks whether valid matches exist. Gemini generates match reasoning, and an HTTP request prepares a dashboard/CRM dispatch. Code nodes enrich match details, create SLA/audit data and send Telegram match alerts. Separate branches log zero matches and CRM errors, then build telemetry.
+
+### Configuration and safety review
+
+This is a workflow demonstration, not a clinical decision-support system. Do not use it to diagnose, triage or select care for real patients. Use synthetic data only. Review the intake schema, provider data source, scoring weights, missing-data behaviour, ranking transparency, API authentication, access control and retention. Avoid collecting unnecessary health information. Test zero-match, invalid intake, unavailable CRM, duplicate submissions and Telegram failure paths.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
