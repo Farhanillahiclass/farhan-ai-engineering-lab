@@ -120,3 +120,19 @@ MIT License — see [LICENSE](LICENSE).
 ## 🤝 Connect
 
 [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper) · [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
+
+
+## Technical scope and current execution limitation
+
+The intended flow is RSS and Google News collection → duplicate-link filtering → daily item selection → message formatting → WhatsApp Web delivery through PyWhatKit. The project expects a local browser session and destination configuration in the environment file.
+
+**Important current limitation:** the published bot script references RSS_SOURCES, GOOGLE_NEWS_QUERIES and HISTORY_FILE without defining them. These settings must be implemented or supplied through a reviewed configuration layer before the end-to-end run can work. The current repository documentation does not claim a successful live WhatsApp delivery or a complete automated test suite.
+
+### Inputs, outputs and operational dependencies
+
+- Inputs: configured RSS/Google News sources, item history and a WhatsApp destination.
+- Processing: feed parsing, filtering, duplicate suppression and summary formatting.
+- Output: a prepared/scheduled WhatsApp message using a logged-in WhatsApp Web session.
+- Dependencies: Python packages in requirements.txt, local browser availability, network access and WhatsApp Web login.
+
+Do not commit a real phone number, group identifier, session data or environment secrets. Review source terms and message content, use a test destination, and avoid unsolicited or bulk messaging.
