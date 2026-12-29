@@ -12,7 +12,7 @@ This collection contains 17 n8n workflow exports covering business automation, A
 
 <a href="./n8n/ai-content-publishing-approval/"><img src="./n8n/ai-content-publishing-approval/workflow-card.svg" alt="AI Content Publishing Approval workflow card" width="720"></a>
 
-Human approval before publishing
+Scheduled directory polling, deduplication, Gemini copy drafting, Telegram approval routing, Meta dispatch and audit/error notifications.
 
 <sub>Content · Approval</sub>
 
@@ -24,7 +24,7 @@ Human approval before publishing
 
 <a href="./n8n/ai-lead-research-outreach/"><img src="./n8n/ai-lead-research-outreach/workflow-card.svg" alt="AI Lead Research & Outreach workflow card" width="720"></a>
 
-Research, qualify and route leads
+Four-lane workflow: Apollo discovery/enrichment, Claude research and drafts, human-approved Gmail outreach, reply classification and scheduled follow-ups.
 
 <sub>AI · Sales</sub>
 
@@ -36,7 +36,7 @@ Research, qualify and route leads
 
 <a href="./n8n/autonomous-outreach-intelligence/"><img src="./n8n/autonomous-outreach-intelligence/workflow-card.svg" alt="Autonomous Outreach Intelligence workflow card" width="720"></a>
 
-Agent-assisted outreach operations
+Webhook-based orchestration for lead intake, research, human review, sending safety, unsubscribe/bounce/reply events, PostgreSQL and provider routing.
 
 <sub>AI Agents</sub>
 
@@ -48,7 +48,7 @@ Agent-assisted outreach operations
 
 <a href="./n8n/b2b-lead-enrichment-engine/"><img src="./n8n/b2b-lead-enrichment-engine/workflow-card.svg" alt="B2B Lead Enrichment Engine workflow card" width="720"></a>
 
-Company and contact enrichment
+Form-triggered local scraping, company-domain extraction, decision-maker search, email discovery/verification, Ollama icebreaker, Jira task and WhatsApp alert.
 
 <sub>B2B · CRM</sub>
 
@@ -60,7 +60,7 @@ Company and contact enrichment
 
 <a href="./n8n/building-materials-store-management/"><img src="./n8n/building-materials-store-management/workflow-card.svg" alt="Building Materials Store Management workflow card" width="720"></a>
 
-Inventory and order automation
+Order webhooks, stock checks/deduction, Google Sheets inventory/audit, invoice and WhatsApp/Gmail notifications, restock sub-workflow and error handling.
 
 <sub>Operations</sub>
 
@@ -72,7 +72,7 @@ Inventory and order automation
 
 <a href="./n8n/crm-weekly-sales-intelligence/"><img src="./n8n/crm-weekly-sales-intelligence/workflow-card.svg" alt="CRM Weekly Sales Intelligence workflow card" width="720"></a>
 
-Scheduled sales insights and reporting
+Monday HubSpot deal collection, deduplication, stage/forecast metrics, Gemini summary, Gmail report and public FX/holiday context.
 
 <sub>CRM · Analytics</sub>
 
@@ -84,7 +84,7 @@ Scheduled sales insights and reporting
 
 <a href="./n8n/cv-job-hunter-v2/"><img src="./n8n/cv-job-hunter-v2/workflow-card.svg" alt="CV Job Hunter v2 workflow card" width="720"></a>
 
-Job discovery and application support
+CV upload and Ollama profile parsing, Remotive/RemoteOK job search, match scoring, Sheets tracking and Telegram/Gmail digests.
 
 <sub>Career Automation</sub>
 
@@ -96,7 +96,7 @@ Job discovery and application support
 
 <a href="./n8n/daily-evening-slack-digest/"><img src="./n8n/daily-evening-slack-digest/workflow-card.svg" alt="Daily Evening Slack Digest workflow card" width="720"></a>
 
-Scheduled team updates and summaries
+Daily SerpAPI job and AI-news searches, merged digest formatting and Slack delivery.
 
 <sub>Slack · Reporting</sub>
 
@@ -108,7 +108,7 @@ Scheduled team updates and summaries
 
 <a href="./n8n/healthcare-provider-matching/"><img src="./n8n/healthcare-provider-matching/workflow-card.svg" alt="Healthcare Provider Matching workflow card" width="720"></a>
 
-Provider discovery and matching
+Patient-intake validation, provider filtering/scoring, Gemini match reasoning, CRM/dashboard dispatch, Telegram alert and audit paths.
 
 <sub>Healthcare</sub>
 
@@ -120,7 +120,7 @@ Provider discovery and matching
 
 <a href="./n8n/mrs-live-student-lead-generation/"><img src="./n8n/mrs-live-student-lead-generation/workflow-card.svg" alt="MRS Student Lead Generation workflow card" width="720"></a>
 
-Student inquiry capture and routing
+MRS programme discovery, GitHub/web student search, Firecrawl profile extraction, email filtering, Ollama drafting, Gmail outreach and Data Table logging.
 
 <sub>Education · Leads</sub>
 
@@ -132,7 +132,7 @@ Student inquiry capture and routing
 
 <a href="./n8n/mrs-multiplatform-ai-campaign-publisher/"><img src="./n8n/mrs-multiplatform-ai-campaign-publisher/workflow-card.svg" alt="MRS Multi-Platform AI Campaign Publisher workflow card" width="720"></a>
 
-AI-assisted content across channels
+Google Sheets campaign config, Gemini copy generation, per-channel enablement gates, WhatsApp/Instagram/Facebook/LinkedIn publishing, YouTube metadata and audit log.
 
 <sub>AI · Publishing</sub>
 
@@ -144,7 +144,7 @@ AI-assisted content across channels
 
 <a href="./n8n/mrs-platform-tech-bot-hub/"><img src="./n8n/mrs-platform-tech-bot-hub/workflow-card.svg" alt="MRS Platform Tech Bot Hub workflow card" width="720"></a>
 
-Telegram bot hub and callbacks
+MRS site/LMS polling, lead tracking, Telegram callback routing, confirmation updates, live-page fetch and bot-hub replies.
 
 <sub>Telegram · Monitoring</sub>
 
@@ -156,7 +156,7 @@ Telegram bot hub and callbacks
 
 <a href="./n8n/next-apply-native-telegram-engine/"><img src="./n8n/next-apply-native-telegram-engine/workflow-card.svg" alt="Next Apply Telegram Engine workflow card" width="720"></a>
 
-Native Telegram application workflow
+Six RSS feeds plus RemoteOK, heuristic relevance scoring, deduplication, rate-limited Telegram posts and batch summary.
 
 <sub>Telegram · Applications</sub>
 
@@ -168,7 +168,7 @@ Native Telegram application workflow
 
 <a href="./n8n/palestine-history-daily-publisher/"><img src="./n8n/palestine-history-daily-publisher/workflow-card.svg" alt="Palestine History Daily Publisher workflow card" width="720"></a>
 
-Research-led scheduled publishing
+Gemini/Wikipedia research and caption drafting, structured parsing, image preparation, Telegram human review and publishing branches.
 
 <sub>Research · Publishing</sub>
 
@@ -180,7 +180,7 @@ Research-led scheduled publishing
 
 <a href="./n8n/rss-lead-monitor-telegram-bot-hub/"><img src="./n8n/rss-lead-monitor-telegram-bot-hub/workflow-card.svg" alt="RSS Lead Monitor & Telegram Hub workflow card" width="720"></a>
 
-Feed monitoring and lead routing
+Two RSS feeds, 86-node Telegram bot hub, lead scoring/tracking, Gemini intelligence, webhook authentication, telemetry and error handling.
 
 <sub>RSS · Telegram</sub>
 
@@ -192,7 +192,7 @@ Feed monitoring and lead routing
 
 <a href="./n8n/website-uptime-monitor-telegram-alerts/"><img src="./n8n/website-uptime-monitor-telegram-alerts/workflow-card.svg" alt="Website Uptime Monitor workflow card" width="720"></a>
 
-Availability checks and Telegram alerts
+Five-minute HTTP checks, stored site state, down/recovery transition detection and daily Telegram status summary.
 
 <sub>Monitoring</sub>
 
@@ -204,7 +204,7 @@ Availability checks and Telegram alerts
 
 <a href="./n8n/youtube-feed-publisher/"><img src="./n8n/youtube-feed-publisher/workflow-card.svg" alt="YouTube Feed Publisher workflow card" width="720"></a>
 
-Feed processing and publishing
+Two daily paths for AI RSS and GitHub repository updates, formatting payloads and HTTP-based YouTube publishing endpoints.
 
 <sub>YouTube · Automation</sub>
 
