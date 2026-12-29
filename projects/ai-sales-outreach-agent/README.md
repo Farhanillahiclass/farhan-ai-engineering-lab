@@ -85,6 +85,29 @@ ai-sales-outreach-agent/
 The downloadable ZIP contains the packaged project files. The separate source repository is linked above; this folder is the portfolio presentation and package entry.
 
 
+
+## Technical scope and operating model
+
+This package is a Make.com scenario blueprint, not a native Python application. Its documented flow starts from unread Gmail inquiries, extracts sender/company context, uses Make AI web research and an AI agent to prepare qualification information, checks Google Calendar availability for proposed meeting windows, creates a tailored Gmail draft, and sends a Slack notification. The human operator reviews the draft before sending.
+
+| Area | Detail |
+|---|---|
+| Platform | Make.com |
+| Inputs | New unread Gmail inquiry and sender/company information |
+| Research | Company-domain research through Make AI web search |
+| Qualification | High / medium / low priority based on budget and intent signals |
+| Scheduling support | Google Calendar availability lookup for the next 7 days |
+| Output | Gmail draft, Slack notification and proposed meeting slots |
+| Human control | Email remains a draft for manual review and send |
+
+### Setup and validation boundaries
+
+The shared Make template must be cloned into your own account and all connections re-authorized. Review the permissions granted to Gmail, Calendar and Slack, and inspect the AI prompt, qualification criteria and generated HTML before enabling the scenario. Test with synthetic inquiry messages and a test calendar. The public repository package is a presentation/export wrapper around the linked Make scenario; do not assume its ZIP contains the live scenario definition or current account configuration.
+
+### Known limitations
+
+Research quality depends on the availability and accuracy of public company information. AI-generated qualification and email copy can be wrong or biased. Calendar suggestions may become stale before a person responds. Human review is required before any external email is sent. The scenario is not a substitute for consent, suppression, privacy and email-compliance controls.
+
 ## Support and contact
 
 
