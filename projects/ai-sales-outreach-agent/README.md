@@ -66,13 +66,6 @@ This project is open-source and available under the **MIT License**. See the `LI
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Autonomous AI Sales Outreach &amp; Lead Qualification Agent project modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Make.com-0EA5A4?style=for-the-badge&logo=make&logoColor=white" alt="Make.com"> <img src="https://img.shields.io/badge/Gmail-0EA5A4?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/AI-Agent-0EA5A4?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent"> <img src="https://img.shields.io/badge/Slack-0EA5A4?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/JSON-0EA5A4?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
-
-The badges represent the platforms and packages documented for this project; they are not a claim of third-party certification.
-
-
 ## Repository structure (verified)
 
 ```text
