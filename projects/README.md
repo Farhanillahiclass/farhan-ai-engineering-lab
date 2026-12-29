@@ -1,6 +1,6 @@
 # Software & AI Project Collection
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20this%20lab&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&logoColor=white&label=Follow%20Farhan&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20this%20collection&color=E3B341" alt="Star AI Engineering Collection"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&logoColor=white&label=Follow%20Farhan&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 This collection contains 17 documented software, AI, Python-learning and scientific-computing entries. Use each dedicated project README as the technical guide: it should describe the problem, scope, architecture, important files, dependencies, inputs and outputs, setup, operation, validation evidence, limitations and reuse notes. A card is only an index; the project README and source files are the authoritative technical detail.
 
@@ -12,7 +12,7 @@ This collection contains 17 documented software, AI, Python-learning and scienti
 
 <a href="./ai-sales-outreach-agent/"><img src="./ai-sales-outreach-agent/card.svg" alt="AI Sales Outreach Agent project card" width="720"></a>
 
-Lead research and human-reviewed outreach automation
+Make.com sales workflow: Gmail lead intake, company research, priority qualification, Calendar availability, human-reviewed Gmail drafts and Slack notification.
 
 <sub>AI Automation</sub>
 
@@ -24,7 +24,7 @@ Lead research and human-reviewed outreach automation
 
 <a href="./bacterial-growth-diffusion-simulator/"><img src="./bacterial-growth-diffusion-simulator/card.svg" alt="Bacterial Growth & Diffusion Simulator project card" width="720"></a>
 
-Scientific computing and mathematical modelling
+Python/SciPy modelling of logistic population growth and Fickian diffusion using synthetic CSV data, curve fitting, simulations, plots and unit tests.
 
 <sub>Scientific Computing</sub>
 
@@ -36,7 +36,7 @@ Scientific computing and mathematical modelling
 
 <a href="./whatsapp-automation-mvp/"><img src="./whatsapp-automation-mvp/card.svg" alt="WhatsApp Automation MVP project card" width="720"></a>
 
-Flask webhook and messaging dashboard
+Flask authentication and keyword-rule dashboard with Meta WhatsApp Cloud API webhook handling; includes a separate legacy Streamlit interface.
 
 <sub>Automation</sub>
 
@@ -48,7 +48,7 @@ Flask webhook and messaging dashboard
 
 <a href="./education-opportunities-alert-bot/"><img src="./education-opportunities-alert-bot/card.svg" alt="Education Opportunities Alert Bot project card" width="720"></a>
 
-Education opportunity discovery and alerts
+RSS and Google News opportunity collection with duplicate filtering and WhatsApp Web delivery; current bot script still needs missing source/history configuration definitions.
 
 <sub>Automation</sub>
 
@@ -60,7 +60,7 @@ Education opportunity discovery and alerts
 
 <a href="./exoplanet-detection/"><img src="./exoplanet-detection/card.svg" alt="Exoplanet Detection project card" width="720"></a>
 
-Deep-learning analysis of astronomical observations
+TensorFlow/Keras 1D-CNN notebook for classifying Kepler light-curve time series; dataset CSVs must be downloaded separately.
 
 <sub>Deep Learning</sub>
 
@@ -72,7 +72,7 @@ Deep-learning analysis of astronomical observations
 
 <a href="./galaxy-classification/"><img src="./galaxy-classification/card.svg" alt="Galaxy Classification — SDSS project card" width="720"></a>
 
-Astronomical data classification
+SDSS DR16 photometry and redshift features with a Random Forest notebook for galaxy, star and QSO classes.
 
 <sub>Machine Learning</sub>
 
@@ -84,7 +84,7 @@ Astronomical data classification
 
 <a href="./iris-knn-classifier/"><img src="./iris-knn-classifier/card.svg" alt="Iris Classification — KNN project card" width="720"></a>
 
-Supervised learning and evaluation
+Scikit-learn pipeline using StandardScaler and KNN to classify Iris species from four flower measurements.
 
 <sub>Machine Learning</sub>
 
@@ -96,7 +96,7 @@ Supervised learning and evaluation
 
 <a href="./loan-approval-classifier/"><img src="./loan-approval-classifier/card.svg" alt="Loan Approval Classifier project card" width="720"></a>
 
-Logistic regression and data analysis
+Kaggle loan-status classification with Logistic Regression, preprocessing, evaluation and a separate synthetic-data augmentation experiment; educational only.
 
 <sub>Data Science</sub>
 
@@ -108,7 +108,7 @@ Logistic regression and data analysis
 
 <a href="./phishing-url-detector/"><img src="./phishing-url-detector/card.svg" alt="Phishing URL Detector project card" width="720"></a>
 
-URL features and security-focused ML
+Streamlit URL classifier using 31 lexical/host features and a distance-weighted KNN model; it does not inspect webpage content.
 
 <sub>Cybersecurity</sub>
 
@@ -120,7 +120,7 @@ URL features and security-focused ML
 
 <a href="./python-programming/"><img src="./python-programming/card.svg" alt="Python Programming project card" width="720"></a>
 
-Learning notebooks and practical coding
+Introductory and module-based Jupyter notebooks with supporting Python practice files.
 
 <sub>Python</sub>
 
@@ -132,7 +132,7 @@ Learning notebooks and practical coding
 
 <a href="./python-core-handbook/"><img src="./python-core-handbook/card.svg" alt="Python Core & Advanced Handbook project card" width="720"></a>
 
-Structured Python learning resource
+Multi-chapter Python handbook with Markdown lessons, notebooks, scripts, exercises and a clearly separated learning roadmap.
 
 <sub>Python</sub>
 
@@ -144,7 +144,7 @@ Structured Python learning resource
 
 <a href="./quantum-star-simulation/"><img src="./quantum-star-simulation/card.svg" alt="Quantum Star Simulation project card" width="720"></a>
 
-Qiskit and scientific visualisation
+Qiskit/Aer educational quantum-state simulation with notebook, Python modules, generated CSV and plot; not a validated astrophysical model.
 
 <sub>Quantum Computing</sub>
 
@@ -168,7 +168,7 @@ Knowledge-based Python learning assistant
 
 <a href="./smart-vision-assistant/"><img src="./smart-vision-assistant/card.svg" alt="Smart Vision Assistant Pro project card" width="720"></a>
 
-OCR and computer-vision tools
+Notebook workflow combining Tesseract OCR, OpenCV MobileNet-SSD object detection and Haar Cascade fallback.
 
 <sub>Computer Vision</sub>
 
@@ -180,7 +180,7 @@ OCR and computer-vision tools
 
 <a href="./student-performance-analysis/"><img src="./student-performance-analysis/card.svg" alt="Student Performance Analysis project card" width="720"></a>
 
-Exploratory analysis and feature engineering
+Student dataset cleaning, EDA, charts and feature engineering; prepares data for classification but does not itself establish a validated student assessment model.
 
 <sub>Data Science</sub>
 
@@ -192,7 +192,7 @@ Exploratory analysis and feature engineering
 
 <a href="./taskflow-cli/"><img src="./taskflow-cli/card.svg" alt="TaskFlow CLI project card" width="720"></a>
 
-Modular command-line task manager
+Standard-library Python CLI with task CRUD, JSON persistence, search/filter/sort, due-date handling and unittest coverage.
 
 <sub>Python · CLI</sub>
 
@@ -204,7 +204,7 @@ Modular command-line task manager
 
 <a href="./tech-stack-recommender/"><img src="./tech-stack-recommender/card.svg" alt="Tech Stack Recommender project card" width="720"></a>
 
-Technology matching with text similarity
+Pure-standard-library content-based recommender implementing TF-IDF and cosine similarity over role-to-skill data.
 
 <sub>Machine Learning</sub>
 
