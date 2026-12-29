@@ -169,6 +169,37 @@ Where a capability or test result is not established by source code or evidence,
 
 Check each project's licence, dependencies, data sources, environment assumptions, and security implications before running or redistributing it. Some projects require datasets or services that are not included in the ZIP. Do not use educational models as substitutes for qualified professional decisions, and do not enable automation that sends messages, changes records, or publishes content without understanding its effects.
 
+## Community and contributions
+
+Ideas, careful reviews, documentation improvements, and reproducible bug reports can help this collection become more useful.
+
+You can contribute by:
+
+- Reporting a broken link, unclear instruction, or reproducible issue.
+- Suggesting a practical improvement to an existing project or workflow.
+- Improving setup steps, explanations, examples, or accessibility.
+- Sharing validation results with the exact command, environment, and outcome.
+- Proposing a new project or workflow that fits the collection's scope.
+
+### How to get involved
+
+1. Read the [Contributing Guidelines](./CONTRIBUTING.md) and [Code of Conduct](./CODE_OF_CONDUCT.md).
+2. Search existing issues before opening a new one.
+3. For a bug, include the affected project/workflow, steps to reproduce, expected result, actual result, and relevant non-sensitive logs.
+4. For a larger change, open an issue first so the scope can be discussed.
+5. Submit a focused pull request with a clear summary and the checks you actually ran.
+
+Contributions are reviewed for relevance, clarity, licensing, security, and evidence. A suggestion or pull request is not automatically accepted or merged.
+
+### Keep contributions safe
+
+- Never include passwords, API keys, access tokens, private webhook URLs, personal records, or confidential information.
+- Use synthetic or public test data when sharing examples.
+- Preserve original authorship, copyright notices, licences, and source attribution.
+- Do not describe a project or workflow as production-ready unless that status is supported by documented evidence.
+
+For security-sensitive reports, follow the private reporting instructions in the [Security Policy](./SECURITY.md) instead of posting sensitive details publicly.
+
 ## Connect
 
 [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper) · [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
