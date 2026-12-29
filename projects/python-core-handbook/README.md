@@ -138,10 +138,7 @@ No Python installation is needed to read the Markdown textbook.
 
 ### Run the source examples
 
-1. Open the project folder:
-
-   ```bash
-   ```
+1. Open the project folder in your terminal or editor.
 
 2. Open the folder in VS Code or another Python editor.
 3. Select a Python interpreter and, for notebooks, a matching Jupyter kernel.
