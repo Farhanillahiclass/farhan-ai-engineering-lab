@@ -247,6 +247,25 @@ phishing-url-detector/
 ```
 
 
+
+## Technical scope, model boundary and security notes
+
+The deployed interface accepts a raw URL string, extracts 31 numeric URL-structure features, applies the trained preprocessing/model pipeline and returns a legitimate/phishing class with a confidence estimate. The same feature-extraction module is shared by training and inference to reduce train/serve mismatch.
+
+| Component | Documented implementation |
+|---|---|
+| Input | Single URL or batch CSV |
+| Feature extraction | 31 lexical, length, host-structure and suspicious-pattern features |
+| Model | Distance-weighted KNN, k = 11 |
+| Interface | Streamlit |
+| Output | Predicted class and model score |
+| Data | Primary raw-URL dataset plus separate pre-engineered benchmark datasets |
+| Tests | README reports 28 automated tests |
+
+### Important limitations
+
+The model analyses URL text only. It does not open a webpage, inspect page content, verify domain ownership, check live reputation or guarantee that a link is safe. A high confidence score is a model output, not proof. False negatives and false positives are possible. Do not use this model as the sole security control or as permission to open a suspicious link. Reproduce reported metrics using the documented held-out split and inspect dataset provenance and class balance before comparing results.
+
 ## Support and contact
 
 
