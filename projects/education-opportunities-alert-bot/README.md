@@ -93,13 +93,6 @@ MIT
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Education Opportunities Alert Bot modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-D97706?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Feedparser-D97706?style=for-the-badge&logo=feedparser&logoColor=white" alt="Feedparser"> <img src="https://img.shields.io/badge/PyWhatKit-D97706?style=for-the-badge&logo=python&logoColor=white" alt="PyWhatKit"> <img src="https://img.shields.io/badge/RSS-D97706?style=for-the-badge&logo=rss&logoColor=white" alt="RSS">
-
-Technology badges reflect the project documentation and declared dependencies.
-
-
 ## Repository structure (verified)
 
 ```text
