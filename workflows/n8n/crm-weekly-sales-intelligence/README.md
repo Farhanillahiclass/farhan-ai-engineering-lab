@@ -64,6 +64,25 @@ Static archive review only. This page does not claim that the workflow was succe
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 20, including 5 sticky notes |
+| Activation state | Inactive (`active: false`) |
+| Trigger | Monday 7 AM schedule |
+| Main services represented | HubSpot HTTP API, Google Gemini, Gmail, public holiday and FX endpoints |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+The scheduled workflow fetches HubSpot deals, deduplicates and audits pipeline records, and checks whether any records exist. Code nodes calculate stage mix and forecast-oriented summaries. Gemini prepares an AI-generated pipeline summary, and Gmail sends the weekly report. An empty-pipeline branch logs telemetry rather than treating an empty result as a normal populated report. Additional HTTP/code nodes fetch public holiday and FX context and build related digest payloads.
+
+### Configuration and safety review
+
+Reconnect HubSpot, Gemini and Gmail credentials. Review HubSpot account/portal IDs, deal-stage mapping, currency assumptions, time zone, Monday schedule and recipient list. Verify whether the public holiday and FX feeds are informational only and how API failures are handled. Confirm that the forecast calculation is a descriptive estimate, not a guaranteed sales forecast. Test empty pipelines, duplicate deals, missing amounts, mixed currencies, API failures and invalid recipients using synthetic CRM data.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Gmail-27364b?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/HubSpot-27364b?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot"></a>
