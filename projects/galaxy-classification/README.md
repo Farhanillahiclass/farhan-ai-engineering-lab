@@ -54,15 +54,19 @@ The dataset contains photometric spectral readings of celestial objects measured
 
 ## 🚀 How to Run Locally
 
-1. **Open the project folder:**
-   ```bash
-2. **Install Dependencies:**
-```Bash
-pip install numpy pandas matplotlib seaborn scikit-learn
-```
-3. **Execute Notebook:**
-Open `Glaxy_classification.ipynb` in VS Code or Jupyter Notebook and run all cells sequentially. The notebook filename is preserved as it exists in the repository.
+Open the project directory and install the libraries used by the notebook:
 
+```bash
+python -m pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+```
+
+Launch the notebook whose filename is preserved in the repository:
+
+```bash
+jupyter notebook Glaxy_classification.ipynb
+```
+
+Run the notebook cells in order. The README reports 99.19% accuracy, but reproduce the result with the same dataset, preprocessing and split before relying on it. Review class balance, per-class precision/recall and possible data leakage; accuracy alone is not a complete evaluation.
 
 ## Visual overview
 
