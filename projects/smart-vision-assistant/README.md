@@ -100,6 +100,29 @@ smart-vision-assistant-pro/
 ```
 
 
+
+## Technical scope, inputs and outputs
+
+This project is an interactive notebook workflow for image analysis. It combines image acquisition, preprocessing, OCR and object detection, then displays and saves annotated results.
+
+| Stage | Implementation |
+|---|---|
+| Image input | File upload, image URL and supported Colab webcam capture |
+| Preprocessing | Grayscale conversion, Gaussian blur and Otsu thresholding for OCR |
+| Text extraction | pytesseract calling the separately installed Tesseract OCR engine |
+| Object detection | MobileNet-SSD through OpenCV DNN |
+| Fallback | Haar Cascade face detection if the MobileNet-SSD model cannot load |
+| Filtering | Documented 80% confidence gate |
+| Output | Annotated image and saved analysis history under vision_results |
+
+### Environment requirements
+
+The notebook is designed for Kaggle, Google Colab and local Jupyter/Anaconda. Kaggle does not support the documented live webcam flow. On Windows, installing the Python pytesseract package is not enough: the Tesseract OCR engine must also be installed and discoverable by the notebook. Model files and environment setup are required for MobileNet-SSD inference.
+
+### Limitations and safe interpretation
+
+Object labels and OCR output can be incorrect, especially with low-quality, rotated, occluded or unusual images. The Haar Cascade fallback is face detection only and is not equivalent to the 20-class MobileNet-SSD detector. The confidence gate is a display filter, not a guarantee of correctness. Do not use this prototype for identity decisions, surveillance or safety-critical interpretation.
+
 ## Support and contact
 
 
