@@ -1,7 +1,7 @@
 <p align="center"><a href="./ai-content-publishing-approval.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-0F766E?style=for-the-badge" alt="Download ai-content-publishing-approval workflow ZIP"></a> <a href="../../README.md"><img src="https://img.shields.io/badge/←-All%20Workflows-334155?style=for-the-badge" alt="All workflows"></a></p>
 
 <p align="center">
-<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/workflows/n8n/ai-content-publishing-approval/workflow.json?raw=1"><img src="https://img.shields.io/badge/Download-Workflow%20JSON-2563EB?style=for-the-badge" alt="Download workflow JSON"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/ai-content-publishing-approval/workflow.json?raw=1"><img src="https://img.shields.io/badge/Download-Workflow%20JSON-2563EB?style=for-the-badge" alt="Download workflow JSON"></a>
 <a href="https://app.n8n.cloud/register"><img src="https://img.shields.io/badge/Open-n8n%20Cloud-EA4B71?style=for-the-badge" alt="Open n8n Cloud"></a>
 </p>
 
@@ -9,7 +9,7 @@
 
 # AI Content Publishing & Approval Workflow
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=⭐%20Star&color=E3B341" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow on GitHub"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 ## Workflow architecture
 
@@ -23,7 +23,7 @@
 <h3>Workflow snapshot</h3>
 <p>Directory content discovery, AI copy drafting, guardrails, human approval routing, publishing dispatch and audit notifications.</p>
 <p><strong>Platform:</strong> n8n · <strong>Nodes:</strong> 22</p>
-<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/workflows/n8n/ai-content-publishing-approval/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/workflows/n8n/ai-content-publishing-approval/ai-content-publishing-approval.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/ai-content-publishing-approval/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/ai-content-publishing-approval/ai-content-publishing-approval.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
 <p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
 </td></tr>
 </table>
@@ -61,13 +61,7 @@ Selected latest archive export. Publishing credentials and destinations must be 
 ## Validation
 Static archive review only. This page does not claim that the workflow was successfully imported, fully executed, or production-ready.
 
-<!-- N8N-ZIP-DOWNLOADS-START -->
-## Download workflow
 
-[📦 Download ai-content-publishing-approval.zip](./ai-content-publishing-approval.zip)
-
-Configure credentials securely in your n8n instance.
-<!-- N8N-ZIP-DOWNLOADS-END -->
 
 
 ## n8n platform & integration logos
@@ -78,12 +72,12 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-<img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-FF6D5A?style=flat-square" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-FF6D5A?style=flat-square" alt="HTTP Request"> <img src="https://img.shields.io/badge/Code-n8n%20node-FF6D5A?style=flat-square" alt="Code"> <img src="https://img.shields.io/badge/IF-n8n%20node-FF6D5A?style=flat-square" alt="IF"> <img src="https://img.shields.io/badge/Google-Gemini-n8n%20node-FF6D5A?style=flat-square" alt="Google Gemini"> <img src="https://img.shields.io/badge/Telegram-n8n%20node-FF6D5A?style=flat-square" alt="Telegram">
+<img src="https://img.shields.io/badge/n8n_node-Schedule_Trigger-FF6D5A?style=flat-square" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/n8n_node-HTTP_Request-FF6D5A?style=flat-square" alt="HTTP Request"> <img src="https://img.shields.io/badge/n8n_node-Code-FF6D5A?style=flat-square" alt="Code"> <img src="https://img.shields.io/badge/n8n_node-IF-FF6D5A?style=flat-square" alt="IF"> <img src="https://img.shields.io/badge/n8n_node-Google_Gemini-FF6D5A?style=flat-square" alt="Google Gemini"> <img src="https://img.shields.io/badge/n8n_node-Telegram-FF6D5A?style=flat-square" alt="Telegram">
 
 ## ⭐ Support & follow
 
-- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
-- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
+
+- [GitHub profile](https://github.com/Farhanillahiclass)
 - [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
