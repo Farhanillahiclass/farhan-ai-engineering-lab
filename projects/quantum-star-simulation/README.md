@@ -19,7 +19,7 @@ This project simulates the quantum behavior of entangled subatomic particles in 
 - **Language:** Python 3.10+
 
 ## ⚙️ Installation & Setup
-1. Clone the repository:
+1. Open the project folder:
    ```bash
    git remote add origin https://github.com/Farhanillahiclass/quantum_star_simulation.git
    git push -u origin main 
@@ -58,7 +58,6 @@ No license file is currently included. Until a license is added, the project has
 
 ## Support and contact
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
