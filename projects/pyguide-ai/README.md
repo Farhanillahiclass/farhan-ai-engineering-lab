@@ -50,12 +50,6 @@ simple_ai_chatbot/
 └── README.md
 ```
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-0D9488?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Streamlit-0D9488?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/JSON-0D9488?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
-
-Python is the application language, Streamlit provides the web UI, and JSON stores the topic knowledge base. No external LLM provider is claimed by this README.
-
 ## 🎬 Demo
 
 [Watch the PyGuide AI demonstration](https://youtu.be/j7-jUHT5Yzw)
