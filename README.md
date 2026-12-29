@@ -1,6 +1,6 @@
 # AI Engineering Lab
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/badge/⭐-Star%20this%20repository-f59e0b?style=for-the-badge" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/badge/GitHub-Follow%20Farhan-181717?style=for-the-badge&logo=github" alt="Follow on GitHub"></a> <a href="https://www.linkedin.com/in/muhammadfarhanmrs/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=⭐%20Star&color=E3B341" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow on GitHub"></a></p>
 
 <p align="center"><img src="./assets/portfolio-hero.svg" alt="AI Engineering Lab — Muhammad Farhan" width="100%"></p>
 
