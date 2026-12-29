@@ -65,6 +65,13 @@ quantum_star_simulation/
 No license file is currently included. Until a license is added, the project has no explicit open-source reuse or redistribution grant.
 
 
+
+## Simulation model boundary
+
+The implementation uses Qiskit/Qiskit Aer for circuit simulation and stores generated simulation data for downstream analysis. The repository contains a notebook, quantum simulation and ML modules, a CSV output and a plot. Read the circuit construction and measurement logic in the notebook and source modules to understand exactly which quantum states and observables are simulated.
+
+The project is a computational/educational demonstration. It should not be described as a physically validated model of stellar cores, black-hole horizons or actual astrophysical particles unless a documented physical Hamiltonian, parameter mapping and validation against accepted physical results are provided. Simulation output is determined by the chosen circuit, noise assumptions, shots and simulator settings.
+
 ## Support and contact
 
 
