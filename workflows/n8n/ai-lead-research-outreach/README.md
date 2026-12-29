@@ -1,4 +1,4 @@
-<p align="center"><a href="./ai-lead-research-outreach.zip"><img src="https://img.shields.io/badge/⬇️%20Download-Workflow%20ZIP-0F766E?style=for-the-badge&logo=n8n&logoColor=white" alt="Download ai-lead-research-outreach workflow ZIP"></a> <a href="../../README.md"><img src="https://img.shields.io/badge/←-All%20Workflows-334155?style=for-the-badge" alt="All workflows"></a></p>
+<p align="center"><a href="./ai-lead-research-outreach.zip"><img src="https://img.shields.io/badge/Download-Workflow%20ZIP-0F766E?style=for-the-badge&logo=n8n&logoColor=white" alt="Download ai-lead-research-outreach workflow ZIP"></a> <a href="../../README.md"><img src="https://img.shields.io/badge/←-All%20Workflows-334155?style=for-the-badge" alt="All workflows"></a></p>
 
 # AI Lead Research & Outreach
 
