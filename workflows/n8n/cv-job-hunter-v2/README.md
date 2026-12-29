@@ -53,6 +53,25 @@ Static review is not runtime certification. No production-readiness claim is mad
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 30, including 4 sticky notes |
+| Activation state | Inactive (`active: false`) |
+| Entry points | CV upload form and scheduled job search |
+| Sources/services represented | Remotive, RemoteOK, Ollama, Google Sheets, Telegram and Gmail |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+The form accepts a CV file, extracts text and sends it to an Ollama-backed LLM chain. Structured output is normalized into a profile and saved to Google Sheets. The job-search lane fetches listings from Remotive and RemoteOK, reads existing tracked jobs, cleans and filters results, scores matches against the saved profile, keeps qualifying matches and stores job rows. A digest is then prepared and delivered through Telegram and Gmail. A schedule trigger provides recurring job-search processing.
+
+### Configuration and safety review
+
+Configure the form, Ollama model endpoint/model name, Sheets document and tabs, Telegram chat and Gmail sender/recipient. Review job-source terms, request limits, deduplication keys, scoring thresholds and the LLM output schema. CVs contain personal information: use synthetic CVs during testing, restrict access to uploaded files and sheet rows, set retention/deletion rules, and never publish actual applicant data. Test malformed files, empty CV text, duplicate listings, missing job fields, LLM parse failures and notification errors.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Sheets-27364b?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Gmail-27364b?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Ollama-27364b?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"></a>
