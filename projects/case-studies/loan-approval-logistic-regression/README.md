@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/loan-approval-logistic-regression/portfolio-visuals/architecture.svg" alt="loan-approval-logistic-regression architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/loan-approval-logistic-regression/portfolio-visuals/project-cards.svg" alt="loan-approval-logistic-regression capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/loan-approval-logistic-regression.svg" alt="loan-approval-logistic-regression project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Binary-classification case study applying Logistic Regression to a loan-approval dataset, with a separate synthetic-data augmentation experiment.</strong></p>

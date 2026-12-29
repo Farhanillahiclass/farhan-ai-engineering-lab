@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/simple_ai_chatbot/portfolio-visuals/architecture.svg" alt="pyguide-ai architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/simple_ai_chatbot/portfolio-visuals/project-cards.svg" alt="pyguide-ai capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/simple_ai_chatbot.svg" alt="pyguide-ai project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Python learning assistant with Streamlit and command-line interfaces, using a local topic knowledge base to return beginner-friendly explanations, examples and code snippets.</strong></p>

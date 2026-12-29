@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/AI-Sales-Outreach-Agent-Make/portfolio-visuals/architecture.svg" alt="ai-sales-outreach-make architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/AI-Sales-Outreach-Agent-Make/portfolio-visuals/project-cards.svg" alt="ai-sales-outreach-make capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/AI-Sales-Outreach-Agent-Make.svg" alt="ai-sales-outreach-make project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Make.com automation blueprint for inbound lead processing, company research, lead prioritization, proposed calendar slots, human-reviewed personalized email drafts and Slack notifications.</strong></p>

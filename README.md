@@ -200,6 +200,7 @@ These independent projects remain in their original repositories and are linked 
 | [Contributing](./CONTRIBUTING.md) | Project changes and pull requests |
 | [Security](./SECURITY.md) | Private vulnerability reporting and safe testing |
 | [Code of Conduct](./CODE_OF_CONDUCT.md) | Respectful collaboration |
+| [Portfolio content notice](./LICENSE) | Scope of portfolio-authored material |
 | [License register](./docs/policies/PROJECT-LICENSE-REGISTER.md) | License status for all 17 project snapshots |
 | [Privacy](./docs/policies/PRIVACY.md) | Secrets, screenshots and personal data |
 | [n8n publishing guide](./docs/N8N-WORKFLOW-PUBLISHING.md) | Repeatable process for future workflow uploads |

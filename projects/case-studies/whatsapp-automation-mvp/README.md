@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/chatbot/portfolio-visuals/architecture.svg" alt="whatsapp-automation-mvp architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/chatbot/portfolio-visuals/project-cards.svg" alt="whatsapp-automation-mvp capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/chatbot.svg" alt="whatsapp-automation-mvp project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Python webhook application for WhatsApp Cloud API automation, with login, keyword-based reply rules and a web dashboard. The source tree also contains a separate Streamlit chatbot entry point.</strong></p>

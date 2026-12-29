@@ -1,0 +1,18 @@
+Copyright (c) 2026 Muhammad Farhan. All rights reserved.
+
+SCOPE OF THIS NOTICE
+
+This notice applies only to original portfolio presentation material authored for this repository, including the main portfolio documentation, portfolio-specific case-study text, original SVG covers and diagrams, and portfolio-maintenance scripts, except where a file states otherwise.
+
+EXCLUDED MATERIAL
+
+This notice does not replace or override the license or terms for:
+- Any project snapshot under projects/source/.
+- Any n8n workflow export under automation/n8n/projects/.
+- Third-party code, dependencies, templates, logos, trademarks or media.
+- Datasets, model weights, API services or other externally sourced material.
+- Any file that carries its own copyright notice or license.
+
+For excluded material, follow the exact license, attribution and terms provided by its original source. If a project snapshot has no license, no permission to reuse it is granted by this portfolio.
+
+No blanket MIT, Apache-2.0 or other open-source license is granted to the repository as a whole.

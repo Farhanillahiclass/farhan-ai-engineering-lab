@@ -7,7 +7,7 @@
 <p align="center"><img src="../../source/Galaxy-Classification-SDSS-ML/portfolio-visuals/architecture.svg" alt="galaxy-classification-sdss architecture diagram" width="100%"></p>
 <p align="center"><img src="../../source/Galaxy-Classification-SDSS-ML/portfolio-visuals/project-cards.svg" alt="galaxy-classification-sdss capability cards" width="100%"></p>
 
-<p align="center"><img src="../../assets/covers/Galaxy-Classification-SDSS-ML.svg" alt="galaxy-classification-sdss project visual" width="100%"></p>
+
 
 
 <p align="center"><strong>Machine-learning notebook using SDSS DR16 astronomical features to classify objects such as galaxies, stars and quasars.</strong></p>
