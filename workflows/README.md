@@ -27,7 +27,7 @@ This collection contains 17 n8n workflow exports covering business automation, A
 | Website Uptime Monitor Telegram Alerts | 19 | HTTP checks, state transitions and Telegram alerts |
 | YouTube Feed Publisher | 8 | RSS/GitHub content formatting and YouTube HTTP publishing paths |
 
-**Static export review:** all 17 JSON files parsed successfully; all are inactive; node names and IDs are unique within each workflow; no dangling connection targets were found; and no n8n credential-binding objects are embedded in the exported nodes. These checks do not prove that API credentials, endpoints, node versions, data schemas or live executions work. Review each workflow README before importing.
+**Static export review:** all 17 JSON files (481 nodes total) parsed successfully; all are inactive; node names and IDs are unique within each workflow; no dangling connection targets were found; and no n8n credential-binding objects are embedded in the exported nodes. These checks do not prove that API credentials, endpoints, node versions, data schemas or live executions work. Review each workflow README before importing.
 
 
 <p align="center"><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets"> <img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></p>
