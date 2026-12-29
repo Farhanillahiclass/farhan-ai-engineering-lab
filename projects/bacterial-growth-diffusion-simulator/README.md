@@ -32,7 +32,7 @@ Built as part of a **Computational Biology + AI** learning pathway
 
 4. **Generates publication-style plots** comparing synthetic observations against fitted models.
 
-5. **Is fully tested** — 12 unit tests verify the math is correct.
+5. **Includes a unit-test suite** — 12 tests cover selected model behaviours and error cases. Run the test command below to verify them in your environment; tests do not prove that a model is scientifically valid for every dataset.
 
 ---
 
@@ -61,9 +61,9 @@ bacterial-growth-diffusion-simulator/
 
 ## 🚀 Getting Started
 
-Open the project folder in your terminal, then run the commands below.
+Open the project folder in your terminal, then install the declared dependencies:
 
-### 2. Install dependencies
+### 1. Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
