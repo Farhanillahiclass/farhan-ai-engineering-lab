@@ -37,7 +37,7 @@ CV/profile processing, remote job aggregation, matching, tracking and notificati
 
 - **Source:** reviewed n8n backup archive
 - **Nodes:** 30
-Release: workflow JSON and ZIP package are available for review. This portfolio export uses Ollama; configure your own model connection and credentials before testing.
+Release: workflow JSON and ZIP package are available for review. This collection export uses Ollama; configure your own model connection and credentials before testing.
 
 ## Setup
 1. Use a separate n8n test workspace.
