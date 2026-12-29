@@ -89,7 +89,7 @@ These logos identify the automation platform and external services represented i
 
 ## Connect and support
 
-- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers)
+- [Star the complete automation collection](https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers)
 - [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
 - [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
