@@ -202,7 +202,7 @@ bacterial-growth-diffusion-simulator/
 
 ## Technical scope, data and validation
 
-This is a scientific-computing project using synthetic experimental-style CSV data. It fits a logistic population-growth curve and Gaussian diffusion profiles with SciPy, then uses the fitted parameters for simulation and plotting. The supplied datasets are simulated examples, not measurements from a live laboratory experiment.
+This is a scientific-computing project that fits a logistic population-growth curve and Gaussian diffusion profiles with SciPy, then uses the fitted parameters for simulation and plotting. The README describes the CSVs as simulated experimental-style data, while source-code comments call them real experimental datasets. No provenance record is included to resolve that inconsistency. Treat the files as illustrative example data unless their laboratory origin and collection method can be documented.
 
 | Component | Input | Output |
 |---|---|---|
