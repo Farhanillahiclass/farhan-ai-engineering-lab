@@ -11,7 +11,7 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Latest-orange.svg)](https://scikit-learn.org/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20BEFF.svg)](https://www.kaggle.com/code/muhammadfarhanmrs/iris-classification-knn-pipeline-ipynb/notebook)
 
-An end-to-end Machine Learning project demonstrating data preprocessing, feature scaling, and classification using the **K-Nearest Neighbors (KNN)** algorithm wrapped inside a Scikit-Learn **Pipeline**. 
+An end-to-end Machine Learning project demonstrating data preprocessing, feature scaling, and classification using the **K-Nearest Neighbors (KNN)** algorithm implemented as a modular notebook workflow with train-only StandardScaler fitting, KNN hyperparameter search and a saved inference artefact. 
 
 > **Project Context:** This repository represents my **2nd Machine Learning Project** as an **AI Intern at DecodeLab**.
 
@@ -52,9 +52,12 @@ The **Iris Dataset** consists of 150 samples across 3 classes:
 
 ## ⚙️ Pipeline Architecture
 
-The machine learning pipeline consists of two main components:
+The documented training workflow consists of these main components:
 1. **Feature Scaling (`StandardScaler`):** Standardizes numerical features by removing the mean and scaling to unit variance (essential for distance-based algorithms like KNN).
-2. **Classification (`KNeighborsClassifier`):** Classifies instances based on majority vote of nearest neighbors in the feature space.
+2. **Classification (`KNeighborsClassifier`):** Classifies instances based on the majority vote of nearest neighbours in the scaled feature space.
+3. **Hyperparameter search:** tests neighbour counts 1–20, uniform/distance weights and Euclidean/Manhattan/Minkowski metrics using 5-fold cross-validation.
+4. **Benchmarking:** compares optimized KNN with Logistic Regression, Random Forest and SVM.
+5. **Inference artifacts:** saves the fitted scaler and selected model with joblib for raw-feature prediction.
 
 ```text
 Raw Data ➔ Train/Test Split ➔ StandardScaler ➔ KNeighborsClassifier ➔ Prediction & Evaluation
@@ -86,10 +89,16 @@ Raw Data ➔ Train/Test Split ➔ StandardScaler ➔ KNeighborsClassifier ➔ Pr
 
 ## 📈 Results & Evaluation
 
-The model performance is evaluated using standard metrics:
-- **Accuracy Score**
-- **Confusion Matrix**
-- **Classification Report (Precision, Recall, F1-Score)**
+The executed notebook reports the following results for its stratified 80/20 split (120 training and 30 test samples; random seed 42):
+
+| Model | Test accuracy | Macro F1 |
+|---|---:|---:|
+| Optimized KNN | 0.9667 | 0.9666 |
+| Logistic Regression | 0.9333 | 0.9333 |
+| Random Forest | 0.9000 | 0.8997 |
+| SVM | 0.9667 | 0.9666 |
+
+The KNN grid search selected 17 neighbours, distance weighting and Euclidean distance; its reported best 5-fold CV macro F1 was 0.9747. These are notebook-recorded results, not a guarantee of generalization beyond the small Iris benchmark. Evaluation also includes precision, recall, confusion matrix and a classification report.
 
 ---
 
