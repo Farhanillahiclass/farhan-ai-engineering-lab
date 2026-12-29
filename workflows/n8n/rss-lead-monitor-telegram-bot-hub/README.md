@@ -72,6 +72,29 @@ is required before production use.
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 86, including 30 sticky notes |
+| Activation state | Inactive (active: false) |
+| Triggers | Hourly schedule, Telegram bot trigger and system webhook |
+| Services represented | Two RSS feeds, Google Gemini, n8n Data Tables, Telegram and HTTP requests |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main functional groups
+
+- **Feed intake:** read two RSS feeds, merge items, filter/extract leads and build a digest.
+- **Lead quality and tracking:** deduplication/quality gate, tracker storage, priority routing, lead fingerprint/decay logic and analytics/export builders.
+- **Telegram hub:** callback acknowledgement, callback/text command routing, lead lookup, dynamic bot replies, confirmation handling and on-demand website fetch.
+- **AI assistance:** Gemini lead intelligence, intent/budget classification, outreach/qualification brief and ROI/proposal brief generation.
+- **Operational controls:** batch telemetry, SLA/outreach audit, error trigger and alert, system webhook routing, authentication check, unauthorized response, idempotency guard and dead-letter/replay preparation.
+
+### Configuration and safety review
+
+This is a large workflow with an external system webhook. Set the required SYSTEM_WEBHOOK_TOKEN and trusted admin-controlled AUTOMATION_WEBHOOK_URL before testing. Verify authentication, rate limiting, session state, webhook allow-listing, replay/idempotency behaviour and dead-letter handling. Persistent idempotency protection is not implemented according to the current package notes, so duplicate event processing remains a risk. Review all outbound requests, Telegram commands, data-table schemas and AI-generated business claims. Use synthetic leads and keep live actions disabled until each branch has been tested.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/RSS-27364b?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Webhook-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="Webhook"></a>
