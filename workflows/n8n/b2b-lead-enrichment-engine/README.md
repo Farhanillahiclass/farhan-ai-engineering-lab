@@ -50,6 +50,32 @@ Static review is not runtime certification.
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 23, including 5 sticky notes |
+| Activation state | Inactive (`active: false`) |
+| Entry point | n8n form trigger |
+| Local services referenced by node names | Maps scraper (:8080), SearXNG (:8081), Email Sleuth (:8787), Reacher SMTP verification (:8082), Ollama and WAHA (:3000) |
+| Other integration | Jira task creation |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+1. A lead-search form starts the workflow and submits the search request.
+2. HTTP requests start and poll the maps scraping job; the resulting CSV is downloaded and parsed.
+3. Code nodes filter records with valid websites and extract normalized company domains.
+4. Further HTTP requests query SearXNG for decision-maker information and Email Sleuth for an email address.
+5. Reacher checks the email address; only records meeting the configured verification condition continue.
+6. Local Ollama generates an icebreaker, and the workflow parses its JSON response.
+7. Jira receives a sales task and WAHA sends an alert.
+
+### Configuration and safety review
+
+This design depends on several separately hosted local services and their exact network addresses, API contracts and availability. Confirm each service is installed, reachable from n8n, secured and version-compatible. Do not expose scraper, search, email-verification, Ollama or WAHA endpoints publicly without authentication and network controls. Review provider terms, personal-data handling, email consent and retention. Test each service independently with synthetic records before running the complete chain.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Jira-27364b?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Ollama-27364b?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/WhatsApp-27364b?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
