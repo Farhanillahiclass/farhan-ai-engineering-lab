@@ -6,39 +6,42 @@
 
 <p align="center"><strong>AI Engineering · Python · Machine Learning · Computer Vision · Data Science · n8n Automation</strong></p>
 
-A practical engineering workspace for complete software projects and reusable automation workflows. Each project lives in one self-contained folder with its code, documentation, assets and download.
+A curated engineering portfolio by **Muhammad Farhan**, documenting practical work across AI, software development, data science and workflow automation. The repository brings together independent projects and reusable n8n workflow exports, with documentation and supporting assets maintained alongside each implementation.
 
-## Explore
+## Explore the lab
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3>🧪 AI & Python Projects</h3>
-<p>17 complete projects. Each project folder contains its own README, code, assets, tests and ZIP download.</p>
-<p><a href="./projects/README.md">Browse all projects →</a></p>
+<p>Explore 17 project repositories covering Python development, machine learning, computer vision, scientific computing and applied AI. Each project is organised in a self-contained directory.</p>
+<p><a href="./projects/README.md">Explore the project catalogue →</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>⚙️ n8n Workflow Library</h3>
-<p>17 selected workflows. Each workflow has its JSON export, guide, visual map and ZIP package in one folder.</p>
-<p><a href="./workflows/README.md">Browse all workflows →</a></p>
+<p>Browse 17 selected workflow exports for business operations, research, lead management, publishing and monitoring. Each workflow includes documentation and supporting visuals.</p>
+<p><a href="./workflows/README.md">Explore the workflow library →</a></p>
 </td>
 </tr>
 </table>
 
-## Independent work and contributions
+## Independent projects and contributions
 
-- **ILLI AI** — <a href="https://github.com/Farhanillahiclass/illi-ai-assistant">original repository</a> · <a href="https://pypi.org/project/illi-ai-professional/">PyPI package</a>
-- **Gyrus AI Agent** — <a href="https://github.com/Farhanillahiclass/gyrus-ai-agent">original repository</a>
-- **NOORIX-AI** — <a href="https://github.com/Farhanillahiclass/NOORIX-AI">contribution and collaboration</a>; not claimed as sole ownership.
-- **Agentic AI Journey** remains a separate protected course repository: <a href="https://github.com/Farhanillahiclass/agentic-ai-journey">open repository</a>.
+- **ILLI AI** — independent project: <a href="https://github.com/Farhanillahiclass/illi-ai-assistant">source repository</a> · <a href="https://pypi.org/project/illi-ai-professional/">PyPI package</a>
+- **Gyrus AI Agent** — independent project: <a href="https://github.com/Farhanillahiclass/gyrus-ai-agent">source repository</a>
+- **NOORIX-AI** — collaborative work: <a href="https://github.com/Farhanillahiclass/NOORIX-AI">project repository</a>. Contributions are not presented as sole ownership.
+- **Agentic AI Journey** — separate learning and course repository: <a href="https://github.com/Farhanillahiclass/agentic-ai-journey">open repository</a>.
 
-## Repository rules
+These repositories remain independent and are linked here for reference; their source trees are not duplicated in this lab.
 
-- Each project or workflow keeps its related files together.
-- Existing project licenses and third-party attributions remain intact. A missing license does not grant reuse permission.
-- Never commit credentials, private webhook URLs, tokens or personal/customer data.
-- Read [Contributing](./CONTRIBUTING.md), [Security](./SECURITY.md) and [Code of Conduct](./CODE_OF_CONDUCT.md) before contributing.
-- n8n workflows must be sanitized and tested with dummy data before import or activation.
+## Repository standards
+
+- Keep each project's or workflow's source files, documentation and relevant assets together.
+- Preserve existing licences and third-party attributions. Where a project has no licence, do not assume that reuse is permitted.
+- Do not commit credentials, access tokens, private webhook URLs or personal/customer data.
+- Review the [Contributing Guide](./CONTRIBUTING.md), [Security Policy](./SECURITY.md) and [Code of Conduct](./CODE_OF_CONDUCT.md) before contributing.
+- Sanitise n8n exports and validate them with synthetic data in a separate environment before importing or activating them.
+- Treat documentation and static validation as distinct from successful live execution or production readiness.
 
 ## Connect
 
@@ -46,4 +49,4 @@ A practical engineering workspace for complete software projects and reusable au
 
 ---
 
-*Built and maintained by Muhammad Farhan.*
+*Maintained by Muhammad Farhan.*
