@@ -1,3 +1,5 @@
+<p align="center"><a href="./python-programming.zip"><img src="https://img.shields.io/badge/⬇️%20Download-Complete%20Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download Python Programming project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+
 # Python Programming — Learning Notebooks
 
 <p align="center"><a href="https://github.com/Farhanillahiclass/python_programming/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/python_programming?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
