@@ -128,8 +128,11 @@ pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 jupyter notebook Loan_Approval_Screening_LogisticRegression.ipynb
 ```
 
-## ⚠️ Limitations & Future Work
+## ⚠️ Limitations, Responsible Use & Future Work
 
+- The dataset is a Kaggle-sourced historical decision dataset, and the expanded experiment includes 3,000 synthetic rows. Results may not generalize to other lenders, regions or applicant populations.
+- This is an educational classification experiment, not a credit-scoring service. Do not use it to approve or reject actual applicants.
+- Historical approval labels can encode prior institutional bias; model performance does not establish fairness, legal compliance or suitability for consequential lending decisions.
 - Reflects one lender's/region's historical decisions — real-world thresholds vary by institution.
 - Logistic Regression assumes linear, additive log-odds relationships.
 - Predicts the *approval decision*, not actual loan default/repayment — a related but distinct problem.
