@@ -93,11 +93,6 @@ After cleaning and feature engineering, the dataset is ready for a basic classif
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Student Performance — EDA &amp; Feature Engineering modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-F59E0B?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-F59E0B?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-F59E0B?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-F59E0B?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-F59E0B?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-F59E0B?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-
-
 ## Repository structure (verified)
 
 ```text
