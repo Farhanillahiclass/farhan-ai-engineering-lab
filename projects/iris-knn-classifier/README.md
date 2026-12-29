@@ -135,6 +135,21 @@ Iris-Classification-using-KNN-Pipeline/
 ```
 
 
+
+## Pipeline behaviour and evaluation
+
+The project uses the Iris dataset with four numeric measurements (sepal length/width and petal length/width) to classify three species. The documented scikit-learn pipeline applies StandardScaler and then KNeighborsClassifier. Keeping scaling inside the pipeline ensures that scaling parameters are learned from the training data when the pipeline is fitted, rather than from the full dataset before splitting.
+
+### Inputs and outputs
+
+- Input: four flower measurements in the units expected by the dataset.
+- Processing: train/test split, scaling, KNN fitting and prediction.
+- Output: predicted Iris class, accuracy and classification diagnostics such as confusion matrix and precision/recall/F1 report.
+
+### Limitations
+
+The Iris dataset is small and widely used for education. Results on it do not demonstrate performance on new species, field measurements or production botanical data. KNN predictions depend on feature scaling, the chosen neighbour count and the split/validation strategy. Re-run evaluation with a fixed random seed and report the actual metrics from the notebook rather than assuming a score.
+
 ## Support and contact
 
 
