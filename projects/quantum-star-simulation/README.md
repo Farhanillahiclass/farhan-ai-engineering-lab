@@ -33,11 +33,6 @@ This project simulates the quantum behavior of entangled subatomic particles in 
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Quantum State Simulation of Stellar Particles modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-8B5CF6?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Qiskit-8B5CF6?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit"> <img src="https://img.shields.io/badge/Qiskit-Aer-8B5CF6?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit Aer"> <img src="https://img.shields.io/badge/Pandas-8B5CF6?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-8B5CF6?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-8B5CF6?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/scikit-learn-8B5CF6?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-8B5CF6?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-
-
 ## Repository structure (verified)
 
 ```text
