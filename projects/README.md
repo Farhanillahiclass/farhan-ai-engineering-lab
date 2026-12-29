@@ -1,5 +1,7 @@
 # Projects
 
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=⭐%20Star&color=E3B341" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow on GitHub"></a></p>
+
 17 complete projects. Every project has its own folder containing its main README, source files, assets, tests, license (where provided), and a downloadable ZIP.
 
 Open a card to see the complete project folder. No separate case-study or source-code folder is needed.
@@ -134,13 +136,13 @@ Open a card to see the complete project folder. No separate case-study or source
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" width="100%" valign="top">
 <a href="./tech-stack-recommender/"><img src="./tech-stack-recommender/card.svg" alt="Tech Stack Recommender project card" width="100%"></a>
 <p><strong>🧭 Tech Stack Recommender</strong></p>
 <p>Technology matching with text similarity</p>
 <p><sub>Machine Learning</sub></p>
 <p><a href="./tech-stack-recommender/">Open project</a> · <a href="./tech-stack-recommender/tech-stack-recommender.zip">Download ZIP</a></p>
-</td><td></td>
+</td>
 </tr>
 </table>
 

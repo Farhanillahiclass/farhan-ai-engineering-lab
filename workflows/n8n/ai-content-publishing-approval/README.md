@@ -1,13 +1,15 @@
+<p align="center"><a href="./ai-content-publishing-approval.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-0F766E?style=for-the-badge" alt="Download ai-content-publishing-approval workflow ZIP"></a> <a href="../../README.md"><img src="https://img.shields.io/badge/←-All%20Workflows-334155?style=for-the-badge" alt="All workflows"></a></p>
+
 <p align="center">
-<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/ai-content-publishing-approval/workflow.json?raw=1"><img src="https://img.shields.io/badge/Download-Workflow%20JSON-2563EB?style=for-the-badge&logo=n8n&logoColor=white" alt="Download workflow JSON"></a>
-<a href="https://app.n8n.cloud/register"><img src="https://img.shields.io/badge/Open-n8n%20Cloud-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Open n8n Cloud"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/workflows/n8n/ai-content-publishing-approval/workflow.json?raw=1"><img src="https://img.shields.io/badge/Download-Workflow%20JSON-2563EB?style=for-the-badge" alt="Download workflow JSON"></a>
+<a href="https://app.n8n.cloud/register"><img src="https://img.shields.io/badge/Open-n8n%20Cloud-EA4B71?style=for-the-badge" alt="Open n8n Cloud"></a>
 </p>
 
 > Download this workflow's JSON only, then import it into your own n8n workspace. Connect your own credentials and review settings before activating it.
 
 # AI Content Publishing & Approval Workflow
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=Star%20the%20portfolio" alt="Star the portfolio"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=⭐%20Star&color=E3B341" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow on GitHub"></a></p>
 
 ## Workflow architecture
 
@@ -21,7 +23,7 @@
 <h3>Workflow snapshot</h3>
 <p>Directory content discovery, AI copy drafting, guardrails, human approval routing, publishing dispatch and audit notifications.</p>
 <p><strong>Platform:</strong> n8n · <strong>Nodes:</strong> 22</p>
-<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/ai-content-publishing-approval/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/downloads/n8n-workflows/ai-content-publishing-approval.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/workflows/n8n/ai-content-publishing-approval/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/workflows/n8n/ai-content-publishing-approval/ai-content-publishing-approval.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
 <p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
 </td></tr>
 </table>
@@ -62,7 +64,7 @@ Static archive review only. This page does not claim that the workflow was succe
 <!-- N8N-ZIP-DOWNLOADS-START -->
 ## Download workflow
 
-[Download ai-content-publishing-approval.zip](../../../../downloads/n8n-workflows/ai-content-publishing-approval.zip)
+[📦 Download ai-content-publishing-approval.zip](./ai-content-publishing-approval.zip)
 
 Configure credentials securely in your n8n instance.
 <!-- N8N-ZIP-DOWNLOADS-END -->
@@ -70,13 +72,13 @@ Configure credentials securely in your n8n instance.
 
 ## n8n platform & integration logos
 
-<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 
 These logos identify the automation platform and external services represented in the exported workflow. The workflow JSON remains the source of truth for the actual node configuration.
 
 ## Core n8n nodes
 
-<img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/IF-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="IF"> <img src="https://img.shields.io/badge/Google-Gemini-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Google Gemini"> <img src="https://img.shields.io/badge/Telegram-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Telegram">
+<img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-FF6D5A?style=flat-square" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-FF6D5A?style=flat-square" alt="HTTP Request"> <img src="https://img.shields.io/badge/Code-n8n%20node-FF6D5A?style=flat-square" alt="Code"> <img src="https://img.shields.io/badge/IF-n8n%20node-FF6D5A?style=flat-square" alt="IF"> <img src="https://img.shields.io/badge/Google-Gemini-n8n%20node-FF6D5A?style=flat-square" alt="Google Gemini"> <img src="https://img.shields.io/badge/Telegram-n8n%20node-FF6D5A?style=flat-square" alt="Telegram">
 
 ## ⭐ Support & follow
 
