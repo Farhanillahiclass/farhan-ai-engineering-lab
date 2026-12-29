@@ -67,6 +67,25 @@ Static archive review only. This page does not claim that the workflow was succe
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 19 |
+| Activation state | Inactive (active: false) |
+| Triggers | Manual trigger, schedule trigger and Telegram button callback |
+| Services represented | Google Gemini, Wikipedia search tool, HTTP image generation endpoint, n8n Data Tables, Telegram and Gmail |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+A topic is selected from a Data Table and passed to a research/caption agent using Wikipedia search and Gemini. Structured output parsing validates the generated content; a fallback caption path is present. An HTTP request prepares a post image. The workflow sends preview material for review, provides a Telegram “post now” callback, marks the topic as posted, and has channel/email delivery branches.
+
+### Editorial and safety review
+
+Historical content requires careful source checking. Verify dates, names, quotations, context and claims against reliable primary or scholarly sources; AI output and a single encyclopedia source are not sufficient fact-checking. Keep a human editorial approval step before publication. Confirm image generation/licensing terms, attribution, platform rules, recipient/channel IDs and duplicate-topic handling. Test research failure, parser failure, image failure, approval/rejection and send failure using sample topics. The JSON is inactive and static review is not evidence of publication.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Wikipedia-27364b?style=for-the-badge&logo=wikipedia&logoColor=white" alt="Wikipedia"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Gmail-27364b?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
