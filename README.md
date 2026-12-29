@@ -66,6 +66,30 @@ Start with these four highlighted entries for a quick view of the collection's a
 
 **Important:** The workflow exports are inactive starting points, not verified live integrations. Read each guide and test safely before configuring external services.
 
+## ⭐ Star & Support This Collection
+
+If you find this collection useful, your support helps it reach more learners and developers.
+
+<p align="center">
+  <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab">
+    <img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20this%20repository&color=limegreen" alt="Star this AI Engineering Collection repository">
+  </a>
+  &nbsp;
+  <a href="https://github.com/Farhanillahiclass">
+    <img src="https://img.shields.io/badge/Follow-Farhan-181717?style=for-the-badge&logo=github" alt="Follow Farhan on GitHub">
+  </a>
+</p>
+
+**A few ways to support the work:**
+
+- ⭐ **Give this repository a star** if you find the projects, workflows, or documentation helpful.
+- 👤 **Follow me on GitHub** to keep up with future updates.
+- 🔁 **Share this collection** with someone learning Python, AI, machine learning, or workflow automation.
+- 💡 **Suggest an improvement** by opening an issue with clear details.
+- 🤝 **Contribute** documentation fixes, reproducible bug reports, or useful improvements through a pull request.
+
+Every star, thoughtful suggestion, and contribution is appreciated. Thank you for supporting independent learning and open-source work.
+
 ## Start here
 
 - **Want to explore the code?** Start with the [software and AI project index](./projects/README.md).
