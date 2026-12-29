@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-**A zero-to-hero Python course built from Muhammad Farhan's notebooks, scripts, and learning notes.**
+**A beginner-to-intermediate Python course built from Muhammad Farhan's notebooks, scripts, and learning notes.**
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -188,10 +188,9 @@ This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for det
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Python Core &amp; Advanced Handbook learning modules" width="100%"></p>
 
 
-## ⭐ Support & connect
+## Support and contact
 
 <p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-- [GitHub profile](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)

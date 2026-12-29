@@ -5,7 +5,7 @@
 <a href="https://app.n8n.cloud/register"><img src="https://img.shields.io/badge/Open-n8n%20Cloud-EA4B71?style=for-the-badge" alt="Open n8n Cloud"></a>
 </p>
 
-> Download this workflow's JSON only, then import it into your own n8n workspace. Connect your own credentials and review settings before activating it.
+> **Deployment note:** Import the JSON into your own n8n workspace, configure credentials and environment-specific values, then review and test each node with synthetic data before enabling the workflow. The public export is a starting point, not a turnkey deployment.
 
 # AI Content Publishing & Approval Workflow
 
@@ -15,7 +15,7 @@
 
 <p align="center"><img src="./workflow-architecture.svg" alt="AI Content Publishing Workflow for Directory &amp; Social workflow architecture generated from the exported n8n JSON" width="100%"></p>
 
-<sub>Static map of exported nodes and main-output connections; this is not a live execution trace.</sub>
+<sub>Static representation of the exported node graph and its main-output connections. It does not represent a live execution trace.</sub>
 
 <!-- N8N-CARD-START -->
 <table>
@@ -74,10 +74,9 @@ These logos identify the automation platform and external services represented i
 
 <img src="https://img.shields.io/badge/n8n_node-Schedule_Trigger-FF6D5A?style=flat-square" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/n8n_node-HTTP_Request-FF6D5A?style=flat-square" alt="HTTP Request"> <img src="https://img.shields.io/badge/n8n_node-Code-FF6D5A?style=flat-square" alt="Code"> <img src="https://img.shields.io/badge/n8n_node-IF-FF6D5A?style=flat-square" alt="IF"> <img src="https://img.shields.io/badge/n8n_node-Google_Gemini-FF6D5A?style=flat-square" alt="Google Gemini"> <img src="https://img.shields.io/badge/n8n_node-Telegram-FF6D5A?style=flat-square" alt="Telegram">
 
-## ⭐ Support & follow
+## Support and contact
 
 <p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-- [GitHub profile](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)

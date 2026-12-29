@@ -8,7 +8,7 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Python-16A34A?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/NumPy-16A34A?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-16A34A?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"> <img src="https://img.shields.io/badge/Pandas-16A34A?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Matplotlib-16A34A?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/pytest-16A34A?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"></p>
 
-A fully functional Python toolkit that fits classic biological models —
+A Python toolkit that fits classic biological models —
 **logistic population growth** and **Fickian diffusion** — to real
 (simulated-lab-style) experimental datasets, and runs theoretical
 simulations from the fitted parameters.
@@ -210,10 +210,9 @@ bacterial-growth-diffusion-simulator/
 ```
 
 
-## ⭐ Support & connect
+## Support and contact
 
 <p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-- [GitHub profile](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-- [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
+- [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
+- [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
