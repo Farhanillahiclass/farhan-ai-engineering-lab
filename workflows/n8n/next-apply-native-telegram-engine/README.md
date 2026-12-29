@@ -47,6 +47,25 @@ Static review is not runtime certification.
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 17 |
+| Activation state | Inactive (active: false) |
+| Triggers | Three-times-daily schedule and manual test trigger |
+| Sources/services represented | Six RSS feeds, RemoteOK HTTP endpoint and native Telegram nodes |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+The workflow reads feeds for scholarships, opportunities, remote work and AI-related learning/jobs, fetches RemoteOK data, merges the feed results, and runs Code-node formatting, relevance scoring and deduplication. Items are looped and converted into Telegram posts; a wait node acts as a rate-limit guard, and a batch summary is sent at the end.
+
+### Configuration and safety review
+
+Verify each RSS URL, feed availability, item date parsing, scoring weights, deduplication key, batch size and Telegram destination. The score is a heuristic relevance signal, not a probability or guarantee that an opportunity is valid. Test empty feeds, malformed dates, repeated items, broken URLs and Telegram rate limits. Check opportunity deadlines and source links manually before acting on a listing.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/RSS-27364b?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
