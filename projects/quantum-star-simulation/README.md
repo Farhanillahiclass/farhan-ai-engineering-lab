@@ -19,10 +19,24 @@ This project simulates the quantum behavior of entangled subatomic particles in 
 - **Language:** Python 3.10+
 
 ## ⚙️ Installation & Setup
-1. Open the project folder:
-   ```bash
-   git remote add origin https://github.com/Farhanillahiclass/quantum_star_simulation.git
-   git push -u origin main 
+
+The repository includes `requirements.txt`, the simulation notebook at `notebooks/01_quantum_simulation.ipynb`, Python modules under `src/`, and a sample data file under `data/`. From the project directory, create an isolated environment and install the declared dependencies:
+
+```bash
+python -m venv .venv
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+# Git Bash / macOS / Linux: source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Open the notebook with Jupyter and run its cells in order:
+
+```bash
+python -m pip install notebook
+jupyter notebook notebooks/01_quantum_simulation.ipynb
+```
+
+This repository describes a software simulation. It does not establish that the model reproduces physical stellar interiors or black-hole environments. Treat the stellar-particle framing as an educational analogy unless the notebook provides a validated physical model.
 
 ## 📈 Simulation Output Visual
 ![Quantum State Plot](quantum_state_plot.png)   
