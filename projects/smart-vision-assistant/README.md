@@ -8,7 +8,7 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Python-0891B2?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-0891B2?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Tesseract-OCR-0891B2?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Pillow-0891B2?style=for-the-badge&logo=pillow&logoColor=white" alt="Pillow"> <img src="https://img.shields.io/badge/NumPy-0891B2?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-0891B2?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/ipywidgets-0891B2?style=for-the-badge&logo=jupyter&logoColor=white" alt="ipywidgets"></p>
 
-An interactive image & text recognition tool built with OpenCV, Tesseract OCR, and MobileNet-SSD — reads text from images and detects objects/faces in them, with automatic fallbacks so it never crashes.
+An interactive image and text recognition notebook built around OpenCV, Tesseract OCR and MobileNet-SSD. It combines OCR preprocessing, object detection, a Haar Cascade face-detection fallback, and an interactive image-analysis interface. This project uses MobileNet-SSD; YOLO is not part of this notebook's documented dependency stack.
 
 [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/muhammadfarhanmrs/smart-vision-assistant-pro)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1oewtBm0EB3Upxm9-jZaMCpup9L03h9m7?usp=sharing)
@@ -107,7 +107,6 @@ smart-vision-assistant-pro/
 
 ## Support and contact
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
