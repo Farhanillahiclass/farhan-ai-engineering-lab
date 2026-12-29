@@ -84,7 +84,7 @@ The Kepler CSV datasets are downloaded separately and are not committed to this 
 
 
 # 🛠️ Installation & Usage
-## 1. Clone the Repository
+## 1. Open the project folder
  ```
 Bash
 ```
@@ -122,6 +122,29 @@ Created with 🌌 for Space Science and Machine Learning Exploration.
 
 
 ## Visual overview
+
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Exoplanet Detection using Deep Learning architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Exoplanet Detection using Deep Learning modules" width="100%"></p>
+
+
+## Repository structure (verified)
+
+```text
+Exoplanet-Detection-DeepLearning/
+├── exoplanet_detection.ipynb  # End-to-end notebook and model analysis
+├── requirements.txt           # TensorFlow, pandas, NumPy, scikit-learn, Jupyter
+└── .gitignore                 # Local data and generated files
+
+# Dataset files are downloaded separately and are not tracked in this repository.
+```
+
+
+## License status
+
+The repository does not currently declare an SPDX license in its root metadata. Please review the repository's license situation before reusing or redistributing this project; no new license has been assumed in this documentation.
+
+
+## Support and contact
 
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
