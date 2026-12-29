@@ -50,6 +50,25 @@ Static review is not runtime certification.
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 19, including 7 sticky notes |
+| Activation state | Inactive (active: false) |
+| Triggers | Manual test, five-minute monitoring schedule and daily 9 AM summary schedule |
+| Services represented | HTTP requests, n8n Data Table state storage and Telegram |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+The workflow defines a list of sites, performs HTTP status checks, compares current results with stored state and detects down/recovered transitions. Telegram sends alerts only for the detected state changes. A separate daily schedule builds and sends a status summary. The manual trigger supports a test path.
+
+### Configuration and safety review
+
+Replace the site list and Telegram destination, configure request timeouts and expected status codes, and inspect how redirects, TLS errors, DNS failures and slow responses are classified. Confirm the Data Table key and state-transition logic so a site does not generate repeated alerts on every polling cycle. Test site-up, site-down, recovery, timeout and empty-site-list scenarios with controlled endpoints. The export is inactive; monitoring and alert delivery have not been certified as live.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Telegram-27364b?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
