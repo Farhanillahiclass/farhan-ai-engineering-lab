@@ -50,6 +50,25 @@ Static review is not runtime certification.
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 19 |
+| Activation state | Inactive (`active: false`) |
+| Entry points | Execute-workflow trigger and daily 8 PM Pakistan-time schedule |
+| Main services represented | Google Sheets, Gemini, WhatsApp Channel, Instagram Graph API, Facebook Page, LinkedIn Page and YouTube |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+The workflow reads a master configuration sheet and prepares a campaign prompt. Gemini generates campaign copy, then Code nodes parse the response and provide fallback content if required. Independent IF gates check whether each channel is enabled or its API is ready. Publishing requests are prepared for WhatsApp, Instagram, Facebook and LinkedIn; YouTube metadata is prepared as a separate branch. A Merge node combines platform results, builds a unified audit report and logs the campaign to the post log.
+
+### Configuration and safety review
+
+Reconnect each platform account separately. Confirm API versions, scopes, page/channel IDs, media requirements, content formats, rate limits and publishing eligibility. The existence of a branch does not guarantee that the relevant account has publishing access. Review AI-generated copy and media rights before publication. Test each channel disabled, enabled, failed and rate-limited using test accounts; verify that one platform failure does not incorrectly mark all platforms as successful. Confirm the 8 PM schedule uses the intended timezone.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Sheets-27364b?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Gemini-27364b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/WhatsApp-27364b?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Instagram-27364b?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Facebook-27364b?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/LinkedIn-27364b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/YouTube-27364b?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
