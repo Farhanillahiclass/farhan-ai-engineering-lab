@@ -124,8 +124,6 @@ loan-approval-logistic-regression/
 ## 🚀 How to Run
 
 ```bash
-git clone https://github.com/Farhanillahiclass/loan-approval-logistic-regression.git
-cd loan-approval-logistic-regression
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 jupyter notebook Loan_Approval_Screening_LogisticRegression.ipynb
 ```
@@ -176,7 +174,6 @@ loan-approval-logistic-regression/
 
 ## Support and contact
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
