@@ -1,3 +1,5 @@
+<p align="center"><a href="./whatsapp-automation-mvp.zip"><img src="https://img.shields.io/badge/⬇️%20Download-Complete%20Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download WhatsApp Automation MVP project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="WhatsApp Automation MVP isometric project banner" width="100%"></p>
 
 # WhatsApp Automation MVP
