@@ -58,6 +58,25 @@ Configure credentials securely in your n8n instance.
 <!-- N8N-ZIP-DOWNLOADS-END -->
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 8 |
+| Activation state | Inactive (active: false) |
+| Triggers | Two daily schedule triggers |
+| Sources/services represented | One RSS feed, GitHub AI repository API requests and YouTube publishing HTTP requests |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution paths
+
+One scheduled path reads an AI-related RSS feed, formats the item into a post payload and sends it to a YouTube publishing HTTP endpoint. A second scheduled path fetches AI repositories from GitHub, formats a repository post and sends it through a second YouTube publishing request. Code nodes handle payload formatting.
+
+### Configuration and safety review
+
+Inspect the YouTube publishing endpoint and authentication requirements, replace placeholder authorization values with credentials stored securely in n8n, and verify the API contract before use. Review title/description limits, duplicate detection, upload/media requirements, publishing visibility and schedule timezone. Check RSS and GitHub API rate limits and ensure repository descriptions are accurately attributed. Confirm that the workflow is intended to publish the correct media type; a text payload alone may not satisfy YouTube upload requirements. Test both branches against a mock endpoint before enabling either schedule.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/RSS-27364b?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/YouTube-27364b?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
