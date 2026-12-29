@@ -66,15 +66,23 @@ This project is open-source and available under the **MIT License**. See the `LI
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Autonomous AI Sales Outreach &amp; Lead Qualification Agent project modules" width="100%"></p>
 
 
-## Repository structure (verified)
+## Repository structure (portfolio package)
 
 ```text
-AI-Sales-Outreach-Agent-Make/
-├── Sales Outreach Agent.blueprint .json
+ai-sales-outreach-agent/
 ├── README.md
-├── license
-└── .gitignore
+├── README_LAUNCHER.md
+├── POLICIES.md
+├── OPEN_BLUEPRINT.bat
+├── ai-sales-outreach-agent.zip
+├── portfolio-visuals/
+│   ├── hero.svg
+│   ├── architecture.svg
+│   └── project-cards.svg
+└── card.svg
 ```
+
+The downloadable ZIP contains the packaged project files. The separate source repository is linked above; this folder is the portfolio presentation and package entry.
 
 
 ## Support and contact
