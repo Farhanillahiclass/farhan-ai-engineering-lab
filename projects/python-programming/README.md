@@ -34,6 +34,23 @@ python -m pip install notebook
 jupyter notebook
 ```
 
+
+## Learning contents and usage notes
+
+This directory is a notebook-based Python practice collection rather than a packaged application. The documented files include Basic.ipynb, M2.ipynb, M3.ipynb and module 2.ipynb, plus small supporting text files.
+
+### How to use the notebooks
+
+1. Install Python and Jupyter in an isolated environment.
+2. Open the notebooks with Jupyter Notebook, JupyterLab or VS Code.
+3. Read each notebook from top to bottom and run cells in sequence.
+4. Change examples in a copy so that original learning material remains intact.
+5. If a notebook depends on a local file, keep that file in the expected relative location.
+
+### Scope and limitations
+
+Notebook names suggest a learning progression, but this README does not claim a formal syllabus, automated assessment system or complete coverage of Python. Each notebook is the source of truth for the topics it actually teaches. The demo text files are supporting practice resources, not application configuration.
+
 ## Support and contact
 
 
