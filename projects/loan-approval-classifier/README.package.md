@@ -53,4 +53,4 @@ Loan outcomes can reflect historical policy, sampling, and social or economic bi
 
 ## License
 
-See the included `LICENSE` file if present in the extracted package. Confirm the actual package contents before redistribution.
+See the included `LICENSE` file.
