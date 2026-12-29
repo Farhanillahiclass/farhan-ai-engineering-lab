@@ -141,8 +141,6 @@ No Python installation is needed to read the Markdown textbook.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Farhanillahiclass/Python-Core-and-Advanced-Handbook.git
-   cd Python-Core-and-Advanced-Handbook
    ```
 
 2. Open the folder in VS Code or another Python editor.
@@ -184,13 +182,6 @@ This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for det
 
 ## Visual overview
 
-<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Python Core &amp; Advanced Handbook learning architecture" width="100%"></p>
-<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Python Core &amp; Advanced Handbook learning modules" width="100%"></p>
-
-
-## Support and contact
-
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
