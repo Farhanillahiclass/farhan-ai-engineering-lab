@@ -11,62 +11,70 @@
 
 <p align="center"><strong>Muhammad Farhan</strong><br>AI/ML Student · n8n Workflow Automation Engineer · Junior Researcher</p>
 
-**AI Engineering Lab** is a practical portfolio of software projects and n8n workflow designs. Explore implementation notes, source code, architecture visuals and downloadable packages where available.
-
-> **Build with evidence:** understand the problem, design a solution, validate what can be tested, document limitations and improve.
-
-## Explore
-
-| Collection | Overview | |
-|---|---|---|
-| **AI, Python & Data Projects** | 17 documented projects in Python, machine learning, computer vision, scientific computing and data analysis. | [Browse projects](./projects/README.md) |
-| **n8n Workflow Library** | 17 workflow exports for lead operations, CRM, publishing, messaging, research and monitoring. | [Browse workflows](./workflows/README.md) |
-
-## Technology
-
 <p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
-<img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX">
+  <a href="./projects/README.md">Explore Projects</a> ·
+  <a href="./workflows/README.md">Explore n8n Workflows</a> ·
+  <a href="https://github.com/Farhanillahiclass">GitHub Profile</a>
 </p>
 
-*Badges describe technologies used in documented work; they are not certifications or claims of equal proficiency.*
+AI Engineering Lab is a practical portfolio documenting software projects, machine-learning experiments, Python tools and n8n workflow designs. Each entry links to its own project guide, implementation files and package where available.
 
-## Independent projects
+> **Engineering approach:** define the problem → build a focused solution → validate it → document limitations → improve.
 
-These projects have separate repositories and histories. They are linked here, not copied into this portfolio.
+## Portfolio at a glance
 
-- **[ILLI AI](https://github.com/Farhanillahiclass/illi-ai-assistant)** — local-first assistant with a Flask dashboard, productivity features, OpenCV vision support and optional YOLO26n detection. [PyPI package](https://pypi.org/project/illi-ai-professional/).
-- **[GYRUS AI Agent](https://github.com/Farhanillahiclass/gyrus-ai-agent)** — local-first desktop assistant with voice/text interaction, tool routing, research and productivity workflows.
-- **[NOORIX AI](https://github.com/Farhanillahiclass/NOORIX-AI)** — collaborative, offline-first accessibility research prototype using YOLO26n, OpenCV, OCR and local speech components.
-- **[Agentic AI Journey](https://github.com/Farhanillahiclass/agentic-ai-journey)** — separate learning and course-progress repository.
+| Collection | What you will find | Explore |
+|---|---|---|
+| **17 software and AI projects** | Python, machine learning, computer vision, scientific computing, data analysis and automation. | [Project catalogue](./projects/README.md) |
+| **17 n8n workflow exports** | Lead operations, CRM, publishing, messaging, research and monitoring workflows. | [Workflow library](./workflows/README.md) |
 
-## How to use this portfolio
+## Featured independent repositories
 
-1. Choose a project or workflow from its catalogue.
-2. Read its dedicated README before using the source or package.
-3. Review architecture, requirements and known limitations.
-4. For n8n exports, import into a separate workspace and configure your own credentials and service settings.
-5. Test with safe sample data before enabling schedules, webhooks or external actions.
+These are separate repositories with their own histories. They are linked here and are not copied into this portfolio.
 
-## Validation and security
+| Project | Focus |
+|---|---|
+| [ILLI AI](https://github.com/Farhanillahiclass/illi-ai-assistant) | Local-first assistant, productivity tools, Flask dashboard and optional YOLO26n vision support. [PyPI](https://pypi.org/project/illi-ai-professional/) |
+| [GYRUS AI Agent](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Local-first desktop assistant with voice/text interaction, tool routing and productivity workflows. |
+| [NOORIX AI](https://github.com/Farhanillahiclass/NOORIX-AI) | Offline-first accessibility research prototype using YOLO26n, OpenCV, OCR and local speech components. |
+| [Agentic AI Journey](https://github.com/Farhanillahiclass/agentic-ai-journey) | Separate learning, study-notes and course-progress repository. |
 
-- Static review is not proof of a successful live run, integration test or production deployment.
-- Public workflow exports should not contain private credentials, access tokens, customer data or confidential URLs.
-- Some projects require local configuration, external accounts, datasets or service credentials.
-- Check each project's setup and limitations. Do not assume every package is production-ready.
+## Technology areas
 
-## Repository standards
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX">
+</p>
 
-- Keep each project and workflow self-contained.
-- Preserve original licences and third-party attribution.
-- Use official vendor marks only to identify the relevant technology; do not present custom artwork as a vendor logo.
-- Keep independent repositories in their original locations.
-- See [Contributing](./CONTRIBUTING.md), [Security](./SECURITY.md) and [Code of Conduct](./CODE_OF_CONDUCT.md).
+<sub>These badges indicate technologies appearing in the documented work. They are not certifications or claims of equal proficiency.</sub>
+
+## How to explore
+
+1. Open the project or workflow catalogue.
+2. Select an entry and read its dedicated README first.
+3. Review its architecture, requirements, setup steps and known limitations.
+4. Inspect source files before running or importing anything.
+5. For n8n workflows, use a separate workspace, add your own credentials and test with synthetic data before enabling triggers or external actions.
+
+## Quality, validation and security
+
+- A static code or JSON review is not proof of a successful live run, integration test or production deployment.
+- Each project may have different setup requirements, dependencies, datasets or external services.
+- Public workflow exports must not contain credentials, access tokens, private webhook URLs or real customer data.
+- Review third-party licences and attribution before reuse.
+- Follow each project's own status and limitations; do not assume every item is production-ready.
+
+## Repository map
+
+- [`projects/`](./projects/README.md) — project catalogue and project directories.
+- [`workflows/`](./workflows/README.md) — n8n workflow library.
+- [`docs/`](./docs/) — publishing guidance and repository policies.
+- [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md) · [Code of Conduct](./CODE_OF_CONDUCT.md).
 
 ## Connect
 
