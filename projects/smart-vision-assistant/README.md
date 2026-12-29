@@ -87,11 +87,6 @@ MIT — see [LICENSE](LICENSE).
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Smart Vision Assistant Pro modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-0891B2?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-0891B2?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Tesseract-OCR-0891B2?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Pillow-0891B2?style=for-the-badge&logo=pillow&logoColor=white" alt="Pillow"> <img src="https://img.shields.io/badge/NumPy-0891B2?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-0891B2?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/ipywidgets-0891B2?style=for-the-badge&logo=jupyter&logoColor=white" alt="ipywidgets">
-
-
 ## Repository structure (verified)
 
 ```text
