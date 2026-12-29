@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460" role="img" aria-labelledby="title desc">
+<title id="title">AI Engineering Collection — Muhammad Farhan</title><desc id="desc">Editorial dark graphite hero with vivid lime accents, a modular project grid and collection metrics.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090D12"/><stop offset=".6" stop-color="#121B22"/><stop offset="1" stop-color="#17252A"/></linearGradient>
+ <linearGradient id="lime" x2="1" y2="0"><stop stop-color="#B7F34A"/><stop offset="1" stop-color="#43D9B0"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#A3B3B7" stroke-opacity=".09"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1440" height="460" rx="28" fill="url(#bg)"/><rect width="1440" height="460" rx="28" fill="url(#grid)"/>
+<circle cx="1120" cy="210" r="220" fill="#9BEF49" opacity=".08" filter="url(#shadow)"/>
+<path d="M0 24H1440" stroke="url(#lime)" stroke-width="5"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="72" y="78" fill="#B7F34A" font-size="14" font-weight="700" letter-spacing="5">FARHAN / AI ENGINEERING LAB</text>
+ <text x="68" y="170" fill="#F4F7F3" font-size="66" font-weight="800">AI Engineering</text>
+ <text x="68" y="242" fill="#F4F7F3" font-size="66" font-weight="800">Collection<tspan fill="#B7F34A">.</tspan></text>
+ <text x="73" y="292" fill="#C2D0CC" font-size="22">Practical software, applied AI and workflow automation.</text>
+ <text x="73" y="326" fill="#82938F" font-size="16">A documented collection of experiments, builds and reusable designs.</text>
+ <g transform="translate(73 365)">
+  <rect width="155" height="56" rx="8" fill="#172A2B" stroke="#B7F34A" stroke-opacity=".65"/><text x="16" y="28" fill="#B7F34A" font-size="24" font-weight="800">17</text><text x="52" y="27" fill="#F4F7F3" font-size="13" font-weight="700">PROJECTS</text><text x="16" y="45" fill="#93A69E" font-size="10">DOCUMENTED BUILDS</text>
+  <rect x="168" width="165" height="56" rx="8" fill="#172A2B" stroke="#43D9B0" stroke-opacity=".65"/><text x="184" y="28" fill="#43D9B0" font-size="24" font-weight="800">17</text><text x="220" y="27" fill="#F4F7F3" font-size="13" font-weight="700">WORKFLOWS</text><text x="184" y="45" fill="#93A69E" font-size="10">N8N EXPORTS</text>
+  <rect x="346" width="172" height="56" rx="8" fill="#172A2B" stroke="#7CA6FF" stroke-opacity=".65"/><text x="362" y="28" fill="#9BB9FF" font-size="24" font-weight="800">05</text><text x="398" y="27" fill="#F4F7F3" font-size="13" font-weight="700">PUBLIC REPOS</text><text x="362" y="45" fill="#93A69E" font-size="10">INDEPENDENT BUILDS</text>
+ </g>
+ <text x="1368" y="420" text-anchor="end" fill="#B7F34A" font-size="12" font-weight="700" letter-spacing="3">DESIGN  /  BUILD  /  TEST</text>
+</g>
+<g transform="translate(1030 100)" stroke="#B7F34A" stroke-width="2" fill="none">
+ <path d="M0 70L170 0L310 88L250 245L80 280L0 70Z" opacity=".6"/>
+ <path d="M0 70L150 155L310 88M150 155L80 280M150 155L250 245M170 0L150 155M170 0L250 245" opacity=".8"/>
+ <rect x="42" y="92" width="110" height="90" rx="8" fill="#1B2C2B" stroke="#43D9B0" transform="skewY(-12)"/>
+ <rect x="178" y="34" width="105" height="75" rx="8" fill="#202D37" stroke="#7CA6FF" transform="skewY(12)"/>
+ <rect x="178" y="180" width="115" height="76" rx="8" fill="#1B2C2B" stroke="#B7F34A" transform="skewY(-10)"/>
+ <circle cx="0" cy="70" r="7" fill="#B7F34A"/><circle cx="170" cy="0" r="7" fill="#43D9B0"/><circle cx="310" cy="88" r="7" fill="#7CA6FF"/><circle cx="250" cy="245" r="7" fill="#B7F34A"/><circle cx="80" cy="280" r="7" fill="#43D9B0"/>
+</g></svg>
