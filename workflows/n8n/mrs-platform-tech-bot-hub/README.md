@@ -12,28 +12,6 @@
 
 A sanitized 18-node n8n workflow baseline for MRS website/LMS monitoring, lead tracking, Telegram notifications, callback routing and page snapshots.
 
-## Screenshots
-
-The images below are separate links so each can be opened at its original resolution.
-
-**Workflow canvas**
-
-<p align="center">
-  <a href="./screenshots/workflow-overview-001.webp"><img src="./screenshots/workflow-overview-001.webp" alt="Workflow canvas overview" width="100%"></a>
-</p>
-
-**Callback routing**
-
-<p align="center">
-  <a href="./screenshots/callback-execution-002.webp"><img src="./screenshots/callback-execution-002.webp" alt="Callback routing view" width="100%"></a>
-</p>
-
-**Telegram response example**
-
-<p align="center">
-  <a href="./screenshots/telegram-response-003.webp"><img src="./screenshots/telegram-response-003.webp" alt="Telegram response example" width="100%"></a>
-</p>
-
 ## Architecture
 
 <p align="center">
@@ -83,7 +61,6 @@ The public package contains the selected original 18-node baseline. An incomplet
 - `workflow.json` — reviewed 18-node export.
 - `README.md` — project overview and usage notes.
 - `docs/setup.md` — configuration and safety checklist.
-- `screenshots/` — workflow and response reference images.
 - `workflow-architecture.svg` — static architecture overview.
 
 ## Validation
