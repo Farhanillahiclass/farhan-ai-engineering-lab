@@ -1,46 +1,149 @@
-# Project Portfolio
+# Projects
 
-## Technology cards for all projects
+17 complete projects. Every project has its own folder containing its main README, source files, assets, tests, license (where provided), and a downloadable ZIP.
 
-Browse the [17-project technology and visual card index](./TECHNOLOGY-CARDS.md), including project-specific language and framework logos.
-
-
-<p align="center"><strong>AI · Machine Learning · Python Engineering · Data Science · Scientific Computing · Automation</strong></p>
-
-A curated catalogue of 17 independent project bundles. Each card links to its case study and a separate ZIP download. Open one project at a time; you do not need to download the full portfolio repository.
-
-> **How to use:** open a case study → review requirements and limitations → download its ZIP → follow the project-specific setup guide. Do not assume every project has the same dependencies or launch command.
-
-## Independent project catalogue
-
-<table>
-<tr><td width="50%" valign="top"><h3>AI Sales Outreach Agent — Make.com</h3><a href="./assets/covers/AI-Sales-Outreach-Agent-Make.svg"><img src="./assets/covers/AI-Sales-Outreach-Agent-Make.svg" alt="AI Sales Outreach Agent — Make.com project visual" width="100%"></a><p>Lead research and human-reviewed outreach automation</p><p><a href="./case-studies/ai-sales-outreach-make/README.md">Case study</a> · <a href="./source/AI-Sales-Outreach-Agent-Make/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/AI-Sales-Outreach-Agent-Make.zip">Download ZIP</a></p><sub>Automation</sub></td><td width="50%" valign="top"><h3>Bacterial Growth &amp; Diffusion Simulator</h3><a href="./assets/covers/bacterial-growth-diffusion-simulator.svg"><img src="./assets/covers/bacterial-growth-diffusion-simulator.svg" alt="Bacterial Growth &amp; Diffusion Simulator project visual" width="100%"></a><p>Scientific computing and mathematical modelling</p><p><a href="./case-studies/bacterial-growth-diffusion-simulator/README.md">Case study</a> · <a href="./source/bacterial-growth-diffusion-simulator/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/bacterial-growth-diffusion-simulator.zip">Download ZIP</a></p><sub>Scientific Computing</sub></td></tr>
-<tr><td width="50%" valign="top"><h3>WhatsApp Automation MVP</h3><a href="./assets/covers/chatbot.svg"><img src="./assets/covers/chatbot.svg" alt="WhatsApp Automation MVP project visual" width="100%"></a><p>Flask webhook and dashboard automation</p><p><a href="./case-studies/whatsapp-automation-mvp/README.md">Case study</a> · <a href="./source/chatbot/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/chatbot.zip">Download ZIP</a></p><sub>Automation</sub></td><td width="50%" valign="top"><h3>Education Opportunities Alert Bot</h3><a href="./assets/covers/edu-opportunities-alert-bot.svg"><img src="./assets/covers/edu-opportunities-alert-bot.svg" alt="Education Opportunities Alert Bot project visual" width="100%"></a><p>Opportunity aggregation and alert workflow</p><p><a href="./case-studies/edu-opportunities-alert-bot/README.md">Case study</a> · <a href="./source/edu-opportunities-alert-bot/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/edu-opportunities-alert-bot.zip">Download ZIP</a></p><sub>Automation</sub></td></tr>
-<tr><td width="50%" valign="top"><h3>Exoplanet Detection — Deep Learning</h3><a href="./assets/covers/Exoplanet-Detection-DeepLearning.svg"><img src="./assets/covers/Exoplanet-Detection-DeepLearning.svg" alt="Exoplanet Detection — Deep Learning project visual" width="100%"></a><p>Astronomical signal classification and deep-learning notebooks</p><p><a href="./case-studies/exoplanet-detection-deep-learning/README.md">Case study</a> · <a href="./source/Exoplanet-Detection-DeepLearning/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Exoplanet-Detection-DeepLearning.zip">Download ZIP</a></p><sub>Deep Learning</sub></td><td width="50%" valign="top"><h3>Galaxy Classification — SDSS</h3><a href="./assets/covers/Galaxy-Classification-SDSS-ML.svg"><img src="./assets/covers/Galaxy-Classification-SDSS-ML.svg" alt="Galaxy Classification — SDSS project visual" width="100%"></a><p>Astronomical image/data classification</p><p><a href="./case-studies/galaxy-classification-sdss/README.md">Case study</a> · <a href="./source/Galaxy-Classification-SDSS-ML/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Galaxy-Classification-SDSS-ML.zip">Download ZIP</a></p><sub>Machine Learning</sub></td></tr>
-<tr><td width="50%" valign="top"><h3>Iris Classification — KNN Pipeline</h3><a href="./assets/covers/Iris-Classification-using-KNN-Pipeline.svg"><img src="./assets/covers/Iris-Classification-using-KNN-Pipeline.svg" alt="Iris Classification — KNN Pipeline project visual" width="100%"></a><p>Supervised learning pipeline and evaluation</p><p><a href="./case-studies/iris-knn-pipeline/README.md">Case study</a> · <a href="./source/Iris-Classification-using-KNN-Pipeline/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Iris-Classification-using-KNN-Pipeline.zip">Download ZIP</a></p><sub>Machine Learning</sub></td><td width="50%" valign="top"><h3>Loan Approval — Logistic Regression</h3><a href="./assets/covers/loan-approval-logistic-regression.svg"><img src="./assets/covers/loan-approval-logistic-regression.svg" alt="Loan Approval — Logistic Regression project visual" width="100%"></a><p>Applied classification case study</p><p><a href="./case-studies/loan-approval-logistic-regression/README.md">Case study</a> · <a href="./source/loan-approval-logistic-regression/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/loan-approval-logistic-regression.zip">Download ZIP</a></p><sub>Machine Learning</sub></td></tr>
-<tr><td width="50%" valign="top"><h3>Phishing URL Detector</h3><a href="./assets/covers/phishing-url-detector.svg"><img src="./assets/covers/phishing-url-detector.svg" alt="Phishing URL Detector project visual" width="100%"></a><p>URL feature engineering and ML-based classification</p><p><a href="./case-studies/phishing-url-detector/README.md">Case study</a> · <a href="./source/phishing-url-detector/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/phishing-url-detector.zip">Download ZIP</a></p><sub>Cybersecurity · ML</sub></td><td width="50%" valign="top"><h3>Python Programming</h3><a href="./assets/covers/python_programming.svg"><img src="./assets/covers/python_programming.svg" alt="Python Programming project visual" width="100%"></a><p>Python learning notebooks and programming practice</p><p><a href="./case-studies/python-programming/README.md">Case study</a> · <a href="./source/python_programming/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/python_programming.zip">Download ZIP</a></p><sub>Python</sub></td></tr>
-<tr><td width="50%" valign="top"><h3>Python Core &amp; Advanced Handbook</h3><a href="./assets/covers/Python-Core-and-Advanced-Handbook.svg"><img src="./assets/covers/Python-Core-and-Advanced-Handbook.svg" alt="Python Core &amp; Advanced Handbook project visual" width="100%"></a><p>Chapter-based Python learning resource</p><p><a href="./case-studies/python-core-advanced-handbook/README.md">Case study</a> · <a href="./source/Python-Core-and-Advanced-Handbook/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/Python-Core-and-Advanced-Handbook.zip">Download ZIP</a></p><sub>Python</sub></td><td width="50%" valign="top"><h3>Quantum Star Simulation</h3><a href="./assets/covers/quantum_star_simulation.svg"><img src="./assets/covers/quantum_star_simulation.svg" alt="Quantum Star Simulation project visual" width="100%"></a><p>Qiskit educational simulation and visual output</p><p><a href="./case-studies/quantum-star-simulation/README.md">Case study</a> · <a href="./source/quantum_star_simulation/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/quantum_star_simulation.zip">Download ZIP</a></p><sub>Scientific Computing</sub></td></tr>
-<tr><td width="50%" valign="top"><h3>PyGuide AI</h3><a href="./assets/covers/simple_ai_chatbot.svg"><img src="./assets/covers/simple_ai_chatbot.svg" alt="PyGuide AI project visual" width="100%"></a><p>Knowledge-base Python learning assistant</p><p><a href="./case-studies/pyguide-ai/README.md">Case study</a> · <a href="./source/simple_ai_chatbot/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/simple_ai_chatbot.zip">Download ZIP</a></p><sub>AI Assistant</sub></td><td width="50%" valign="top"><h3>Smart Vision Assistant Pro</h3><a href="./assets/covers/smart-vision-assistant-pro.svg"><img src="./assets/covers/smart-vision-assistant-pro.svg" alt="Smart Vision Assistant Pro project visual" width="100%"></a><p>OCR and computer-vision notebook project</p><p><a href="./case-studies/smart-vision-assistant-pro/README.md">Case study</a> · <a href="./source/smart-vision-assistant-pro/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/smart-vision-assistant-pro.zip">Download ZIP</a></p><sub>Computer Vision</sub></td></tr>
-<tr><td width="50%" valign="top"><h3>Student Performance EDA</h3><a href="./assets/covers/student-performance-eda-feature-engineering.svg"><img src="./assets/covers/student-performance-eda-feature-engineering.svg" alt="Student Performance EDA project visual" width="100%"></a><p>Exploratory analysis and feature engineering</p><p><a href="./case-studies/student-performance-eda/README.md">Case study</a> · <a href="./source/student-performance-eda-feature-engineering/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/student-performance-eda-feature-engineering.zip">Download ZIP</a></p><sub>Data Science</sub></td><td width="50%" valign="top"><h3>TaskFlow CLI</h3><a href="./assets/covers/taskflow-cli.svg"><img src="./assets/covers/taskflow-cli.svg" alt="TaskFlow CLI project visual" width="100%"></a><p>Modular Python task manager with JSON persistence</p><p><a href="./case-studies/taskflow-cli/README.md">Case study</a> · <a href="./source/taskflow-cli/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/taskflow-cli.zip">Download ZIP</a></p><sub>Python · CLI</sub></td></tr>
-<tr><td colspan="2" width="100%" valign="top"><h3>Tech Stack Recommender</h3><a href="./assets/covers/tech-stack-recommender.svg"><img src="./assets/covers/tech-stack-recommender.svg" alt="Tech Stack Recommender project visual" width="100%"></a><p>TF-IDF and cosine-similarity recommendations</p><p><a href="./case-studies/tech-stack-recommender/README.md">Case study</a> · <a href="./source/tech-stack-recommender/POLICIES.md">Policies</a> · <a href="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-portfolio/main/downloads/projects/tech-stack-recommender.zip">Download ZIP</a></p><sub>Machine Learning</sub></td></tr>
-</table>
-
-## Showcase-only independent repositories
-
-These projects remain in their original repositories. The cards below are portfolio visuals and links only; their source code and Git history are not copied into this repository.
+Open a card to see the complete project folder. No separate case-study or source-code folder is needed.
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>ILLI AI</h3><img src="./assets/covers/illi-ai.svg" alt="ILLI AI showcase visual" width="100%"><p>Offline-first AI assistant · original repository remains canonical.</p><p><a href="https://github.com/Farhanillahiclass/illi-ai-assistant">Original repository</a> · <a href="https://pypi.org/project/illi-ai-professional/">PyPI package</a> · <a href="https://youtu.be/vnCPb6D8FA0">Watch demo</a> · <a href="./case-studies/illi-ai/README.md">Case study</a></p></td>
-<td width="50%" valign="top"><h3>Gyrus AI Agent</h3><img src="./assets/covers/gyrus-ai-agent.svg" alt="Gyrus AI Agent showcase visual" width="100%"><p>Independent AI agent project · source remains in its original repository.</p><p><a href="https://github.com/Farhanillahiclass/gyrus-ai-agent">Original repository</a> · <a href="https://youtu.be/VoCrIiGrgeU">Watch demo</a> · <a href="./case-studies/gyrus-ai-agent/README.md">Case study</a></p></td>
+<td width="50%" valign="top">
+<a href="./ai-sales-outreach-agent/"><img src="./ai-sales-outreach-agent/card.svg" alt="AI Sales Outreach Agent project card" width="100%"></a>
+<p><strong>🤖 AI Sales Outreach Agent</strong></p>
+<p>Lead research and human-reviewed outreach automation</p>
+<p><sub>AI Automation</sub></p>
+<p><a href="./ai-sales-outreach-agent/">Open project</a> · <a href="./ai-sales-outreach-agent/ai-sales-outreach-agent.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./bacterial-growth-diffusion-simulator/"><img src="./bacterial-growth-diffusion-simulator/card.svg" alt="Bacterial Growth & Diffusion Simulator project card" width="100%"></a>
+<p><strong>🧫 Bacterial Growth & Diffusion Simulator</strong></p>
+<p>Scientific computing and mathematical modelling</p>
+<p><sub>Scientific Computing</sub></p>
+<p><a href="./bacterial-growth-diffusion-simulator/">Open project</a> · <a href="./bacterial-growth-diffusion-simulator/bacterial-growth-diffusion-simulator.zip">Download ZIP</a></p>
+</td>
 </tr>
-<tr><td colspan="2"><h3>NOORIX-AI — Contribution &amp; Collaboration</h3><img src="./assets/covers/noorix-ai.svg" alt="NOORIX-AI contribution visual" width="100%"><p>Contribution record only. This portfolio does not claim sole ownership or copy the project source.</p><p><a href="https://github.com/Farhanillahiclass/NOORIX-AI">Original repository</a> · <a href="./case-studies/noorix-ai/README.md">Contribution record</a></p></td></tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./whatsapp-automation-mvp/"><img src="./whatsapp-automation-mvp/card.svg" alt="WhatsApp Automation MVP project card" width="100%"></a>
+<p><strong>💬 WhatsApp Automation MVP</strong></p>
+<p>Flask webhook and messaging dashboard</p>
+<p><sub>Automation</sub></p>
+<p><a href="./whatsapp-automation-mvp/">Open project</a> · <a href="./whatsapp-automation-mvp/whatsapp-automation-mvp.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./education-opportunities-alert-bot/"><img src="./education-opportunities-alert-bot/card.svg" alt="Education Opportunities Alert Bot project card" width="100%"></a>
+<p><strong>🎓 Education Opportunities Alert Bot</strong></p>
+<p>Education opportunity discovery and alerts</p>
+<p><sub>Automation</sub></p>
+<p><a href="./education-opportunities-alert-bot/">Open project</a> · <a href="./education-opportunities-alert-bot/education-opportunities-alert-bot.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./exoplanet-detection/"><img src="./exoplanet-detection/card.svg" alt="Exoplanet Detection project card" width="100%"></a>
+<p><strong>🪐 Exoplanet Detection</strong></p>
+<p>Deep-learning analysis of astronomical observations</p>
+<p><sub>Deep Learning</sub></p>
+<p><a href="./exoplanet-detection/">Open project</a> · <a href="./exoplanet-detection/exoplanet-detection.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./galaxy-classification/"><img src="./galaxy-classification/card.svg" alt="Galaxy Classification — SDSS project card" width="100%"></a>
+<p><strong>🌌 Galaxy Classification — SDSS</strong></p>
+<p>Astronomical data classification</p>
+<p><sub>Machine Learning</sub></p>
+<p><a href="./galaxy-classification/">Open project</a> · <a href="./galaxy-classification/galaxy-classification.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./iris-knn-classifier/"><img src="./iris-knn-classifier/card.svg" alt="Iris Classification — KNN project card" width="100%"></a>
+<p><strong>🌸 Iris Classification — KNN</strong></p>
+<p>Supervised learning and evaluation</p>
+<p><sub>Machine Learning</sub></p>
+<p><a href="./iris-knn-classifier/">Open project</a> · <a href="./iris-knn-classifier/iris-knn-classifier.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./loan-approval-classifier/"><img src="./loan-approval-classifier/card.svg" alt="Loan Approval Classifier project card" width="100%"></a>
+<p><strong>📊 Loan Approval Classifier</strong></p>
+<p>Logistic regression and data analysis</p>
+<p><sub>Data Science</sub></p>
+<p><a href="./loan-approval-classifier/">Open project</a> · <a href="./loan-approval-classifier/loan-approval-classifier.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./phishing-url-detector/"><img src="./phishing-url-detector/card.svg" alt="Phishing URL Detector project card" width="100%"></a>
+<p><strong>🛡️ Phishing URL Detector</strong></p>
+<p>URL features and security-focused ML</p>
+<p><sub>Cybersecurity</sub></p>
+<p><a href="./phishing-url-detector/">Open project</a> · <a href="./phishing-url-detector/phishing-url-detector.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./python-programming/"><img src="./python-programming/card.svg" alt="Python Programming project card" width="100%"></a>
+<p><strong>🐍 Python Programming</strong></p>
+<p>Learning notebooks and practical coding</p>
+<p><sub>Python</sub></p>
+<p><a href="./python-programming/">Open project</a> · <a href="./python-programming/python-programming.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./python-core-handbook/"><img src="./python-core-handbook/card.svg" alt="Python Core & Advanced Handbook project card" width="100%"></a>
+<p><strong>📘 Python Core & Advanced Handbook</strong></p>
+<p>Structured Python learning resource</p>
+<p><sub>Python</sub></p>
+<p><a href="./python-core-handbook/">Open project</a> · <a href="./python-core-handbook/python-core-handbook.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./quantum-star-simulation/"><img src="./quantum-star-simulation/card.svg" alt="Quantum Star Simulation project card" width="100%"></a>
+<p><strong>⚛️ Quantum Star Simulation</strong></p>
+<p>Qiskit and scientific visualisation</p>
+<p><sub>Quantum Computing</sub></p>
+<p><a href="./quantum-star-simulation/">Open project</a> · <a href="./quantum-star-simulation/quantum-star-simulation.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./pyguide-ai/"><img src="./pyguide-ai/card.svg" alt="PyGuide AI project card" width="100%"></a>
+<p><strong>🧠 PyGuide AI</strong></p>
+<p>Knowledge-based Python learning assistant</p>
+<p><sub>AI Assistant</sub></p>
+<p><a href="./pyguide-ai/">Open project</a> · <a href="./pyguide-ai/pyguide-ai.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./smart-vision-assistant/"><img src="./smart-vision-assistant/card.svg" alt="Smart Vision Assistant Pro project card" width="100%"></a>
+<p><strong>👁️ Smart Vision Assistant Pro</strong></p>
+<p>OCR and computer-vision tools</p>
+<p><sub>Computer Vision</sub></p>
+<p><a href="./smart-vision-assistant/">Open project</a> · <a href="./smart-vision-assistant/smart-vision-assistant.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./student-performance-analysis/"><img src="./student-performance-analysis/card.svg" alt="Student Performance Analysis project card" width="100%"></a>
+<p><strong>📈 Student Performance Analysis</strong></p>
+<p>Exploratory analysis and feature engineering</p>
+<p><sub>Data Science</sub></p>
+<p><a href="./student-performance-analysis/">Open project</a> · <a href="./student-performance-analysis/student-performance-analysis.zip">Download ZIP</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="./taskflow-cli/"><img src="./taskflow-cli/card.svg" alt="TaskFlow CLI project card" width="100%"></a>
+<p><strong>🧩 TaskFlow CLI</strong></p>
+<p>Modular command-line task manager</p>
+<p><sub>Python · CLI</sub></p>
+<p><a href="./taskflow-cli/">Open project</a> · <a href="./taskflow-cli/taskflow-cli.zip">Download ZIP</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./tech-stack-recommender/"><img src="./tech-stack-recommender/card.svg" alt="Tech Stack Recommender project card" width="100%"></a>
+<p><strong>🧭 Tech Stack Recommender</strong></p>
+<p>Technology matching with text similarity</p>
+<p><sub>Machine Learning</sub></p>
+<p><a href="./tech-stack-recommender/">Open project</a> · <a href="./tech-stack-recommender/tech-stack-recommender.zip">Download ZIP</a></p>
+</td><td></td>
+</tr>
 </table>
-
-## Project structure
-
-See [STRUCTURE.md](./STRUCTURE.md) for the folder map, source-of-truth rules and safe navigation guidance.
 
 ---
 
-[Back to main portfolio](../README.md) · [Browse n8n workflows](../automation/n8n/projects/README.md) · [Browse all project ZIPs](../downloads/projects/README.md)
+[Back to AI Engineering Lab](../README.md) · [Browse n8n workflows](../workflows/README.md)
