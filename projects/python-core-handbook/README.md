@@ -100,7 +100,7 @@ The modular chapter folders are the canonical textbook structure; no loose legac
 
 **Notebook:** [Data-structure introduction](PYTHON_TEXTBOOK/Chapter_07_Data_Structures/Data_Structure_Introduction.ipynb)
 
-**Interactive visualizers:** [Graph explorer](Python_101_Crash_Course_Codanic/python_course_screenshort/graph_data_structure_visualizer.html) · [Trie visualizer](Python_101_Crash_Course_Codanic/python_course_screenshort/trie_data_structure.html)
+**Interactive visualizers:** The earlier graph and trie visualizer links are not included in the current repository tree. Use the chapter diagrams and examples in Chapter 7 instead.
 
 #### Chapter 8 - Data Libraries
 
@@ -156,9 +156,9 @@ The original learning material is organized in folders such as `Python_101_Crash
 ## Author
 
 **Muhammad Farhan**  
-AI & Machine Learning Student | Co-Founder at MRS
+AI/ML Student · n8n Workflow Automation Engineer · MRS Researcher
 
-Muhammad Farhan is an AI & Machine Learning student, Python & Data Science enthusiast, and Co-Founder at MRS. Based in Lahore, Pakistan, he specializes in practical automation, deep learning systems, and clean programming architectures.
+Muhammad Farhan is an AI/ML student and MRS Researcher focused on Python, applied AI and workflow automation. Based in Lahore, Pakistan, he specializes in practical automation, deep learning systems, and clean programming architectures.
 
 - GitHub: [Farhanillahiclass](https://github.com/Farhanillahiclass)
 - LinkedIn: [Muhammad Farhan](https://www.linkedin.com/in/muhammadfarhanmrs/)
