@@ -9,7 +9,7 @@ This collection contains 17 documented software, AI, Python-learning and scienti
 
 ## Execution entry points and test metadata
 
-The following table summarizes the entry point or notebook declared by each project runner manifest. A manifest test flag indicates whether a test command is declared in that metadata; it is not a test result. Some notebook projects do not define automated tests.
+The following table summarizes the entry point or notebook declared by each project runner manifest. The manifest's `tests` field is metadata only: `true` means the project declares test support, not that tests were run or passed. `false` means no test support is declared there; it does not prove that no manual checks exist. Some notebook projects do not define automated tests.
 
 | Project | Declared entry point / notebook | Test flag in manifest |
 |---|---|---|
@@ -21,7 +21,7 @@ The following table summarizes the entry point or notebook declared by each proj
 | Iris KNN Classifier | iris-classification-knn-pipeline-ipynb (1).ipynb | Not declared |
 | Loan Approval Classifier | Loan_Approval_Screening_LogisticRegression.ipynb | Not declared |
 | Phishing URL Detector | src/app.py | Declared |
-| PyGuide AI | app.py (Streamlit) and main.py (CLI), as documented in its README | Not declared |
+| PyGuide AI | README documents `app.py` (Streamlit) and `main.py` (CLI); runner manifest describes a simple chatbot and does not name an entry file | Not declared |
 | Python Core Handbook | PYTHON_TEXTBOOK/ | Not declared |
 | Python Programming | Basic.ipynb | Not declared |
 | Quantum Star Simulation | notebooks/01_quantum_simulation.ipynb | Not declared |
@@ -29,7 +29,7 @@ The following table summarizes the entry point or notebook declared by each proj
 | Student Performance Analysis | notebook/project1_student_pass_fail.ipynb | Not declared |
 | TaskFlow CLI | run.py | Declared |
 | Tech Stack Recommender | src/tech_stack_recommender/cli.py | Declared |
-| WhatsApp Automation MVP | README documents run.py; runner manifest does not declare an entry point | Not declared |
+| WhatsApp Automation MVP | README documents `run.py` and `streamlit_app.py`; runner manifest describes a chatbot and does not name an entry file | Not declared |
 
 
 ---
