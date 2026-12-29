@@ -79,6 +79,28 @@ Review the workflow before using it. This package does not include
 private credentials or guarantee successful execution.
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 71, including 5 sticky notes |
+| Activation state | Inactive (`active: false`) |
+| Triggers | Four scheduled lanes plus manual run paths and a Gmail reply trigger |
+| Main services represented | Apollo HTTP API, Google Sheets, Claude/Anthropic, Gmail |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Four workflow lanes
+
+1. **Discover leads:** scheduled/manual trigger → Apollo people search and enrichment → normalize and deduplicate → read/write lead rows in Google Sheets.
+2. **Research and draft:** read service catalogue and new leads → fetch company website → build research prompt → Claude chain with structured output → save research and draft → log draft and notify owner review queue.
+3. **Approved outreach:** read approved leads → validate drafted state and email availability → Gmail send → update lead status and outreach log. LinkedIn items are marked for manual handling rather than silently sent.
+4. **Replies and follow-ups:** Gmail trigger identifies incoming replies → match sender to a lead → Claude classifies the reply → update lead and log response; a scheduled lane selects due follow-ups and sends Gmail follow-up messages.
+
+### Configuration and safety review
+
+Reconnect Apollo, Google Sheets, Anthropic and Gmail credentials. Review spreadsheet IDs, sender identity, schedules, lead filters, follow-up intervals and email templates. Add/verify consent, lawful-basis, suppression-list, unsubscribe and rate-limit controls before any real outreach. Test duplicate leads, missing email, unknown sender, positive/negative replies, Gmail failure and follow-up eligibility with synthetic records. The JSON is inactive; live execution is not established by static review.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Sheets-27364b?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Anthropic-Claude-27364b?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Gmail-27364b?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
