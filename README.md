@@ -29,7 +29,7 @@ This repository brings together project snapshots and technical documentation in
 |---|---|---|
 | **17 software and AI projects** | Python applications, ML experiments, computer vision, data analysis, scientific computing, and learning resources. | [Browse projects](./projects/README.md) |
 | **17 n8n workflow exports** | Business automation, lead operations, research, publishing, messaging, and monitoring workflows. | [Browse workflows](./workflows/README.md) |
-| **6 independent repositories** | Larger or separately maintained projects that retain their own repositories and histories. | [See independent projects](#independent-projects) |
+| **5 independent public repositories** | Larger or separately maintained public projects that retain their own repositories and histories. | [See independent projects](#independent-projects) |
 
 ## Start here
 
@@ -97,13 +97,12 @@ Never commit credentials, API keys, private tokens, personal data, or production
 
 ## Independent projects
 
-The following projects are maintained separately. Their original repositories and histories remain the source of truth; they are linked here rather than copied into this collection.
+The following public projects are maintained separately. Their original repositories and histories remain the source of truth; they are linked here rather than copied into this collection. Private repositories are intentionally not listed here.
 
 | Project | Repository | Focus |
 |---|---|---|
 | **ILLI AI** | [illi-ai-assistant](https://github.com/Farhanillahiclass/illi-ai-assistant) | Local-first assistant, productivity tools, Flask dashboard, and optional vision support. [PyPI package](https://pypi.org/project/illi-ai-professional/) |
 | **GYRUS AI Agent** | [gyrus-ai-agent](https://github.com/Farhanillahiclass/gyrus-ai-agent) | Desktop assistant with voice/text interaction, tool routing, and productivity workflows. |
-| **NOORIX AI** | [NOORIX-AI](https://github.com/Farhanillahiclass/NOORIX-AI) | Offline-first accessibility research prototype using computer vision, OCR, and local speech components. |
 | **Agentic AI Journey** | [agentic-ai-journey](https://github.com/Farhanillahiclass/agentic-ai-journey) | Separate learning, study-notes, assignment, and course-progress repository. |
 | **CIVID Dataset** | [CIVID-Civilian-Impact-Verified-Incident-Dataset](https://github.com/Farhanillahiclass/CIVID-Civilian-Impact-Verified-Incident-Dataset) | Research dataset with source provenance, uncertainty handling, and data-licensing notes. |
 | **FlowForge AI** | [FlowForge-AI](https://github.com/Farhanillahiclass/FlowForge-AI) | Modular n8n orchestration system with reusable business workflows, a workflow gallery, and deployment/validation documentation. |
