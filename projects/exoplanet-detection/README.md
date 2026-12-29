@@ -103,12 +103,9 @@ jupyter notebook exoplanet_detection.ipynb
 
 ```
 
-📈 Results
-* Evaluation Accuracy: ~99.12%
+## Reported notebook result
 
-* Loss Function: Binary Cross-Entropy
-
-* Optimizer: Adam
+The notebook documentation reports an evaluation accuracy of approximately 99.12%, with binary cross-entropy loss and Adam optimization. This is a reported experiment result, not an independently reproduced benchmark. Re-run the notebook with the specified dataset split and inspect class balance, preprocessing, leakage controls and evaluation code before relying on the figure.
 
   
 👤 Author
