@@ -1,10 +1,10 @@
-<p align="center"><a href="./iris-knn-classifier.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download Iris KNN Classifier project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+<p align="center"><a href="./iris-knn-classifier.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-2563EB?style=for-the-badge" alt="Download Iris KNN Classifier project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
 
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="Iris Flower Classification using KNN Pipeline isometric project banner" width="100%"></p>
 
 # 🌸 Iris Flower Classification using KNN Pipeline
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
@@ -131,7 +131,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## Technology stack
 
-<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-25364a?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+<img src="https://img.shields.io/badge/Python-EC4899?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/scikit-learn-EC4899?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/pandas-EC4899?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-EC4899?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-EC4899?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-EC4899?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-EC4899?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
 
 
 ## Repository structure (verified)
@@ -144,17 +144,10 @@ Iris-Classification-using-KNN-Pipeline/
 ```
 
 
-## ⭐ Support this project
+## ⭐ Support & connect
 
-[Star this repository](https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline/stargazers) · [Share this project](https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline) · [Report an issue](https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline/issues)
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-## 👋 Follow & connect
-
-- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
-- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
-- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-
+- [GitHub profile](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
-- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
