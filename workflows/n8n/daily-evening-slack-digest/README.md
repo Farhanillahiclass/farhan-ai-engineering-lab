@@ -50,6 +50,26 @@ Static review is not runtime certification.
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 6 |
+| Activation state | Inactive (`active: false`) |
+| Trigger | Daily 6 PM schedule |
+| External services represented | SerpAPI search endpoints and Slack |
+| Processing | Two HTTP search branches → merge → code-based digest formatting → Slack post |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+At the configured daily time, two HTTP requests retrieve job-search and AI-news results from SerpAPI. A Merge node combines the branches, a Code node formats the digest, and the Slack node posts the resulting message.
+
+### Configuration and safety review
+
+Set the intended time zone and schedule, configure the SerpAPI key and Slack connection, and replace the target workspace/channel. Review query terms, result limits, API quotas, empty-result behaviour, message length and duplicate posting. Test with mock or low-volume search responses before enabling the schedule. The workflow is a search-and-digest example; it does not verify job listings or news claims independently.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Slack-27364b?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/SerpAPI-27364b?style=for-the-badge&logo=serpapi&logoColor=white" alt="SerpAPI"></a>
