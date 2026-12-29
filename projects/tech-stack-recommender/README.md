@@ -189,6 +189,25 @@ tech-stack-recommender/
 ```
 
 
+
+## Algorithm details and interpretation
+
+The recommender is a content-based matching engine. It tokenizes user-entered skills and role skill tags, constructs a shared vocabulary, applies TF-IDF weighting, computes cosine similarity and sorts roles by similarity. The documented implementation writes these calculations in Python's standard library rather than depending on a machine-learning package.
+
+| Stage | Input | Output |
+|---|---|---|
+| Load | data/raw_skills.csv | Role names and skill tags |
+| Tokenize | User skills and role skills | Normalized token sets |
+| Vectorize | Shared vocabulary | TF-IDF vectors |
+| Compare | User vector and role vectors | Cosine similarity scores |
+| Rank | Similarity scores | Top-N career/technology suggestions |
+
+The CLI, importable Python API and examples/demo.py provide three ways to use the engine. The README documents unittest coverage for zero/orthogonal/identical vectors, dataset loading, ranking, tokenization and minimum-skill validation.
+
+### Limitations
+
+Recommendations depend on the coverage, freshness and wording of the role-to-skill CSV. Synonyms, spelling variations and missing skills can lower scores. A match percentage is a mathematical similarity score, not a probability of getting a job, an assessment of personal ability or a guarantee that a technology stack is suitable. Review the source dataset and treat results as exploratory guidance.
+
 ## Support and contact
 
 
