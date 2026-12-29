@@ -80,7 +80,7 @@ Exoplanet-Detection-DeepLearning/
 └── README.md
 ```
 
-The Kepler CSV datasets are downloaded separately and are not committed to this repository.
+The Kepler CSV datasets are not committed to this repository. Download the required files separately and place them in the data location expected by the notebook or adjust the notebook paths. The published folder listing does not currently contain a tracked data/ directory, so create it locally if you follow the suggested layout.
 
 
 # 🛠️ Installation & Usage
