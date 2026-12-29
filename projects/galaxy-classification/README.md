@@ -84,6 +84,19 @@ Galaxy-Classification-SDSS-ML/
 No license file is currently included. Until a license is added, the project has no explicit open-source reuse or redistribution grant.
 
 
+
+## Model scope and interpretation
+
+The notebook describes a three-class classification task using SDSS DR16 photometric bands (u, g, r, i, z) and redshift to distinguish galaxies, stars and quasars (QSO). The documented estimator is a Random Forest classifier, with feature-importance and classification diagnostics used to interpret results.
+
+### Data and reproducibility
+
+The notebook is the main implementation artifact. The README lists the input features and reports 99.19% accuracy, but the result should be treated as a notebook-reported experiment until the exact data version, preprocessing, split strategy and evaluation cells are rerun. The dataset is not described as bundled with this collection entry, so verify how the notebook obtains its data before reproducing it.
+
+### Limitations
+
+This is an educational classification experiment, not a validated astronomical catalogue pipeline. Class balance, survey selection effects, measurement uncertainty and dataset leakage can affect reported metrics. No explicit open-source licence is included in this project directory; review reuse rights before redistributing project materials.
+
 ## Support and contact
 
 
