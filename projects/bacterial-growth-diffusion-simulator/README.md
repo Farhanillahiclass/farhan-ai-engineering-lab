@@ -199,6 +199,24 @@ bacterial-growth-diffusion-simulator/
 ```
 
 
+
+## Technical scope, data and validation
+
+This is a scientific-computing project using synthetic experimental-style CSV data. It fits a logistic population-growth curve and Gaussian diffusion profiles with SciPy, then uses the fitted parameters for simulation and plotting. The supplied datasets are simulated examples, not measurements from a live laboratory experiment.
+
+| Component | Input | Output |
+|---|---|---|
+| Growth model | Time and OD600 columns | Estimated growth rate, carrying capacity and doubling time |
+| Diffusion model | Time, distance and concentration columns | Estimated diffusion coefficient and concentration profiles |
+| CLI pipeline | Data directory and output directory | Model summaries and generated plots |
+| Tests | Model functions and known/synthetic cases | Unit-test pass/fail results |
+
+The README documents 12 unit tests: 7 growth-model tests and 5 diffusion-model tests. Run the test command in the project guide to reproduce the result in your environment; a historical README statement is not proof that tests pass on every Python/dependency version.
+
+### Interpretation limits
+
+Model fit quality depends on the chosen equations, data quality and parameter constraints. Synthetic data can demonstrate model behaviour but cannot validate biological conclusions about real bacterial cultures. Use real experimental data only with appropriate metadata, measurement units, controls and domain review.
+
 ## Support and contact
 
 
