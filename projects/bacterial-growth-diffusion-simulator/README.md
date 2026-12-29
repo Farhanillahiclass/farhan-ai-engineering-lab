@@ -187,13 +187,6 @@ datasets, or additional analysis features.
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Bacterial Growth &amp; Diffusion Simulator project modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-16A34A?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/NumPy-16A34A?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/SciPy-16A34A?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"> <img src="https://img.shields.io/badge/Pandas-16A34A?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Matplotlib-16A34A?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/pytest-16A34A?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest">
-
-The badges represent the platforms and packages documented for this project; they are not a claim of third-party certification.
-
-
 ## Repository structure (verified)
 
 ```text
