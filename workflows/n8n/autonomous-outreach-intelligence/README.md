@@ -64,6 +64,27 @@ Static archive review only. This page does not claim that the workflow was succe
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 40 |
+| Activation state | Inactive (`active: false`) |
+| Entry points | 18 webhook nodes and 3 schedule triggers |
+| Core processing | Code-based controllers and router, PostgreSQL gateway, HTTP provider calls and webhook responses |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main architecture
+
+The export is organised around webhook-facing event intake and controller/provider nodes. Named entry points receive discovery candidates, imported leads, verification results, research text, finalized research, human review decisions, send requests, unsubscribe events, bounce events and reply events. Scheduled paths handle periodic processing, analytics snapshots, autonomous discovery status and recovery sweeps.
+
+Controller nodes coordinate lead/state, research/draft, sending safety, events/reporting and autonomous runtime. A router dispatches to provider nodes for AI, claim verification, discovery, contact discovery, email discovery/verification, research, email sending and reconciliation. PostgreSQL is represented as the database gateway. Webhook response nodes return request results.
+
+### Configuration and safety review
+
+Treat this as a high-complexity integration blueprint. Inspect every webhook path, authentication check, request schema, database table/column mapping, provider endpoint and response contract. Verify unsubscribe suppression, bounce handling, duplicate/idempotency protection, send limits, retry behaviour, audit retention and data deletion. Keep outbound sending disabled during tests. Use synthetic leads and mock provider responses first. Static structure does not prove that the providers, database schema or webhook contracts are operational.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/PostgreSQL-27364b?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Webhook-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="Webhook"></a>
