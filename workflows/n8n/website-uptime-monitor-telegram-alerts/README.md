@@ -34,7 +34,7 @@ Website availability checks, state-change detection, Telegram alerts and daily s
 
 - **Source:** reviewed n8n backup archive
 - **Nodes:** 19
-- **Release:** documentation package; import JSON remains gated on final sanitization review.
+- **Release:** workflow JSON and ZIP are present in this collection. The export is inactive and requires your monitored-site list and Telegram configuration.
 
 ## Setup
 1. Use a separate n8n test workspace.
