@@ -23,7 +23,7 @@
 <h3>Workflow snapshot</h3>
 <p>YouTube-related feed/content handling with configured publishing or notification branches.</p>
 <p><strong>Platform:</strong> n8n</p>
-<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/youtube-feed-publisher/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/downloads/n8n-workflows/youtube-feed-publisher.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/youtube-feed-publisher/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/youtube-feed-publisher/youtube-feed-publisher.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
 <p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
 </td></tr>
 </table>
@@ -52,7 +52,7 @@ Configure your own credentials securely in n8n before testing.
 <!-- N8N-ZIP-DOWNLOADS-START -->
 ## Download workflow
 
-[Download youtube-feed-publisher.zip](../../../../downloads/n8n-workflows/youtube-feed-publisher.zip)
+[Download youtube-feed-publisher.zip](./youtube-feed-publisher.zip)
 
 Configure credentials securely in your n8n instance.
 <!-- N8N-ZIP-DOWNLOADS-END -->
