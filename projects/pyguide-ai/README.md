@@ -54,6 +54,23 @@ simple_ai_chatbot/
 
 [Watch the PyGuide AI demonstration](https://youtu.be/j7-jUHT5Yzw)
 
+
+## Technical scope and behaviour
+
+PyGuide AI is a small knowledge-base-driven Python learning assistant. Its documented content is stored in intents.json, and topic matching uses direct, substring and keyword matching. The project provides two interfaces: a Streamlit web app (app.py) and a command-line app (main.py).
+
+| Area | Detail |
+|---|---|
+| Input | A learner's Python topic or question text |
+| Knowledge source | Local JSON entries with definitions, syntax, examples and keywords |
+| Matching | Rule/keyword-based matching |
+| Output | A matching explanation or example from the knowledge base |
+| Interfaces | Streamlit and CLI |
+
+### Capability boundary
+
+Despite the AI name, the documented implementation is a local knowledge-base matcher; the README does not establish a generative LLM, semantic embedding search or model-training pipeline. It is therefore best understood as a beginner educational chatbot prototype. Its answer quality is limited by the coverage and wording of intents.json. Add topics and tests to improve coverage, and handle unmatched questions clearly rather than implying that every Python question can be answered.
+
 ## Support and contact
 
 
