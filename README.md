@@ -23,30 +23,22 @@ This repository brings together project snapshots and technical documentation in
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
-<h3>🧩 17 Projects</h3>
-<p>Software, AI/ML, data science, Python learning and scientific computing.</p>
-<a href="./projects/README.md"><strong>Browse Project Library →</strong></a>
-</td>
-<td align="center" width="33%">
-<h3>🔁 17 Workflows</h3>
-<p>Reusable n8n workflow exports with setup notes and safety guidance.</p>
-<a href="./workflows/README.md"><strong>Explore Workflow Library →</strong></a>
-</td>
-<td align="center" width="33%">
-<h3>🌐 5 Independent Repos</h3>
-<p>Separate public projects linked to their original repositories.</p>
-<a href="#independent-projects"><strong>View Independent Projects →</strong></a>
-</td>
-</tr>
-</table>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab">
+  <img src="./assets/collection-navigation-card.svg" width="100%" alt="Collection navigator: 17 projects, 17 workflows and 5 independent repositories">
+</a>
 
 <p>
-<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab"><img src="https://img.shields.io/badge/OPEN-COLLECTION-0B5CAD?style=for-the-badge&logo=github&logoColor=white" alt="Open the AI Engineering Collection"></a>
-<a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/CONTRIBUTING-GUIDELINES-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Contribution guidelines"></a>
-<a href="./SECURITY.md"><img src="https://img.shields.io/badge/SECURITY-POLICY-475569?style=for-the-badge&logo=github&logoColor=white" alt="Security policy"></a>
+  <a href="./projects/README.md"><strong>🧩 BROWSE PROJECTS ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="./workflows/README.md"><strong>🔁 EXPLORE WORKFLOWS ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="#independent-projects"><strong>🌐 INDEPENDENT REPOSITORIES ↗</strong></a>
+</p>
+
+<p>
+  <a href="./CONTRIBUTING.md">Contributing Guidelines</a>
+  &nbsp; · &nbsp;
+  <a href="./SECURITY.md">Security Policy</a>
 </p>
 
 </div>
