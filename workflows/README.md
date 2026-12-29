@@ -4,6 +4,32 @@
 
 This collection contains 17 n8n workflow exports covering business automation, AI-assisted research, CRM and lead operations, publishing, messaging and monitoring. Each dedicated workflow README is the technical guide and should explain the trigger, node sequence, data transformations, external services, credentials, inputs and outputs, setup, test procedure, failure handling, security considerations and known limitations. The JSON export is an inactive starting point, not proof of a working live integration.
 
+
+## Export inventory and static checks
+
+| Workflow | Nodes | Main focus |
+|---|---:|---|
+| AI Content Publishing Approval | 22 | Directory polling, Gemini drafting, Telegram approval and Meta dispatch |
+| AI Lead Research & Outreach | 71 | Apollo discovery, Claude research, Gmail outreach and follow-ups |
+| Autonomous Outreach Intelligence | 40 | Webhook orchestration, PostgreSQL and provider routing |
+| B2B Lead Enrichment Engine | 23 | Local scraping, decision-maker search, email verification and Jira |
+| Building Materials Store Management | 42 | Orders, stock, restocking, invoices and error handling |
+| CRM Weekly Sales Intelligence | 20 | HubSpot pipeline metrics, Gemini summary and Gmail report |
+| CV Job Hunter V2 | 30 | CV parsing, remote-job matching and digest delivery |
+| Daily Evening Slack Digest | 6 | SerpAPI search, digest formatting and Slack |
+| Healthcare Provider Matching | 16 | Intake validation, provider scoring and CRM dispatch |
+| MRS Live Student Lead Generation | 25 | MRS programme discovery, profile research and outreach preparation |
+| MRS Multi-Platform AI Campaign Publisher | 19 | Gemini copy and platform-specific publishing branches |
+| MRS Platform Tech Bot Hub | 18 | Website/LMS monitoring, lead tracking and Telegram callbacks |
+| Next Apply Native Telegram Engine | 17 | RSS/RemoteOK collection, scoring and Telegram digests |
+| Palestine History Daily Publisher | 19 | Research, caption drafting, review and publishing |
+| RSS Lead Monitor Telegram Bot Hub | 86 | Feed monitoring, lead intelligence, Telegram commands and operations |
+| Website Uptime Monitor Telegram Alerts | 19 | HTTP checks, state transitions and Telegram alerts |
+| YouTube Feed Publisher | 8 | RSS/GitHub content formatting and YouTube HTTP publishing paths |
+
+**Static export review:** all 17 JSON files parsed successfully; all are inactive; node names and IDs are unique within each workflow; no dangling connection targets were found; and no n8n credential-binding objects are embedded in the exported nodes. These checks do not prove that API credentials, endpoints, node versions, data schemas or live executions work. Review each workflow README before importing.
+
+
 <p align="center"><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets"> <img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></p>
 
 ---
