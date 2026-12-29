@@ -10,7 +10,7 @@
 
 This project documents an applied automation implementation, including its workflow design, integrations and operational considerations.
 
-This repository features my custom-built, automated **AI Sales Agent** designed on **Make.com**. It acts as a automated sales-support workflow—handling inbound lead digestion, deep company background research, and personalised follow-ups without any manual intervention.
+This repository documents a Make.com sales-support workflow that automates inbound lead processing, company research, lead qualification and follow-up draft preparation. The workflow places tailored email drafts in Gmail for a person to review before sending; it is therefore human-reviewed rather than fully hands-off.
 
 ---
 
