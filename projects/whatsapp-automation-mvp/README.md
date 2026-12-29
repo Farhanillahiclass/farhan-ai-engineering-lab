@@ -119,13 +119,6 @@ Apache 2.0 — see [LICENSE](LICENSE).
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="WhatsApp Automation MVP modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-22C55E?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Flask-22C55E?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/SQLAlchemy-22C55E?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/WhatsApp-Cloud-API-22C55E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Cloud API"> <img src="https://img.shields.io/badge/Streamlit-22C55E?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/OpenAI-SDK-22C55E?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI SDK"> <img src="https://img.shields.io/badge/Requests-22C55E?style=for-the-badge&logo=requests&logoColor=white" alt="Requests">
-
-Technology badges reflect the project documentation and declared dependencies.
-
-
 ## Repository structure (verified)
 
 ```text
@@ -145,7 +138,6 @@ chatbot/
 
 ## Support and contact
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
