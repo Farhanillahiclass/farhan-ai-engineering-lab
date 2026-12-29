@@ -23,7 +23,7 @@ An interactive image and text recognition notebook built around OpenCV, Tesserac
 - **Auto-save & history** — every analyzed image and its result is saved automatically; browse everything with `show_history()`
 - **One-click download** — bundle all saved results into a `.zip` with a built-in download button
 - **Cross-platform** — runs cleanly on Kaggle, Google Colab, and local Jupyter/Anaconda (Windows, Mac, Linux)
-- **Never crashes** — every stage is wrapped defensively; the app always prints a clear result or a clear explanation, never a silent blank output
+- **Defensive error handling** — the notebook includes checks and fallback behaviour for selected setup and inference failures; this does not guarantee that every environment or input will succeed
 
 ## 🖥️ Where to run it
 
