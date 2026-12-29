@@ -128,8 +128,6 @@ far from the level that would suggest a feature encodes the label.
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/Farhanillahiclass/phishing-url-detector.git
-cd phishing-url-detector
 pip install -r requirements.txt
 streamlit run src/app.py
 ```
@@ -228,35 +226,6 @@ Released under the [MIT License](LICENSE).
 
 ## Visual overview
 
-<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Phishing URL Detector architecture" width="100%"></p>
-<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Phishing URL Detector project modules" width="100%"></p>
-
-
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-DC2626?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/scikit-learn-DC2626?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Streamlit-DC2626?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/pandas-DC2626?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-DC2626?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/joblib-DC2626?style=for-the-badge&logo=python&logoColor=white" alt="joblib"> <img src="https://img.shields.io/badge/pytest-DC2626?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest"> <img src="https://img.shields.io/badge/Jupyter-DC2626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-
-
-## Repository structure (verified)
-
-```text
-phishing-url-detector/
-├── src/                 # Feature extraction, training, evaluation and app
-├── tests/               # Unit and integration tests
-├── notebooks/           # Exploratory analysis
-├── models/              # Saved model and metadata
-├── reports/             # Evaluation reports and metrics
-├── requirements.txt
-├── requirements-dev.txt
-├── pytest.ini
-├── LICENSE
-└── README.md
-```
-
-
-## Support and contact
-
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
