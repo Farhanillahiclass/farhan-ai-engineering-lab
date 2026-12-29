@@ -9,9 +9,19 @@
 
 <p align="center"><strong>Applied AI · Python Engineering · Machine Learning · Computer Vision · Data Science · Workflow Automation</strong></p>
 
-A practical engineering portfolio by **Muhammad Farhan**. This lab brings together documented software projects and reusable automation workflows, with implementation notes, architecture visuals, source files and downloadable project packages kept alongside each entry.
+<p align="center">**Muhammad Farhan** · AI/ML Student · n8n Workflow Automation Engineer · Junior Researcher</p>
+
+A practical engineering portfolio by **Muhammad Farhan**. This lab brings together documented software projects and reusable automation workflows, with implementation notes, architecture visuals, source files and downloadable project packages where available.
 
 > **Engineering approach:** understand the problem, choose appropriate tools, build a testable solution, document its limits, and improve it through evidence.
+
+## Quick navigation
+
+| Area | What you will find | Explore |
+|---|---|---|
+| AI, Python & Data Projects | 17 documented projects across programming, machine learning, computer vision, scientific computing and data analysis | [Open project catalogue](./projects/README.md) |
+| n8n Workflow Library | 17 workflow exports for business processes, lead operations, research, messaging, publishing and monitoring | [Open workflow library](./workflows/README.md) |
+| Project standards | Contribution, security and community guidelines | [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md) · [Code of Conduct](./CODE_OF_CONDUCT.md) |
 
 ## Explore the lab
 
@@ -21,7 +31,7 @@ A practical engineering portfolio by **Muhammad Farhan**. This lab brings togeth
 
 ### 🧠 AI, Python & Data Projects
 
-17 self-contained projects covering Python development, applied machine learning, computer vision, scientific computing, data analysis and automation.
+A collection of 17 self-contained projects covering Python development, applied machine learning, computer vision, scientific computing, data analysis and automation.
 
 **[Browse all projects →](./projects/README.md)**
 
@@ -30,7 +40,7 @@ A practical engineering portfolio by **Muhammad Farhan**. This lab brings togeth
 
 ### ⚙️ n8n Workflow Library
 
-17 documented workflow exports for lead operations, CRM, content publishing, research, messaging, business processes and monitoring.
+A collection of 17 documented workflow exports for lead operations, CRM, content publishing, research, messaging, business processes and monitoring.
 
 **[Browse all workflows →](./workflows/README.md)**
 
@@ -63,14 +73,28 @@ These projects have their own repositories and release histories. They are linke
 - **[NOORIX AI](https://github.com/Farhanillahiclass/NOORIX-AI)** — collaborative, offline-first accessibility research prototype with YOLO26n object detection, OpenCV, OCR and local speech components. Contributions are represented as collaborative work.
 - **[Agentic AI Journey](https://github.com/Farhanillahiclass/agentic-ai-journey)** — a separate learning and course-progress repository.
 
+## How to explore a project or workflow
+
+1. Open the relevant catalogue above.
+2. Select an entry to read its dedicated README and implementation notes.
+3. Review the architecture visual and source files to understand its structure.
+4. Use a downloadable ZIP when one is provided, then read its setup instructions before running anything.
+5. Check each entry's requirements, configuration and limitations. Some workflows need external accounts, credentials or service configuration that are not included in the repository.
+
+## Validation and responsible use
+
+- A documented design or static validation result is not the same as a successful live run, complete integration test or production deployment.
+- n8n workflow exports may need credentials, service URLs and environment-specific settings supplied locally. Never expect private credentials to be included in public exports.
+- Review project-specific setup and limitations before running code or importing a workflow.
+- Do not publish credentials, private webhook URLs, access tokens, personal data or confidential datasets.
+
 ## Repository standards
 
 - Keep each project or workflow self-contained, with its documentation, source files and relevant assets.
 - Use official technology brand marks where available; do not present custom artwork as a vendor logo.
 - Preserve original licence files and third-party attribution. A project without a licence does not gain reuse permission merely by appearing here.
-- Do not publish credentials, private webhook URLs, access tokens, personal data or confidential datasets.
+- Keep independent projects in their own repositories when they have separate source histories and release cycles.
 - Review the [Contributing Guide](./CONTRIBUTING.md), [Security Policy](./SECURITY.md) and [Code of Conduct](./CODE_OF_CONDUCT.md).
-- Treat static checks and documentation as distinct from successful live execution or production readiness.
 
 ## Connect
 
