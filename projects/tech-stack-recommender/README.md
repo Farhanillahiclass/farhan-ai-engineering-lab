@@ -170,6 +170,27 @@ MIT — see [LICENSE](LICENSE).
 
 ## Visual overview
 
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Tech Stack Recommender architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Tech Stack Recommender modules" width="100%"></p>
+
+
+## Repository structure (verified)
+
+```text
+tech-stack-recommender/
+├── src/tech_stack_recommender/  # Recommender engine and CLI
+├── data/raw_skills.csv          # Role-to-skill dataset
+├── examples/demo.py             # Programmatic examples
+├── tests/                       # unittest coverage
+├── pyproject.toml
+├── requirements.txt
+├── LICENSE
+└── README.md
+```
+
+
+## Support and contact
+
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
