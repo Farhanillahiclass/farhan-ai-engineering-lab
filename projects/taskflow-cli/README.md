@@ -68,10 +68,8 @@ taskflow-cli/
 - Python 3.9 or higher
 
 ### Environment Setup
-1. Clone the repository:
+1. Open the project folder:
    ```bash
-   git clone https://github.com/Farhanillahiclass/taskflow-cli.git
-   cd taskflow-cli
    ```
 
 2. Confirm Python availability:
@@ -215,7 +213,6 @@ taskflow-cli/
 
 ## Support and contact
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
