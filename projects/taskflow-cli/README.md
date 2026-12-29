@@ -70,8 +70,6 @@ taskflow-cli/
 ### Environment Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Farhanillahiclass/taskflow-cli.git
-   cd taskflow-cli
    ```
 
 2. Confirm Python availability:
@@ -188,34 +186,6 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ## Visual overview
 
-<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="TaskFlow CLI — Task Management Console architecture" width="100%"></p>
-<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="TaskFlow CLI — Task Management Console modules" width="100%"></p>
-
-
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-475569?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JSON-475569?style=for-the-badge&logo=json&logoColor=white" alt="JSON"> <img src="https://img.shields.io/badge/unittest-475569?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
-
-
-## Repository structure (verified)
-
-```text
-taskflow-cli/
-├── src/taskflow/          # Domain model, manager, storage and exceptions
-├── tests/                 # unittest suite
-├── data/tasks.json        # Local task data
-├── screenshots/           # CLI and test evidence
-├── run.py                 # Application launcher
-├── requirements.txt
-├── report.md
-├── LICENSE
-└── README.md
-```
-
-
-## Support and contact
-
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
