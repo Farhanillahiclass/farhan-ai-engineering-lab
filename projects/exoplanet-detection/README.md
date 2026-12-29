@@ -84,11 +84,9 @@ The Kepler CSV datasets are downloaded separately and are not committed to this 
 
 
 # 🛠️ Installation & Usage
-## 1. Clone the Repository
+## 1. Open the project folder
  ```
 Bash
-git clone [https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.git](https://github.com/Farhanillahiclass/Exoplanet-Detection-DeepLearning.git)
-cd Exoplanet-Detection-DeepLearning
 ```
 
 # 2. Install Dependencies
@@ -129,13 +127,6 @@ Created with 🌌 for Space Science and Machine Learning Exploration.
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Exoplanet Detection using Deep Learning modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TensorFlow-7C3AED?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"> <img src="https://img.shields.io/badge/Keras-7C3AED?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"> <img src="https://img.shields.io/badge/Pandas-7C3AED?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-7C3AED?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/scikit-learn-7C3AED?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-7C3AED?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-
-Technology badges reflect the project documentation and declared dependencies.
-
-
 ## Repository structure (verified)
 
 ```text
@@ -155,7 +146,6 @@ The repository does not currently declare an SPDX license in its root metadata. 
 
 ## Support and contact
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)

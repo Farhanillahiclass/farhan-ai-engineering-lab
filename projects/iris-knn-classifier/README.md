@@ -64,10 +64,8 @@ Raw Data ➔ Train/Test Split ➔ StandardScaler ➔ KNeighborsClassifier ➔ Pr
 
 ## 🚀 Installation & Setup
 
-1. **Clone the Repository:**
+1. **Open the project folder:**
    ```bash
-   git clone https://github.com/Farhanillahiclass/Iris-Classification-using-KNN-Pipeline.git
-   cd Iris-Classification-using-KNN-Pipeline
    ```
 
 2. **Set Up Virtual Environment (Optional but Recommended):**
@@ -129,11 +127,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Iris Flower Classification using KNN Pipeline project modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-EC4899?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/scikit-learn-EC4899?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/pandas-EC4899?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-EC4899?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-EC4899?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-EC4899?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-EC4899?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-
-
 ## Repository structure (verified)
 
 ```text
@@ -146,7 +139,6 @@ Iris-Classification-using-KNN-Pipeline/
 
 ## Support and contact
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)

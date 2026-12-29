@@ -25,8 +25,6 @@
 ## Run locally
 
 ```bash
-git clone https://github.com/Farhanillahiclass/simple_ai_chatbot.git
-cd simple_ai_chatbot
 python -m venv .venv
 # Windows: .venv\\Scripts\\activate
 # macOS/Linux: source .venv/bin/activate
@@ -52,19 +50,12 @@ simple_ai_chatbot/
 └── README.md
 ```
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-0D9488?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Streamlit-0D9488?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/JSON-0D9488?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
-
-Python is the application language, Streamlit provides the web UI, and JSON stores the topic knowledge base. No external LLM provider is claimed by this README.
-
 ## 🎬 Demo
 
 [Watch the PyGuide AI demonstration](https://youtu.be/j7-jUHT5Yzw)
 
 ## Support and contact
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)

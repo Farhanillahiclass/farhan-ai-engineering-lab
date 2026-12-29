@@ -82,8 +82,6 @@ tech-stack-recommender/
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/tech-stack-recommender.git
-cd tech-stack-recommender
 pip install -e .
 ```
 
@@ -176,11 +174,6 @@ MIT — see [LICENSE](LICENSE).
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Tech Stack Recommender modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/CSV-0EA5E9?style=for-the-badge&logo=files-csv&logoColor=white" alt="CSV"> <img src="https://img.shields.io/badge/unittest-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
-
-
 ## Repository structure (verified)
 
 ```text
@@ -198,7 +191,6 @@ tech-stack-recommender/
 
 ## Support and contact
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
