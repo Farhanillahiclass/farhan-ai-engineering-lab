@@ -1,12 +1,12 @@
-<p align="center"><a href="./ai-sales-outreach-agent.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download AI Sales Outreach Agent project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+<p align="center"><a href="./ai-sales-outreach-agent.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-2563EB?style=for-the-badge" alt="Download AI Sales Outreach Agent project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
 
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="Autonomous AI Sales Outreach &amp; Lead Qualification Agent isometric project banner" width="100%"></p>
 
 # 🤖 Autonomous AI Sales Outreach & Lead Qualification Agent
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/AI-Sales-Outreach-Agent-Make?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-<p align="center"><img src="https://img.shields.io/badge/Make.com-25364a?style=for-the-badge&logo=make&logoColor=white" alt="Make.com"> <img src="https://img.shields.io/badge/Gmail-25364a?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/AI-Agent-25364a?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent"> <img src="https://img.shields.io/badge/Slack-25364a?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/JSON-25364a?style=for-the-badge&logo=json&logoColor=white" alt="JSON"></p>
+<p align="center"><img src="https://img.shields.io/badge/Make.com-0EA5A4?style=for-the-badge&logo=make&logoColor=white" alt="Make.com"> <img src="https://img.shields.io/badge/Gmail-0EA5A4?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/AI-Agent-0EA5A4?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent"> <img src="https://img.shields.io/badge/Slack-0EA5A4?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/JSON-0EA5A4?style=for-the-badge&logo=json&logoColor=white" alt="JSON"></p>
 
 Welcome to my portfolio! I am **Muhammad Farhan**, an **AI Automation Engineer** dedicated to building production-ready, high-efficiency workflow automations that bridge the gap between AI reasoning and business operations.
 
@@ -68,7 +68,7 @@ This project is open-source and available under the **MIT License**. See the `LI
 
 ## Technology stack
 
-<img src="https://img.shields.io/badge/Make.com-25364a?style=for-the-badge&logo=make&logoColor=white" alt="Make.com"> <img src="https://img.shields.io/badge/Gmail-25364a?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/AI-Agent-25364a?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent"> <img src="https://img.shields.io/badge/Slack-25364a?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/JSON-25364a?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
+<img src="https://img.shields.io/badge/Make.com-0EA5A4?style=for-the-badge&logo=make&logoColor=white" alt="Make.com"> <img src="https://img.shields.io/badge/Gmail-0EA5A4?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/AI-Agent-0EA5A4?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent"> <img src="https://img.shields.io/badge/Slack-0EA5A4?style=for-the-badge&logo=slack&logoColor=white" alt="Slack"> <img src="https://img.shields.io/badge/JSON-0EA5A4?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
 
 The badges represent the platforms and packages documented for this project; they are not a claim of third-party certification.
 
@@ -84,18 +84,10 @@ AI-Sales-Outreach-Agent-Make/
 ```
 
 
-## ⭐ Support this project
+## ⭐ Support & connect
 
-If this project is useful, please consider [starring this repository](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/stargazers), sharing it with other developers, or opening an issue with suggestions.
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-## 👋 Follow & connect
-
-- [GitHub profile](https://github.com/Farhanillahiclass) · [Follow on GitHub](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
-- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
-- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-- [Project issues](https://github.com/Farhanillahiclass/AI-Sales-Outreach-Agent-Make/issues)
-
+- [GitHub profile](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
-- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

@@ -1,12 +1,12 @@
-<p align="center"><a href="./education-opportunities-alert-bot.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download Education Opportunities Alert Bot project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+<p align="center"><a href="./education-opportunities-alert-bot.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-2563EB?style=for-the-badge" alt="Download Education Opportunities Alert Bot project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
 
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="Education Opportunities Alert Bot isometric project banner" width="100%"></p>
 
 # 🎓 Edu Opportunities Alert Bot
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/edu-opportunities-alert-bot/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/edu-opportunities-alert-bot?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-<p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Feedparser-25364a?style=for-the-badge&logo=feedparser&logoColor=white" alt="Feedparser"> <img src="https://img.shields.io/badge/PyWhatKit-25364a?style=for-the-badge&logo=python&logoColor=white" alt="PyWhatKit"> <img src="https://img.shields.io/badge/RSS-25364a?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"></p>
+<p align="center"><img src="https://img.shields.io/badge/Python-D97706?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Feedparser-D97706?style=for-the-badge&logo=feedparser&logoColor=white" alt="Feedparser"> <img src="https://img.shields.io/badge/PyWhatKit-D97706?style=for-the-badge&logo=python&logoColor=white" alt="PyWhatKit"> <img src="https://img.shields.io/badge/RSS-D97706?style=for-the-badge&logo=rss&logoColor=white" alt="RSS"></p>
 
 Ek Python automation bot jo **scholarships, free online courses, aur
 education-related updates** ko real-time multiple sources se fetch karta
@@ -100,7 +100,7 @@ MIT
 
 ## Technology stack
 
-<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Feedparser-25364a?style=for-the-badge&logo=feedparser&logoColor=white" alt="Feedparser"> <img src="https://img.shields.io/badge/PyWhatKit-25364a?style=for-the-badge&logo=python&logoColor=white" alt="PyWhatKit"> <img src="https://img.shields.io/badge/RSS-25364a?style=for-the-badge&logo=rss&logoColor=white" alt="RSS">
+<img src="https://img.shields.io/badge/Python-D97706?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Feedparser-D97706?style=for-the-badge&logo=feedparser&logoColor=white" alt="Feedparser"> <img src="https://img.shields.io/badge/PyWhatKit-D97706?style=for-the-badge&logo=python&logoColor=white" alt="PyWhatKit"> <img src="https://img.shields.io/badge/RSS-D97706?style=for-the-badge&logo=rss&logoColor=white" alt="RSS">
 
 Technology badges reflect the project documentation and declared dependencies.
 
@@ -116,25 +116,10 @@ edu-opportunities-alert-bot/
 ```
 
 
-## ⭐ Support this project
+## ⭐ Support & connect
 
-If this project is useful, please [star this repository](https://github.com/Farhanillahiclass/edu-opportunities-alert-bot/stargazers), share it with other developers, or open an issue with suggestions.
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-## 👋 Follow & connect
-
-- [GitHub profile](https://github.com/Farhanillahiclass) · [Follow on GitHub](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
-- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
-- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-- [Issues and feedback](https://github.com/Farhanillahiclass/edu-opportunities-alert-bot/issues)
-
-
+- [GitHub profile](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
-- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
-
-## Privacy & configuration
-
-- Destination identifiers and delivery settings are read from local environment configuration, not hard-coded into the source.
-- Keep `.env` private and use `.env.example` only as a placeholder template.
-- This project automates WhatsApp Web through PyWhatKit; it is not an official WhatsApp Business API integration.

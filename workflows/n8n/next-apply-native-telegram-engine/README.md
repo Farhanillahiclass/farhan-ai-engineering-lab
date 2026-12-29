@@ -1,7 +1,7 @@
-<p align="center"><a href="./next-apply-native-telegram-engine.zip"><img src="https://img.shields.io/badge/Download-Workflow%20ZIP-0F766E?style=for-the-badge&logo=n8n&logoColor=white" alt="Download next-apply-native-telegram-engine workflow ZIP"></a> <a href="../../README.md"><img src="https://img.shields.io/badge/←-All%20Workflows-334155?style=for-the-badge" alt="All workflows"></a></p>
+<p align="center"><a href="./next-apply-native-telegram-engine.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-0F766E?style=for-the-badge" alt="Download next-apply-native-telegram-engine workflow ZIP"></a> <a href="../../README.md"><img src="https://img.shields.io/badge/←-All%20Workflows-334155?style=for-the-badge" alt="All workflows"></a></p>
 
 <p align="center">
-<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/next-apply-native-telegram-engine/workflow.json?raw=1"><img src="https://img.shields.io/badge/Download-Workflow%20JSON-2563EB?style=for-the-badge&logo=n8n&logoColor=white" alt="Download workflow JSON"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/next-apply-native-telegram-engine/workflow.json?raw=1"><img src="https://img.shields.io/badge/Download-Workflow%20JSON-2563EB?style=for-the-badge&logo=n8n&logoColor=white" alt="Download workflow JSON"></a>
 <a href="https://app.n8n.cloud/register"><img src="https://img.shields.io/badge/Open-n8n%20Cloud-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Open n8n Cloud"></a>
 </p>
 
@@ -9,7 +9,7 @@
 
 # Next Apply — Native Telegram Opportunity Engine
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=Star%20the%20portfolio" alt="Star the portfolio"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 ## Workflow architecture
 
@@ -23,7 +23,7 @@
 <h3>Workflow snapshot</h3>
 <p>RSS opportunity collection, keyword relevance scoring, deduplication and Telegram digest.</p>
 <p><strong>Platform:</strong> n8n</p>
-<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/next-apply-native-telegram-engine/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/downloads/n8n-workflows/next-apply-native-telegram-engine.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/next-apply-native-telegram-engine/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/next-apply-native-telegram-engine/next-apply-native-telegram-engine.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a></p>
 <p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
 </td></tr>
 </table>
@@ -44,13 +44,7 @@ Native Telegram is preferred over the overlapping WhatsApp variant. Scores are h
 
 Static review is not runtime certification.
 
-<!-- N8N-ZIP-DOWNLOADS-START -->
-## Download workflow
 
-[Download next-apply-native-telegram-engine.zip](../../../../downloads/n8n-workflows/next-apply-native-telegram-engine.zip)
-
-Configure credentials securely in your n8n instance.
-<!-- N8N-ZIP-DOWNLOADS-END -->
 
 
 ## n8n platform & integration logos
@@ -61,12 +55,12 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-<img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/Manual-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Manual Trigger"> <img src="https://img.shields.io/badge/RSS-Feed-Read-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="RSS Feed Read"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Merge-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Merge"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/Split-In-Batches-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Split In Batches"> <img src="https://img.shields.io/badge/Telegram-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/Wait-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Wait">
+<img src="https://img.shields.io/badge/n8n_node-Schedule_Trigger-FF6D5A?style=flat-square" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/n8n_node-Manual_Trigger-FF6D5A?style=flat-square" alt="Manual Trigger"> <img src="https://img.shields.io/badge/n8n_node-RSS_Feed_Read-FF6D5A?style=flat-square" alt="RSS Feed Read"> <img src="https://img.shields.io/badge/n8n_node-HTTP_Request-FF6D5A?style=flat-square" alt="HTTP Request"> <img src="https://img.shields.io/badge/n8n_node-Merge-FF6D5A?style=flat-square" alt="Merge"> <img src="https://img.shields.io/badge/n8n_node-Code-FF6D5A?style=flat-square" alt="Code"> <img src="https://img.shields.io/badge/n8n_node-Split_In_Batches-FF6D5A?style=flat-square" alt="Split In Batches"> <img src="https://img.shields.io/badge/n8n_node-Telegram-FF6D5A?style=flat-square" alt="Telegram"> <img src="https://img.shields.io/badge/n8n_node-Wait-FF6D5A?style=flat-square" alt="Wait">
 
 ## ⭐ Support & follow
 
-- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
-- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
+
+- [GitHub profile](https://github.com/Farhanillahiclass)
 - [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)

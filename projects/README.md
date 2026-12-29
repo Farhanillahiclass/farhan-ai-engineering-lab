@@ -1,6 +1,6 @@
 # Projects
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=⭐%20Star&color=E3B341" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow on GitHub"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 17 complete projects. Every project has its own folder containing its main README, source files, assets, tests, license (where provided), and a downloadable ZIP.
 
@@ -13,14 +13,14 @@ Open a card to see the complete project folder. No separate case-study or source
 <p><strong>🤖 AI Sales Outreach Agent</strong></p>
 <p>Lead research and human-reviewed outreach automation</p>
 <p><sub>AI Automation</sub></p>
-<p><a href="./ai-sales-outreach-agent/">Open project</a> · <a href="./ai-sales-outreach-agent/ai-sales-outreach-agent.zip">Download ZIP</a></p>
+<p><a href="./ai-sales-outreach-agent/">Open project</a> · <a href="./ai-sales-outreach-agent/ai-sales-outreach-agent.zip">📦 Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="./bacterial-growth-diffusion-simulator/"><img src="./bacterial-growth-diffusion-simulator/card.svg" alt="Bacterial Growth & Diffusion Simulator project card" width="100%"></a>
 <p><strong>🧫 Bacterial Growth & Diffusion Simulator</strong></p>
 <p>Scientific computing and mathematical modelling</p>
 <p><sub>Scientific Computing</sub></p>
-<p><a href="./bacterial-growth-diffusion-simulator/">Open project</a> · <a href="./bacterial-growth-diffusion-simulator/bacterial-growth-diffusion-simulator.zip">Download ZIP</a></p>
+<p><a href="./bacterial-growth-diffusion-simulator/">Open project</a> · <a href="./bacterial-growth-diffusion-simulator/bacterial-growth-diffusion-simulator.zip">📦 Download ZIP</a></p>
 </td>
 </tr>
 <tr>
@@ -29,14 +29,14 @@ Open a card to see the complete project folder. No separate case-study or source
 <p><strong>💬 WhatsApp Automation MVP</strong></p>
 <p>Flask webhook and messaging dashboard</p>
 <p><sub>Automation</sub></p>
-<p><a href="./whatsapp-automation-mvp/">Open project</a> · <a href="./whatsapp-automation-mvp/whatsapp-automation-mvp.zip">Download ZIP</a></p>
+<p><a href="./whatsapp-automation-mvp/">Open project</a> · <a href="./whatsapp-automation-mvp/whatsapp-automation-mvp.zip">📦 Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="./education-opportunities-alert-bot/"><img src="./education-opportunities-alert-bot/card.svg" alt="Education Opportunities Alert Bot project card" width="100%"></a>
 <p><strong>🎓 Education Opportunities Alert Bot</strong></p>
 <p>Education opportunity discovery and alerts</p>
 <p><sub>Automation</sub></p>
-<p><a href="./education-opportunities-alert-bot/">Open project</a> · <a href="./education-opportunities-alert-bot/education-opportunities-alert-bot.zip">Download ZIP</a></p>
+<p><a href="./education-opportunities-alert-bot/">Open project</a> · <a href="./education-opportunities-alert-bot/education-opportunities-alert-bot.zip">📦 Download ZIP</a></p>
 </td>
 </tr>
 <tr>
@@ -45,14 +45,14 @@ Open a card to see the complete project folder. No separate case-study or source
 <p><strong>🪐 Exoplanet Detection</strong></p>
 <p>Deep-learning analysis of astronomical observations</p>
 <p><sub>Deep Learning</sub></p>
-<p><a href="./exoplanet-detection/">Open project</a> · <a href="./exoplanet-detection/exoplanet-detection.zip">Download ZIP</a></p>
+<p><a href="./exoplanet-detection/">Open project</a> · <a href="./exoplanet-detection/exoplanet-detection.zip">📦 Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="./galaxy-classification/"><img src="./galaxy-classification/card.svg" alt="Galaxy Classification — SDSS project card" width="100%"></a>
 <p><strong>🌌 Galaxy Classification — SDSS</strong></p>
 <p>Astronomical data classification</p>
 <p><sub>Machine Learning</sub></p>
-<p><a href="./galaxy-classification/">Open project</a> · <a href="./galaxy-classification/galaxy-classification.zip">Download ZIP</a></p>
+<p><a href="./galaxy-classification/">Open project</a> · <a href="./galaxy-classification/galaxy-classification.zip">📦 Download ZIP</a></p>
 </td>
 </tr>
 <tr>
@@ -61,14 +61,14 @@ Open a card to see the complete project folder. No separate case-study or source
 <p><strong>🌸 Iris Classification — KNN</strong></p>
 <p>Supervised learning and evaluation</p>
 <p><sub>Machine Learning</sub></p>
-<p><a href="./iris-knn-classifier/">Open project</a> · <a href="./iris-knn-classifier/iris-knn-classifier.zip">Download ZIP</a></p>
+<p><a href="./iris-knn-classifier/">Open project</a> · <a href="./iris-knn-classifier/iris-knn-classifier.zip">📦 Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="./loan-approval-classifier/"><img src="./loan-approval-classifier/card.svg" alt="Loan Approval Classifier project card" width="100%"></a>
 <p><strong>📊 Loan Approval Classifier</strong></p>
 <p>Logistic regression and data analysis</p>
 <p><sub>Data Science</sub></p>
-<p><a href="./loan-approval-classifier/">Open project</a> · <a href="./loan-approval-classifier/loan-approval-classifier.zip">Download ZIP</a></p>
+<p><a href="./loan-approval-classifier/">Open project</a> · <a href="./loan-approval-classifier/loan-approval-classifier.zip">📦 Download ZIP</a></p>
 </td>
 </tr>
 <tr>
@@ -77,14 +77,14 @@ Open a card to see the complete project folder. No separate case-study or source
 <p><strong>🛡️ Phishing URL Detector</strong></p>
 <p>URL features and security-focused ML</p>
 <p><sub>Cybersecurity</sub></p>
-<p><a href="./phishing-url-detector/">Open project</a> · <a href="./phishing-url-detector/phishing-url-detector.zip">Download ZIP</a></p>
+<p><a href="./phishing-url-detector/">Open project</a> · <a href="./phishing-url-detector/phishing-url-detector.zip">📦 Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="./python-programming/"><img src="./python-programming/card.svg" alt="Python Programming project card" width="100%"></a>
 <p><strong>🐍 Python Programming</strong></p>
 <p>Learning notebooks and practical coding</p>
 <p><sub>Python</sub></p>
-<p><a href="./python-programming/">Open project</a> · <a href="./python-programming/python-programming.zip">Download ZIP</a></p>
+<p><a href="./python-programming/">Open project</a> · <a href="./python-programming/python-programming.zip">📦 Download ZIP</a></p>
 </td>
 </tr>
 <tr>
@@ -93,14 +93,14 @@ Open a card to see the complete project folder. No separate case-study or source
 <p><strong>📘 Python Core & Advanced Handbook</strong></p>
 <p>Structured Python learning resource</p>
 <p><sub>Python</sub></p>
-<p><a href="./python-core-handbook/">Open project</a> · <a href="./python-core-handbook/python-core-handbook.zip">Download ZIP</a></p>
+<p><a href="./python-core-handbook/">Open project</a> · <a href="./python-core-handbook/python-core-handbook.zip">📦 Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="./quantum-star-simulation/"><img src="./quantum-star-simulation/card.svg" alt="Quantum Star Simulation project card" width="100%"></a>
 <p><strong>⚛️ Quantum Star Simulation</strong></p>
 <p>Qiskit and scientific visualisation</p>
 <p><sub>Quantum Computing</sub></p>
-<p><a href="./quantum-star-simulation/">Open project</a> · <a href="./quantum-star-simulation/quantum-star-simulation.zip">Download ZIP</a></p>
+<p><a href="./quantum-star-simulation/">Open project</a> · <a href="./quantum-star-simulation/quantum-star-simulation.zip">📦 Download ZIP</a></p>
 </td>
 </tr>
 <tr>
@@ -109,14 +109,14 @@ Open a card to see the complete project folder. No separate case-study or source
 <p><strong>🧠 PyGuide AI</strong></p>
 <p>Knowledge-based Python learning assistant</p>
 <p><sub>AI Assistant</sub></p>
-<p><a href="./pyguide-ai/">Open project</a> · <a href="./pyguide-ai/pyguide-ai.zip">Download ZIP</a></p>
+<p><a href="./pyguide-ai/">Open project</a> · <a href="./pyguide-ai/pyguide-ai.zip">📦 Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="./smart-vision-assistant/"><img src="./smart-vision-assistant/card.svg" alt="Smart Vision Assistant Pro project card" width="100%"></a>
 <p><strong>👁️ Smart Vision Assistant Pro</strong></p>
 <p>OCR and computer-vision tools</p>
 <p><sub>Computer Vision</sub></p>
-<p><a href="./smart-vision-assistant/">Open project</a> · <a href="./smart-vision-assistant/smart-vision-assistant.zip">Download ZIP</a></p>
+<p><a href="./smart-vision-assistant/">Open project</a> · <a href="./smart-vision-assistant/smart-vision-assistant.zip">📦 Download ZIP</a></p>
 </td>
 </tr>
 <tr>
@@ -125,14 +125,14 @@ Open a card to see the complete project folder. No separate case-study or source
 <p><strong>📈 Student Performance Analysis</strong></p>
 <p>Exploratory analysis and feature engineering</p>
 <p><sub>Data Science</sub></p>
-<p><a href="./student-performance-analysis/">Open project</a> · <a href="./student-performance-analysis/student-performance-analysis.zip">Download ZIP</a></p>
+<p><a href="./student-performance-analysis/">Open project</a> · <a href="./student-performance-analysis/student-performance-analysis.zip">📦 Download ZIP</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="./taskflow-cli/"><img src="./taskflow-cli/card.svg" alt="TaskFlow CLI project card" width="100%"></a>
 <p><strong>🧩 TaskFlow CLI</strong></p>
 <p>Modular command-line task manager</p>
 <p><sub>Python · CLI</sub></p>
-<p><a href="./taskflow-cli/">Open project</a> · <a href="./taskflow-cli/taskflow-cli.zip">Download ZIP</a></p>
+<p><a href="./taskflow-cli/">Open project</a> · <a href="./taskflow-cli/taskflow-cli.zip">📦 Download ZIP</a></p>
 </td>
 </tr>
 <tr>
@@ -141,7 +141,7 @@ Open a card to see the complete project folder. No separate case-study or source
 <p><strong>🧭 Tech Stack Recommender</strong></p>
 <p>Technology matching with text similarity</p>
 <p><sub>Machine Learning</sub></p>
-<p><a href="./tech-stack-recommender/">Open project</a> · <a href="./tech-stack-recommender/tech-stack-recommender.zip">Download ZIP</a></p>
+<p><a href="./tech-stack-recommender/">Open project</a> · <a href="./tech-stack-recommender/tech-stack-recommender.zip">📦 Download ZIP</a></p>
 </td>
 </tr>
 </table>

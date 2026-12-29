@@ -1,7 +1,7 @@
-<p align="center"><a href="./cv-job-hunter-v2.zip"><img src="https://img.shields.io/badge/Download-Workflow%20ZIP-0F766E?style=for-the-badge&logo=n8n&logoColor=white" alt="Download cv-job-hunter-v2 workflow ZIP"></a> <a href="../../README.md"><img src="https://img.shields.io/badge/←-All%20Workflows-334155?style=for-the-badge" alt="All workflows"></a></p>
+<p align="center"><a href="./cv-job-hunter-v2.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-0F766E?style=for-the-badge" alt="Download cv-job-hunter-v2 workflow ZIP"></a> <a href="../../README.md"><img src="https://img.shields.io/badge/←-All%20Workflows-334155?style=for-the-badge" alt="All workflows"></a></p>
 
 <p align="center">
-<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/cv-job-hunter-v2/workflow.json?raw=1"><img src="https://img.shields.io/badge/Download-Workflow%20JSON-2563EB?style=for-the-badge&logo=n8n&logoColor=white" alt="Download workflow JSON"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/cv-job-hunter-v2/workflow.json?raw=1"><img src="https://img.shields.io/badge/Download-Workflow%20JSON-2563EB?style=for-the-badge&logo=n8n&logoColor=white" alt="Download workflow JSON"></a>
 <a href="https://app.n8n.cloud/register"><img src="https://img.shields.io/badge/Open-n8n%20Cloud-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="Open n8n Cloud"></a>
 </p>
 
@@ -9,7 +9,7 @@
 
 # CV Job Hunter V2
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-portfolio?style=for-the-badge&logo=github&label=Star%20the%20portfolio" alt="Star the portfolio"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 <p align="center"><a href="https://youtu.be/QWFjVAurx3o"><img src="https://img.youtube.com/vi/QWFjVAurx3o/hqdefault.jpg" alt="▶ Watch CV Job Hunter V2 demo" width="640"></a></p>
 <p align="center"><strong>▶ Click the preview to watch the full demo on YouTube</strong></p>
@@ -26,7 +26,7 @@
 <h3>Workflow snapshot</h3>
 <p>CV/profile processing, remote job aggregation, matching, tracking and notifications.</p>
 <p><strong>Platform:</strong> n8n</p>
-<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/automation/n8n/projects/cv-job-hunter-v2/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/blob/main/downloads/n8n-workflows/cv-job-hunter-v2.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a> · <a href="https://youtu.be/QWFjVAurx3o">▶ Watch demo</a></p>
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/cv-job-hunter-v2/workflow.json?raw=1">Download workflow JSON</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/n8n/cv-job-hunter-v2/cv-job-hunter-v2.zip?raw=1">Download ZIP package</a> · <a href="https://app.n8n.cloud/register">Open n8n Cloud</a> · <a href="https://youtu.be/QWFjVAurx3o">▶ Watch demo</a></p>
 <p><sub>Static review and documentation only; this card does not claim live execution or production readiness.</sub></p>
 </td></tr>
 </table>
@@ -50,13 +50,7 @@ Keep CV/profile data private and use synthetic test records.
 
 Static review is not runtime certification. No production-readiness claim is made.
 
-<!-- N8N-ZIP-DOWNLOADS-START -->
-## Download workflow
 
-[Download cv-job-hunter-v2.zip](../../../../downloads/n8n-workflows/cv-job-hunter-v2.zip)
-
-Configure credentials securely in your n8n instance.
-<!-- N8N-ZIP-DOWNLOADS-END -->
 
 
 ## n8n platform & integration logos
@@ -67,12 +61,12 @@ These logos identify the automation platform and external services represented i
 
 ## Core n8n nodes
 
-<img src="https://img.shields.io/badge/Form-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Form Trigger"> <img src="https://img.shields.io/badge/Set-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Set"> <img src="https://img.shields.io/badge/IF-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="IF"> <img src="https://img.shields.io/badge/Extract-From-File-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Extract From File"> <img src="https://img.shields.io/badge/LLM-Chain-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="LLM Chain"> <img src="https://img.shields.io/badge/Structured-Output-Parser-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Structured Output Parser"> <img src="https://img.shields.io/badge/Google-Sheets-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Google Sheets"> <img src="https://img.shields.io/badge/HTTP-Request-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="HTTP Request"> <img src="https://img.shields.io/badge/Code-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Code"> <img src="https://img.shields.io/badge/Filter-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Filter"> <img src="https://img.shields.io/badge/Telegram-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/Gmail-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Gmail"> <img src="https://img.shields.io/badge/Schedule-Trigger-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/Ollama-Chat-Model-n8n%20node-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="Ollama Chat Model">
+<img src="https://img.shields.io/badge/n8n_node-Form_Trigger-FF6D5A?style=flat-square" alt="Form Trigger"> <img src="https://img.shields.io/badge/n8n_node-Set-FF6D5A?style=flat-square" alt="Set"> <img src="https://img.shields.io/badge/n8n_node-IF-FF6D5A?style=flat-square" alt="IF"> <img src="https://img.shields.io/badge/n8n_node-Extract_From_File-FF6D5A?style=flat-square" alt="Extract From File"> <img src="https://img.shields.io/badge/n8n_node-LLM_Chain-FF6D5A?style=flat-square" alt="LLM Chain"> <img src="https://img.shields.io/badge/n8n_node-Structured_Output_Parser-FF6D5A?style=flat-square" alt="Structured Output Parser"> <img src="https://img.shields.io/badge/n8n_node-Google_Sheets-FF6D5A?style=flat-square" alt="Google Sheets"> <img src="https://img.shields.io/badge/n8n_node-HTTP_Request-FF6D5A?style=flat-square" alt="HTTP Request"> <img src="https://img.shields.io/badge/n8n_node-Code-FF6D5A?style=flat-square" alt="Code"> <img src="https://img.shields.io/badge/n8n_node-Filter-FF6D5A?style=flat-square" alt="Filter"> <img src="https://img.shields.io/badge/n8n_node-Telegram-FF6D5A?style=flat-square" alt="Telegram"> <img src="https://img.shields.io/badge/n8n_node-Gmail-FF6D5A?style=flat-square" alt="Gmail"> <img src="https://img.shields.io/badge/n8n_node-Schedule_Trigger-FF6D5A?style=flat-square" alt="Schedule Trigger"> <img src="https://img.shields.io/badge/n8n_node-Ollama_Chat_Model-FF6D5A?style=flat-square" alt="Ollama Chat Model">
 
 ## ⭐ Support & follow
 
-- [Star the complete automation portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio/stargazers)
-- [Follow Muhammad Farhan on GitHub](https://github.com/Farhanillahiclass)
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
+
+- [GitHub profile](https://github.com/Farhanillahiclass)
 - [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Portfolio repository](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)

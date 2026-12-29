@@ -1,12 +1,12 @@
-<p align="center"><a href="./smart-vision-assistant.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download Smart Vision Assistant Pro project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+<p align="center"><a href="./smart-vision-assistant.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-2563EB?style=for-the-badge" alt="Download Smart Vision Assistant Pro project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
 
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="Smart Vision Assistant Pro isometric project banner" width="100%"></p>
 
 # 🧠 Smart Vision Assistant Pro
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/smart-vision-assistant-pro/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/smart-vision-assistant-pro?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-<p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-25364a?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Tesseract-OCR-25364a?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Pillow-25364a?style=for-the-badge&logo=pillow&logoColor=white" alt="Pillow"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/ipywidgets-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="ipywidgets"></p>
+<p align="center"><img src="https://img.shields.io/badge/Python-0891B2?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-0891B2?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Tesseract-OCR-0891B2?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Pillow-0891B2?style=for-the-badge&logo=pillow&logoColor=white" alt="Pillow"> <img src="https://img.shields.io/badge/NumPy-0891B2?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-0891B2?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/ipywidgets-0891B2?style=for-the-badge&logo=jupyter&logoColor=white" alt="ipywidgets"></p>
 
 An interactive image & text recognition tool built with OpenCV, Tesseract OCR, and MobileNet-SSD — reads text from images and detects objects/faces in them, with automatic fallbacks so it never crashes.
 
@@ -89,7 +89,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## Technology stack
 
-<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-25364a?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Tesseract-OCR-25364a?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Pillow-25364a?style=for-the-badge&logo=pillow&logoColor=white" alt="Pillow"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/ipywidgets-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="ipywidgets">
+<img src="https://img.shields.io/badge/Python-0891B2?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/OpenCV-0891B2?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/Tesseract-OCR-0891B2?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Pillow-0891B2?style=for-the-badge&logo=pillow&logoColor=white" alt="Pillow"> <img src="https://img.shields.io/badge/NumPy-0891B2?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-0891B2?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/ipywidgets-0891B2?style=for-the-badge&logo=jupyter&logoColor=white" alt="ipywidgets">
 
 
 ## Repository structure (verified)
@@ -105,17 +105,10 @@ smart-vision-assistant-pro/
 ```
 
 
-## ⭐ Support this project
+## ⭐ Support & connect
 
-[Star this repository](https://github.com/Farhanillahiclass/smart-vision-assistant-pro/stargazers) · [Share this project](https://github.com/Farhanillahiclass/smart-vision-assistant-pro) · [Open an issue](https://github.com/Farhanillahiclass/smart-vision-assistant-pro/issues)
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-## 👋 Follow & connect
-
-- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
-- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
-- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-
+- [GitHub profile](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
-- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)

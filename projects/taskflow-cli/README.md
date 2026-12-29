@@ -1,10 +1,10 @@
-<p align="center"><a href="./taskflow-cli.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download TaskFlow CLI project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+<p align="center"><a href="./taskflow-cli.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-2563EB?style=for-the-badge" alt="Download TaskFlow CLI project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
 
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="TaskFlow CLI — Task Management Console isometric project banner" width="100%"></p>
 
 # TaskFlow CLI — Enterprise Task Management Console
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/taskflow-cli/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/taskflow-cli?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Python Version](https://img.shields.io/badge/Python-3.9%2B-brightgreen.svg)
@@ -194,7 +194,7 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ## Technology stack
 
-<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JSON-25364a?style=for-the-badge&logo=json&logoColor=white" alt="JSON"> <img src="https://img.shields.io/badge/unittest-25364a?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
+<img src="https://img.shields.io/badge/Python-475569?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JSON-475569?style=for-the-badge&logo=json&logoColor=white" alt="JSON"> <img src="https://img.shields.io/badge/unittest-475569?style=for-the-badge&logo=python&logoColor=white" alt="unittest">
 
 
 ## Repository structure (verified)
@@ -213,17 +213,10 @@ taskflow-cli/
 ```
 
 
-## ⭐ Support this project
+## ⭐ Support & connect
 
-[Star this repository](https://github.com/Farhanillahiclass/taskflow-cli/stargazers) · [Share this project](https://github.com/Farhanillahiclass/taskflow-cli) · [Open an issue](https://github.com/Farhanillahiclass/taskflow-cli/issues)
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-## 👋 Follow & connect
-
-- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
-- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
-- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-
+- [GitHub profile](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
-- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
