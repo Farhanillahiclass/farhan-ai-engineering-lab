@@ -70,11 +70,6 @@ Open `Glaxy_classification.ipynb`in VS Code or Jupyter Notebook and run all cell
 <p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Galaxy &amp; Astronomical Object Classification project modules" width="100%"></p>
 
 
-## Technology stack
-
-<img src="https://img.shields.io/badge/Python-6366F1?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-6366F1?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-6366F1?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/scikit-learn-6366F1?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Matplotlib-6366F1?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-6366F1?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-6366F1?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-
-
 ## Repository structure (verified)
 
 ```text
