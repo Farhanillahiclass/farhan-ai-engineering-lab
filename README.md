@@ -53,6 +53,19 @@ This repository brings together project snapshots and technical documentation in
 | **17 n8n workflow exports** | Business automation, lead operations, research, publishing, messaging, and monitoring workflows. | [Browse workflows](./workflows/README.md) |
 | **5 independent public repositories** | Larger or separately maintained public projects that retain their own repositories and histories. | [See independent projects](#independent-projects) |
 
+## Featured 4
+
+Start with these four highlighted entries for a quick view of the collection's applied software, AI, and automation work.
+
+| Featured entry | Type | Why explore it |
+|---|---|---|
+| [Phishing URL Detector](./projects/phishing-url-detector/) | Software · Cybersecurity · ML | A Streamlit URL-classification application using 31 lexical and host-based features with a distance-weighted KNN model. It does not inspect webpage content. |
+| [Smart Vision Assistant Pro](./projects/smart-vision-assistant/) | Computer vision | A notebook workflow combining Tesseract OCR, OpenCV MobileNet-SSD object detection, and Haar Cascade fallback. |
+| [AI Lead Research & Outreach](./workflows/n8n/ai-lead-research-outreach/) | n8n · AI automation | A 71-node workflow design for lead discovery, research, human-reviewed outreach drafts, reply classification, and follow-ups. |
+| [Autonomous Outreach Intelligence](./workflows/n8n/autonomous-outreach-intelligence/) | n8n · Agentic automation | A 40-node orchestration design covering lead intake, research, human review, sending safeguards, event handling, and provider routing. |
+
+**Important:** The workflow exports are inactive starting points, not verified live integrations. Read each guide and test safely before configuring external services.
+
 ## Start here
 
 - **Want to explore the code?** Start with the [software and AI project index](./projects/README.md).
