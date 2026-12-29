@@ -51,4 +51,4 @@ This repository package is a portable workflow/template reference. It does not i
 
 ## License
 
-See the included `LICENSE` file.
+See the included `license` file (lowercase filename).
