@@ -1,12 +1,12 @@
-<p align="center"><a href="./quantum-star-simulation.zip"><img src="https://img.shields.io/badge/Download-Project%20ZIP-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Download Quantum Star Simulation project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
+<p align="center"><a href="./quantum-star-simulation.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6-Download%20ZIP-2563EB?style=for-the-badge" alt="Download Quantum Star Simulation project ZIP"></a> <a href="../README.md"><img src="https://img.shields.io/badge/←-All%20Projects-334155?style=for-the-badge" alt="All projects"></a></p>
 
 <p align="center"><img src="./portfolio-visuals/hero.svg" alt="Quantum State Simulation of Stellar Particles isometric project banner" width="100%"></p>
 
 # 🌌 Quantum State Simulation of Stellar Particles using IBM Qiskit
 
-<p align="center"><a href="https://github.com/Farhanillahiclass/quantum_star_simulation/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/quantum_star_simulation?style=for-the-badge&logo=github&label=Star%20this%20repo" alt="Star this repository"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow%20Farhan" alt="Follow Farhan"></a></p>
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-<p align="center"><img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Qiskit-25364a?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit"> <img src="https://img.shields.io/badge/Qiskit-Aer-25364a?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit Aer"> <img src="https://img.shields.io/badge/Pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"></p>
+<p align="center"><img src="https://img.shields.io/badge/Python-8B5CF6?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Qiskit-8B5CF6?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit"> <img src="https://img.shields.io/badge/Qiskit-Aer-8B5CF6?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit Aer"> <img src="https://img.shields.io/badge/Pandas-8B5CF6?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-8B5CF6?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-8B5CF6?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/scikit-learn-8B5CF6?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-8B5CF6?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"></p>
 
 ## 📌 Project Overview
 This project simulates the quantum behavior of entangled subatomic particles in extreme environments like star cores and black hole horizons using **IBM Qiskit**. The simulated output data is analyzed and structured for machine learning predictive modeling.
@@ -35,7 +35,7 @@ This project simulates the quantum behavior of entangled subatomic particles in 
 
 ## Technology stack
 
-<img src="https://img.shields.io/badge/Python-25364a?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Qiskit-25364a?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit"> <img src="https://img.shields.io/badge/Qiskit-Aer-25364a?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit Aer"> <img src="https://img.shields.io/badge/Pandas-25364a?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-25364a?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-25364a?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/scikit-learn-25364a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-25364a?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+<img src="https://img.shields.io/badge/Python-8B5CF6?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Qiskit-8B5CF6?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit"> <img src="https://img.shields.io/badge/Qiskit-Aer-8B5CF6?style=for-the-badge&logo=qiskit&logoColor=white" alt="Qiskit Aer"> <img src="https://img.shields.io/badge/Pandas-8B5CF6?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-8B5CF6?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-8B5CF6?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/scikit-learn-8B5CF6?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-8B5CF6?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
 
 
 ## Repository structure (verified)
@@ -56,17 +56,10 @@ quantum_star_simulation/
 No license file is currently included. Until a license is added, the project has no explicit open-source reuse or redistribution grant.
 
 
-## ⭐ Support this project
+## ⭐ Support & connect
 
-[Star this repository](https://github.com/Farhanillahiclass/quantum_star_simulation/stargazers) · [Share this project](https://github.com/Farhanillahiclass/quantum_star_simulation) · [Open an issue](https://github.com/Farhanillahiclass/quantum_star_simulation/issues)
+<p align="center"><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=E3B341" alt="Star AI Engineering Lab"></a> <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/github/followers/Farhanillahiclass?style=for-the-badge&logo=github&label=Follow&color=2563EB" alt="Follow Muhammad Farhan"></a></p>
 
-## 👋 Follow & connect
-
-- [GitHub profile / Follow](https://github.com/Farhanillahiclass)
-- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs)
-- [Portfolio](https://github.com/Farhanillahiclass/farhan-ai-engineering-portfolio)
-- [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
-
+- [GitHub profile](https://github.com/Farhanillahiclass)
+- [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS team profile](https://mrsplatform.tech/team/muhammad-farhan/)
-- [Kaggle profile](https://www.kaggle.com/muhammadfarhanmrs)
-- [MRS official LinkedIn](https://www.linkedin.com/company/mrs-official/)
