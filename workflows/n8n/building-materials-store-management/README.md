@@ -50,6 +50,26 @@ Static review is not runtime certification. No production-readiness claim is mad
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 42, including 5 sticky notes |
+| Activation state | Inactive (`active: false`) |
+| Entry points | Order webhook, inventory form, restock webhook and execute-workflow trigger |
+| Storage/integrations | Google Sheets, Gmail, Green API HTTP requests and internal workflow execution |
+| Error path | Error Trigger, admin email and error-log sheet |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+The order webhook parses a cart, checks stock, builds the cart result and branches according to order success. Successful lines are split, stock is deducted, the order is recorded, and confirmation/invoice messages are prepared. Failure paths produce failure notifications. Inventory form input is normalized and upserted; a separate restock workflow checks inventory, evaluates low stock, updates stock, writes audit rows and notifies the manager. The error workflow formats failures and sends an admin alert while recording an error log.
+
+### Configuration and safety review
+
+Verify webhook authentication, order idempotency, stock concurrency, partial-order behaviour, inventory row keys, currency/quantity validation, invoice totals and duplicate webhook handling. Reconnect Sheets/Gmail and configure Green API endpoints and credentials. Confirm the two-workflow restock handoff and expected input/output fields. Test successful orders, insufficient stock, unknown products, repeated webhooks, failed message delivery and error logging using synthetic inventory. Do not connect this export to a real store until reconciliation and rollback behaviour are verified.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Gmail-27364b?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Google-Sheets-27364b?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/WhatsApp-27364b?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
