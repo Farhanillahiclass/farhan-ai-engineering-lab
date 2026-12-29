@@ -61,7 +61,7 @@ The dataset contains photometric spectral readings of celestial objects measured
 pip install numpy pandas matplotlib seaborn scikit-learn
 ```
 3. **Execute Notebook:**
-Open `Glaxy_classification.ipynb`in VS Code or Jupyter Notebook and run all cells sequentially.
+Open `Glaxy_classification.ipynb` in VS Code or Jupyter Notebook and run all cells sequentially. The notebook filename is preserved as it exists in the repository.
 
 
 ## Visual overview
