@@ -38,7 +38,7 @@ Inventory, orders, stock updates, restock handling, invoices, notifications and 
 
 ## Setup
 1. Use a separate n8n test workspace.
-2. Import the reviewed JSON when it is published.
+2. Import the published workflow.json into a separate n8n test workspace.
 3. Reconnect credentials inside n8n and replace account-specific IDs with your own test values.
 4. Use synthetic data; check success and failure branches before activation.
 
