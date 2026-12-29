@@ -36,7 +36,7 @@
 <td width="50%" valign="top"><a href="./n8n/website-uptime-monitor-telegram-alerts/"><img src="./n8n/website-uptime-monitor-telegram-alerts/workflow-card.svg" alt="Website Uptime Monitor workflow card" width="100%"></a><p><strong>🛰️ Website Uptime Monitor</strong></p><p>Availability checks and Telegram alerts</p><p><sub>Monitoring</sub></p><p><a href="./n8n/website-uptime-monitor-telegram-alerts/">Open workflow</a> · <a href="./n8n/website-uptime-monitor-telegram-alerts/workflow.json">JSON</a> · <a href="./n8n/website-uptime-monitor-telegram-alerts/website-uptime-monitor-telegram-alerts.zip">Download ZIP</a></p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="./n8n/youtube-feed-publisher/"><img src="./n8n/youtube-feed-publisher/workflow-card.svg" alt="YouTube Feed Publisher workflow card" width="100%"></a><p><strong>▶️ YouTube Feed Publisher</strong></p><p>Feed processing and publishing</p><p><sub>YouTube · Automation</sub></p><p><a href="./n8n/youtube-feed-publisher/">Open workflow</a> · <a href="./n8n/youtube-feed-publisher/workflow.json">JSON</a> · <a href="./n8n/youtube-feed-publisher/youtube-feed-publisher.zip">Download ZIP</a></p></td>
+<td colspan="2" width="100%" valign="top"><a href="./n8n/youtube-feed-publisher/"><img src="./n8n/youtube-feed-publisher/workflow-card.svg" alt="YouTube Feed Publisher workflow card" width="100%"></a><p><strong>▶️ YouTube Feed Publisher</strong></p><p>Feed processing and publishing</p><p><sub>YouTube · Automation</sub></p><p><a href="./n8n/youtube-feed-publisher/">Open workflow</a> · <a href="./n8n/youtube-feed-publisher/workflow.json">JSON</a> · <a href="./n8n/youtube-feed-publisher/youtube-feed-publisher.zip">Download ZIP</a></p></td>
 </tr>
 </table>
 

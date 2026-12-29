@@ -134,13 +134,13 @@ Open a card to see the complete project folder. No separate case-study or source
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" width="100%" valign="top">
 <a href="./tech-stack-recommender/"><img src="./tech-stack-recommender/card.svg" alt="Tech Stack Recommender project card" width="100%"></a>
 <p><strong>🧭 Tech Stack Recommender</strong></p>
 <p>Technology matching with text similarity</p>
 <p><sub>Machine Learning</sub></p>
 <p><a href="./tech-stack-recommender/">Open project</a> · <a href="./tech-stack-recommender/tech-stack-recommender.zip">Download ZIP</a></p>
-</td><td></td>
+</td>
 </tr>
 </table>
 
