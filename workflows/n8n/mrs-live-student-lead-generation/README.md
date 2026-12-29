@@ -50,6 +50,25 @@ Static review is not runtime certification. No production-readiness claim is mad
 
 
 
+
+## Technical inventory from the public export
+
+| Item | Static finding |
+|---|---|
+| Workflow nodes | 25, including 5 sticky notes |
+| Activation state | Inactive (`active: false`) |
+| Entry point | Manual trigger |
+| Sources/services represented | MRS pages, GitHub student search, Firecrawl, web-search HTTP requests, Ollama, n8n Data Tables and Gmail |
+| Credential bindings | No n8n credential binding objects are embedded in the exported nodes |
+
+### Main execution path
+
+The workflow loads MRS configuration, fetches the MRS internships and home pages, parses available programme information, searches GitHub for relevant student profiles, fetches profile details and filters for candidate email data. A fallback web search can supplement discovery. Results are combined, checked against a contacted-lead Data Table, and passed to an Ollama-backed email drafting chain. The workflow prepares the email, sends an invitation through Gmail, logs the lead and waits between loop iterations.
+
+### Configuration and safety review
+
+Review the public-page sources, search queries, Firecrawl account, Ollama model, Data Table schema and Gmail sender. Public profile information is still personal data: collect only what is necessary, document a lawful purpose, respect source terms, avoid sensitive profiling, provide opt-out/suppression handling and set retention limits. Keep sends disabled while testing. Use synthetic profiles and test duplicate records, missing/invalid emails, web fallback failures, LLM output errors and Gmail rate limits before any real outreach.
+
 ## n8n platform & integration logos
 
 <a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-27364b?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Firecrawl-27364b?style=for-the-badge&logo=firecrawl&logoColor=white" alt="Firecrawl"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Gmail-27364b?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a> <a href="https://n8n.io/"><img src="https://img.shields.io/badge/Ollama-27364b?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"></a>
