@@ -136,6 +136,29 @@ chatbot/
 
 
 
+
+## Application architecture and message lifecycle
+
+The primary application is a Flask web app. The app factory initializes configuration and extensions; authentication routes manage user sessions; SQLAlchemy models represent users and keyword rules; the dashboard provides keyword-rule CRUD; and the webhook handler receives WhatsApp Cloud API events and sends matching replies.
+
+| Component | Responsibility |
+|---|---|
+| App factory/config | Flask setup and environment-based settings |
+| Authentication | Register, log in and log out |
+| Data models | User and keyword-rule records |
+| Dashboard | Create, view, update and delete reply rules |
+| Webhook | Meta verification and incoming message handling |
+| Cloud API integration | Send the configured auto-reply |
+| Legacy interface | Separate Streamlit chatbot entry point |
+
+### Configuration and security review
+
+Set a strong unique Flask SECRET_KEY and keep the WhatsApp access token and webhook verify token in a local environment file. Configure the Meta callback URL and subscribed message event. Verify webhook requests and review signature/authentication handling in the implementation before exposing the endpoint. Use HTTPS, restrict dashboard access, apply rate limits, validate incoming payloads and avoid logging message bodies or tokens unnecessarily.
+
+### Operational limitations
+
+The local development tunnel is temporary and is not a production deployment. A valid Meta Business/Cloud API configuration, approved message templates where required, account permissions and platform policy compliance may be needed for outbound messaging. Test using a dedicated test number and synthetic messages. The legacy Streamlit app is a separate interface and should not be confused with the Flask webhook/dashboard path.
+
 ## Support and contact
 
 
