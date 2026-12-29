@@ -123,6 +123,22 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## Visual overview
 
+<p align="center"><img src="./portfolio-visuals/architecture.svg" alt="Iris Flower Classification using KNN Pipeline architecture" width="100%"></p>
+<p align="center"><img src="./portfolio-visuals/project-cards.svg" alt="Iris Flower Classification using KNN Pipeline project modules" width="100%"></p>
+
+
+## Repository structure (verified)
+
+```text
+Iris-Classification-using-KNN-Pipeline/
+├── iris-classification-knn-pipeline-ipynb (1).ipynb
+├── LICENSE
+└── README.md
+```
+
+
+## Support and contact
+
 
 - [GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper)
 - [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/)
