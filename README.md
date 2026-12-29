@@ -59,36 +59,12 @@ Start with these four highlighted entries for a quick view of the collection's a
 
 | Featured entry | Type | Why explore it |
 |---|---|---|
-| [Phishing URL Detector](./projects/phishing-url-detector/) | Software · Cybersecurity · ML | A Streamlit URL-classification application using 31 lexical and host-based features with a distance-weighted KNN model. It does not inspect webpage content. |
+| [Phishing URL Detector](./projects/phishing-url-detector/) | Software · Cybersecurity · ML | A Streamlit URL-classification application using 31 lexical and host-based features with a distance-weighted KNN model; it does not inspect webpage content. |
 | [Smart Vision Assistant Pro](./projects/smart-vision-assistant/) | Computer vision | A notebook workflow combining Tesseract OCR, OpenCV MobileNet-SSD object detection, and Haar Cascade fallback. |
 | [AI Lead Research & Outreach](./workflows/n8n/ai-lead-research-outreach/) | n8n · AI automation | A 71-node workflow design for lead discovery, research, human-reviewed outreach drafts, reply classification, and follow-ups. |
 | [Autonomous Outreach Intelligence](./workflows/n8n/autonomous-outreach-intelligence/) | n8n · Agentic automation | A 40-node orchestration design covering lead intake, research, human review, sending safeguards, event handling, and provider routing. |
 
 **Important:** The workflow exports are inactive starting points, not verified live integrations. Read each guide and test safely before configuring external services.
-
-## ⭐ Star & Support This Collection
-
-If you find this collection useful, your support helps it reach more learners and developers.
-
-<p align="center">
-  <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab">
-    <img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20this%20repository&color=limegreen" alt="Star this AI Engineering Collection repository">
-  </a>
-  &nbsp;
-  <a href="https://github.com/Farhanillahiclass">
-    <img src="https://img.shields.io/badge/Follow-Farhan-181717?style=for-the-badge&logo=github" alt="Follow Farhan on GitHub">
-  </a>
-</p>
-
-**A few ways to support the work:**
-
-- ⭐ **Give this repository a star** if you find the projects, workflows, or documentation helpful.
-- 👤 **Follow me on GitHub** to keep up with future updates.
-- 🔁 **Share this collection** with someone learning Python, AI, machine learning, or workflow automation.
-- 💡 **Suggest an improvement** by opening an issue with clear details.
-- 🤝 **Contribute** documentation fixes, reproducible bug reports, or useful improvements through a pull request.
-
-Every star, thoughtful suggestion, and contribution is appreciated. Thank you for supporting independent learning and open-source work.
 
 ## Start here
 
@@ -112,7 +88,7 @@ The project collection contains 17 standalone entries:
 | [Galaxy Classification](./projects/galaxy-classification/) | Machine learning | SDSS photometry and redshift features with a Random Forest classification notebook. |
 | [Iris KNN Classifier](./projects/iris-knn-classifier/) | Machine learning | Scikit-learn pipeline using feature scaling and K-nearest neighbours. |
 | [Loan Approval Classifier](./projects/loan-approval-classifier/) | Data science | Educational loan-status classification and model evaluation; not a real lending system. |
-| [Phishing URL Detector](./projects/phishing-url-detector/) | Cybersecurity | URL classification using 31 lexical and host-based features; it does not inspect webpage content. |
+| [Phishing URL Detector](./projects/phishing-url-detector/) | Cybersecurity · ML | Streamlit URL classification using 31 lexical and host-based features with a distance-weighted KNN model; it does not inspect webpage content. |
 | [Python Programming](./projects/python-programming/) | Python learning | Introductory and module-based Jupyter notebooks with practice files. |
 | [Python Core & Advanced Handbook](./projects/python-core-handbook/) | Python learning | Multi-chapter handbook with lessons, notebooks, scripts, and exercises. |
 | [Quantum Star Simulation](./projects/quantum-star-simulation/) | Quantum computing | Qiskit/Aer educational quantum-state simulation, not a validated astrophysical model. |
@@ -197,6 +173,7 @@ Where a capability or test result is not established by source code or evidence,
 - `projects/` — 17 software, AI, learning, and scientific-computing project packages.
 - `workflows/` — 17 n8n workflow exports and their guides.
 - `assets/` — collection-level visual assets.
+- `scripts/` — repository utility and maintenance scripts.
 - `docs/` — repository maintenance and publishing guidance.
 - `CONTRIBUTING.md` — contribution and maintenance guidance.
 - `SECURITY.md` — security reporting policy.
@@ -236,6 +213,30 @@ Contributions are reviewed for relevance, clarity, licensing, security, and evid
 - Do not describe a project or workflow as production-ready unless that status is supported by documented evidence.
 
 For security-sensitive reports, follow the private reporting instructions in the [Security Policy](./SECURITY.md) instead of posting sensitive details publicly.
+
+## ⭐ Star & Support This Collection
+
+If you find this collection useful, your support helps it reach more learners and developers.
+
+<p align="center">
+  <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab">
+    <img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20this%20repository&color=limegreen" alt="Star this AI Engineering Collection repository">
+  </a>
+  &nbsp;
+  <a href="https://github.com/Farhanillahiclass">
+    <img src="https://img.shields.io/badge/Follow-Farhan-181717?style=for-the-badge&logo=github" alt="Follow Farhan on GitHub">
+  </a>
+</p>
+
+**A few ways to support the work:**
+
+- ⭐ **Give this repository a star** if you find the projects, workflows, or documentation helpful.
+- 👤 **Follow me on GitHub** to keep up with future updates.
+- 🔁 **Share this collection** with someone learning Python, AI, machine learning, or workflow automation.
+- 💡 **Suggest an improvement** by opening an issue with clear details.
+- 🤝 **Contribute** documentation fixes, reproducible bug reports, or useful improvements through a pull request.
+
+Every star, thoughtful suggestion, and contribution is appreciated. Thank you for supporting independent learning and open-source work.
 
 ## Connect
 
