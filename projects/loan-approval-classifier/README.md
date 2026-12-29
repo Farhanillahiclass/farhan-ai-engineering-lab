@@ -15,7 +15,7 @@
 ![Status](https://img.shields.io/badge/status-complete-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-Predicting whether a bank loan application should be **Approved** or **Rejected**, using real-world lending data and an interpretable Logistic Regression model.
+Exploring a binary loan-status classification task using a Kaggle-sourced dataset and a Logistic Regression model. This is an educational experiment, not a credit-scoring service or a recommendation for real lending decisions.
 
 [Report](Loan_Approval_Screening_Report.pdf) · [Notebook](Loan_Approval_Screening_LogisticRegression.ipynb) · [Dataset](loan_approval_dataset.csv)
 
@@ -58,7 +58,7 @@ This is a binary classification problem central to the banking and fintech indus
 | **Instant applicant feedback** | Could power a pre-qualification check before a full application is submitted. |
 | **Portfolio monitoring** | Tracks how approval-driving factors shift over time across a loan book. |
 
-**Why this project matters for a portfolio:** credit-risk modeling is one of the highest-demand ML applications in finance, and it demonstrates working with real (not only synthetic) data, handling class imbalance, and producing model explanations — a practical and often regulatory requirement in real-world lending.
+**Interpretation caution:** the source dataset is a Kaggle dataset and the expanded experiment includes synthetic rows. Results from this dataset do not establish real-world creditworthiness, fairness, regulatory compliance or suitability for lending decisions. The model must not be used to approve or reject actual applicants.
 
 ## 📊 Dataset
 
