@@ -241,7 +241,7 @@ Every star, thoughtful suggestion, and contribution is appreciated. Thank you fo
 
 ## Connect
 
-[GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/) · [YouTube](https://www.youtube.com/@FarhanMRSDeveloper) · [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
+[GitHub](https://github.com/Farhanillahiclass) · [LinkedIn](https://www.linkedin.com/in/muhammadfarhanmrs/) · [MRS Researcher Profile](https://mrsplatform.tech/team/muhammad-farhan/) · [YouTube](https://www.youtube.com/@LetsAutomateThat_n8n) · [Kaggle](https://www.kaggle.com/muhammadfarhanmrs)
 
 ---
 
